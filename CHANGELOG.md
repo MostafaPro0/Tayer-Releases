@@ -1,5 +1,31 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.1.1 · 2026-11-27
+
+### بالعربي
+
+أيقونة في شريط المهام على Windows، وسجل للتغييرات، واكتشاف أقوى للأجهزة.
+
+- قفل النافذة على Windows بيخلّي طاير شغال في شريط المهام جنب الساعة، علشان يفضل جاهز يستقبل
+- لما ييجي ملف وطاير متخبي، النافذة بتظهر لوحدها قدامك
+- رسالة "الجديد في الإصدار" بتظهر مرة واحدة بعد كل تحديث
+- صفحة جديدة في الإعدادات فيها تفاصيل كل إصدار
+- تفاصيل التحديث بتظهر كقائمة واضحة قبل ما تحدّث
+- اكتشاف الأجهزة عن طريق mDNS كمان، علشان يشتغل حتى لو الراوتر بيمنع الـ Broadcast
+- زرار إعادة المحاولة بيشتغل حتى بعد قفل التطبيق وفتحه تاني
+
+### English
+
+A tray icon on Windows, a changelog, and sturdier device discovery.
+
+- Closing the window on Windows keeps Tayer running in the tray, ready to receive
+- When a file arrives while Tayer is hidden, its window comes to the front
+- A "What's new" message appears once after each update
+- A new page in Settings with the details of every version
+- Update details now show as a clear list before you update
+- Devices are also found through mDNS, so discovery works even when the router blocks broadcast
+- Retry works even after closing and reopening the app
+
 ## 0.1.0 · 2026-11-27
 
 ### بالعربي
