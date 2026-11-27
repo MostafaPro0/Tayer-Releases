@@ -6,9 +6,9 @@
     ar: {
       brand: "طاير",
       headline: "انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة",
-      lead: "على نفس الواي فاي أو كابل الشبكة. من غير إنترنت، ومن غير حساب، ومشفّر من الطرفين.",
+      lead: "على نفس الواي فاي أو كابل الشبكة. من غير إنترنت، ومن غير حساب، ومن غير إعلانات، ومشفّر من الطرفين.",
       allDownloads: "كل التنزيلات",
-      windowsHint: "ويندوز 10 و11 بنظام 64 بت. فك الضغط وشغّل tayer.exe.",
+      windowsHint: "ويندوز 10 و11 بنظام 64 بت. شغّل ملف التثبيت وكمّل الخطوات.",
       androidHint: "Android 7.0 أو أحدث. افتح الملف واسمح بالتثبيت من المتصفح.",
       downloadWindows: "تحميل لـ Windows",
       downloadAndroid: "تحميل APK",
@@ -34,9 +34,9 @@
     en: {
       brand: "Tayer",
       headline: "Move files between your PC and phone at full speed",
-      lead: "Over the same Wi-Fi or network cable. No internet, no account, encrypted end to end.",
+      lead: "Over the same Wi-Fi or network cable. No internet, no account, no ads, encrypted end to end.",
       allDownloads: "All downloads",
-      windowsHint: "Windows 10 and 11 (64-bit). Unzip and run tayer.exe.",
+      windowsHint: "Windows 10 and 11 (64-bit). Run the installer and follow the steps.",
       androidHint: "Android 7.0 or newer. Open the file and allow installs from your browser.",
       downloadWindows: "Download for Windows",
       downloadAndroid: "Download APK",
@@ -63,7 +63,7 @@
 
   const PLATFORMS = {
     windows: {
-      asset: "windows-x64",
+      asset: "windows-x64-setup",
       card: "card-windows",
       label: "primaryWindows",
       note: "detectedWindows",

@@ -1,42 +1,47 @@
 {
-    "version":  "0.3.0",
-    "published":  "2026-11-27",
+    "version":  "0.3.1",
+    "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "تصفّح ملفات الأجهزة التانية ونزّل منها، وتبويب للملفات المستلمة، وتكملة النقل اللي اتقطع من أي جهاز.\n• تصفّح ملفات أي جهاز قريب: الأقسام والفولدرات، ونزّل اللي تختاره (من قائمة الجهاز أو بدبل كليك عليه)\n• محدش يقدر يتصفح ملفاتك غير لما توافق: المرة دي بس، أو الجهاز ده دايمًا، ومن الإعدادات تقدر تشيل الإذن\n• تبويب \"المستلمة\" بيعرض الملفات اللي وصلتك ويفتحها بالبرنامج المناسب\n• الملفات المستلمة بتتقسم على فولدرات: Pictures وVideos وMusic وDocuments وApplications وFolders وOthers\n• قسم \"لم يكتمل\" في صفحة النقل: كمّل النقل اللي اتقطع من أي جهاز من الاتنين، أو امسحه\n• غيّر اسم جهازك اللي بيظهر للأجهزة التانية من الإعدادات",
-                  "en":  "Browse and download from other devices, a Received tab, and resume interrupted transfers from either side.\n• Browse any nearby device\u0027s drives and folders and download what you pick (from the device menu or by double-clicking it)\n• Nobody can browse your files until you allow it: this time only or always for that device, and you can remove access in Settings\n• A Received tab shows the files you got and opens them with the right app\n• Received files are sorted into Pictures, Videos, Music, Documents, Applications, Folders and Others\n• An Unfinished section in Transfers: continue an interrupted transfer from either device, or delete it\n• Rename how your device appears to others from Settings"
+                  "ar":  "مثبّت حقيقي لـ Windows بلوجو طاير، وتحديث شغال جوه Program Files، وتشغيل طاير مع بداية Windows.\n• ملف تثبيت لـ Windows بدل الملف المضغوط: بيتسطب في Program Files\\Tayer وتقدر تختار مكان تاني\n• اختار وقت التثبيت: اختصار على سطح المكتب، وفي قائمة ابدأ، وتثبيته في شريط المهام\n• التحديث بقى بيشغّل المثبّت الجديد وبيطلب صلاحية الأدمن مرة واحدة، وبيفضل في نفس الفولدر ونفس الاختصارات\n• خيار في الإعدادات: شغّل طاير مع بداية Windows، وهيفتح لوحده جنب الساعة جاهز يستقبل\n• طاير مجاني ومن غير إعلانات ومن غير حساب\n• صفحة المستلمة بتعرض اسم الفولدر الحقيقي Tayer",
+                  "en":  "A real Windows installer with Tayer\u0027s logo, updates that work inside Program Files, and starting with Windows.\n• A Windows installer instead of a zip: installs into Program Files\\Tayer, or a folder you choose\n• Choose during setup: a desktop shortcut, a Start menu entry, and pinning to the taskbar\n• Updates now run the new installer, ask for admin rights once, and keep the same folder and shortcuts\n• A Settings option to start Tayer with Windows, quietly in the tray and ready to receive\n• Tayer is free, with no ads and no account\n• The Received page shows the real folder name, Tayer"
               },
     "summary":  {
-                    "ar":  "تصفّح ملفات الأجهزة التانية ونزّل منها، وتبويب للملفات المستلمة، وتكملة النقل اللي اتقطع من أي جهاز.",
-                    "en":  "Browse and download from other devices, a Received tab, and resume interrupted transfers from either side."
+                    "ar":  "مثبّت حقيقي لـ Windows بلوجو طاير، وتحديث شغال جوه Program Files، وتشغيل طاير مع بداية Windows.",
+                    "en":  "A real Windows installer with Tayer\u0027s logo, updates that work inside Program Files, and starting with Windows."
                 },
     "changes":  {
                     "ar":  [
-                               "تصفّح ملفات أي جهاز قريب: الأقسام والفولدرات، ونزّل اللي تختاره (من قائمة الجهاز أو بدبل كليك عليه)",
-                               "محدش يقدر يتصفح ملفاتك غير لما توافق: المرة دي بس، أو الجهاز ده دايمًا، ومن الإعدادات تقدر تشيل الإذن",
-                               "تبويب \"المستلمة\" بيعرض الملفات اللي وصلتك ويفتحها بالبرنامج المناسب",
-                               "الملفات المستلمة بتتقسم على فولدرات: Pictures وVideos وMusic وDocuments وApplications وFolders وOthers",
-                               "قسم \"لم يكتمل\" في صفحة النقل: كمّل النقل اللي اتقطع من أي جهاز من الاتنين، أو امسحه",
-                               "غيّر اسم جهازك اللي بيظهر للأجهزة التانية من الإعدادات"
+                               "ملف تثبيت لـ Windows بدل الملف المضغوط: بيتسطب في Program Files\\Tayer وتقدر تختار مكان تاني",
+                               "اختار وقت التثبيت: اختصار على سطح المكتب، وفي قائمة ابدأ، وتثبيته في شريط المهام",
+                               "التحديث بقى بيشغّل المثبّت الجديد وبيطلب صلاحية الأدمن مرة واحدة، وبيفضل في نفس الفولدر ونفس الاختصارات",
+                               "خيار في الإعدادات: شغّل طاير مع بداية Windows، وهيفتح لوحده جنب الساعة جاهز يستقبل",
+                               "طاير مجاني ومن غير إعلانات ومن غير حساب",
+                               "صفحة المستلمة بتعرض اسم الفولدر الحقيقي Tayer"
                            ],
                     "en":  [
-                               "Browse any nearby device\u0027s drives and folders and download what you pick (from the device menu or by double-clicking it)",
-                               "Nobody can browse your files until you allow it: this time only or always for that device, and you can remove access in Settings",
-                               "A Received tab shows the files you got and opens them with the right app",
-                               "Received files are sorted into Pictures, Videos, Music, Documents, Applications, Folders and Others",
-                               "An Unfinished section in Transfers: continue an interrupted transfer from either device, or delete it",
-                               "Rename how your device appears to others from Settings"
+                               "A Windows installer instead of a zip: installs into Program Files\\Tayer, or a folder you choose",
+                               "Choose during setup: a desktop shortcut, a Start menu entry, and pinning to the taskbar",
+                               "Updates now run the new installer, ask for admin rights once, and keep the same folder and shortcuts",
+                               "A Settings option to start Tayer with Windows, quietly in the tray and ready to receive",
+                               "Tayer is free, with no ads and no account",
+                               "The Received page shows the real folder name, Tayer"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.0/Tayer-0.3.0-windows-x64.zip",
-                                       "sha256":  "84cb38ba2dfc1242688ef840476276950770f4fae29c270bd4dcaae97324b72a",
-                                       "size":  36253615
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-windows-x64.zip",
+                                       "sha256":  "426b0979bb363518f0b08ca2f11c0f264a5673260dc3cd8d262812cd14fca056",
+                                       "size":  36469219
                                    },
+                   "windows-x64-setup":  {
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-windows-setup.exe",
+                                             "sha256":  "f8375d3279519e2ee6a837d3809d83a2a61568a5cd9d9a3c9d58908249a98338",
+                                             "size":  43528699
+                                         },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.0/Tayer-0.3.0-android.apk",
-                                   "sha256":  "9119f898cf7d37fd8d76ee74b481df114576574abf79321a5a8b28f911dbcd2d",
-                                   "size":  65921338
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-android.apk",
+                                   "sha256":  "16fa45fbb838663d95a8c3fc1b581c26992560b7c48770acbcb148dc442fc055",
+                                   "size":  66516320
                                }
                }
 }
