@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.1.2 · 2026-11-27
+
+### بالعربي
+
+رسالة "الجديد في الإصدار" بقت بتظهر دايمًا بعد التحديث، وتسمية أوضح للجهاز المحلي.
+
+- رسالة "الجديد في الإصدار" بتظهر مضمون أول ما تفتح التطبيق بعد التحديث
+- الرسالة بتفضل تظهر لحد ما تدوس "تمام"، فمش هتفوتك لو قفلت التطبيق بسرعة
+- الجهاز اللي شغال على نفس الكمبيوتر بقى اسمه "على نفس الكمبيوتر" بدل "هذا الجهاز"
+
+### English
+
+The "What's new" message now always appears after an update, and a clearer label for local peers.
+
+- The "What's new" message reliably appears the first time you open the app after updating
+- The message keeps appearing until you tap "Got it", so you won't miss it if you close the app quickly
+- A peer running on the same computer is now labelled "On this computer" instead of "This device"
+
 ## 0.1.1 · 2026-11-27
 
 ### بالعربي
