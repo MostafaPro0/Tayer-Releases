@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>طاير · Tayer — تحميل</title>
+<meta name="description" content="طاير: نقل ملفات سريع جدًا بين الكمبيوتر والموبايل على نفس الشبكة.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./">
+    <img src="icon.svg" alt="" width="36" height="36">
+    <span data-i18n="brand">طاير</span>
+  </a>
+  <button class="lang" id="language-toggle" type="button">English</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 data-i18n="headline">انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة</h1>
+    <p class="lead" data-i18n="lead">على نفس الواي فاي أو كابل الشبكة. من غير إنترنت، ومن غير حساب، ومشفّر من الطرفين.</p>
+
+    <div class="primary" id="primary-download" hidden>
+      <a class="button" id="primary-link" href="#">
+        <span class="button-icon" id="primary-icon"></span>
+        <span>
+          <strong id="primary-label"></strong>
+          <small id="primary-meta"></small>
+        </span>
+      </a>
+      <p class="detected" id="detected-note"></p>
+    </div>
+
+    <p class="unsupported" id="unsupported-note" hidden></p>
+  </section>
+
+  <section class="platforms" aria-labelledby="all-downloads">
+    <h2 id="all-downloads" data-i18n="allDownloads">كل التنزيلات</h2>
+    <div class="cards">
+      <article class="card" id="card-windows">
+        <img src="screenshots/windows.png" alt="" loading="lazy">
+        <div class="card-body">
+          <h3>Windows</h3>
+          <p data-i18n="windowsHint">ويندوز 10 و11 بنظام 64 بت. فك الضغط وشغّل tayer.exe.</p>
+          <a class="button secondary" data-asset="windows-x64" href="#">
+            <span data-i18n="downloadWindows">تحميل لـ Windows</span>
+            <small data-size="windows-x64"></small>
+          </a>
+        </div>
+      </article>
+      <article class="card" id="card-android">
+        <img src="screenshots/android.png" alt="" loading="lazy">
+        <div class="card-body">
+          <h3>Android</h3>
+          <p data-i18n="androidHint">Android 7.0 أو أحدث. افتح الملف واسمح بالتثبيت من المتصفح.</p>
+          <a class="button secondary" data-asset="android" href="#">
+            <span data-i18n="downloadAndroid">تحميل APK</span>
+            <small data-size="android"></small>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="whats-new" id="whats-new" hidden>
+    <h2 id="whats-new-title"></h2>
+    <p id="whats-new-summary"></p>
+    <ul id="whats-new-changes"></ul>
+    <p class="links">
+      <a href="CHANGELOG.md" data-i18n="fullChangelog">كل الإصدارات</a>
+      ·
+      <a href="https://github.com/MostafaPro0/Tayer-Releases/releases" data-i18n="releasesPage">صفحة الإصدارات على GitHub</a>
+    </p>
+  </section>
+
+  <section class="steps">
+    <h2 data-i18n="howTitle">إزاي تستخدمه</h2>
+    <ol>
+      <li data-i18n="step1">ثبّت طاير على الجهازين.</li>
+      <li data-i18n="step2">وصّلهم بنفس الواي فاي أو الكابل أو الـ Hotspot.</li>
+      <li data-i18n="step3">اختار الجهاز من القائمة وابعت الملفات، والطرف التاني يوافق.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="bottom">
+  <span id="footer-version"></span>
+</footer>
+
+<script src="download.js"></script>
+</body>
+</html>

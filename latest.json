@@ -1,0 +1,36 @@
+{
+    "version":  "0.1.2",
+    "published":  "2026-11-27",
+    "notes":  {
+                  "ar":  "رسالة \"الجديد في الإصدار\" بقت بتظهر دايمًا بعد التحديث، وتسمية أوضح للجهاز المحلي.\n• رسالة \"الجديد في الإصدار\" بتظهر مضمون أول ما تفتح التطبيق بعد التحديث\n• الرسالة بتفضل تظهر لحد ما تدوس \"تمام\"، فمش هتفوتك لو قفلت التطبيق بسرعة\n• الجهاز اللي شغال على نفس الكمبيوتر بقى اسمه \"على نفس الكمبيوتر\" بدل \"هذا الجهاز\"",
+                  "en":  "The \"What\u0027s new\" message now always appears after an update, and a clearer label for local peers.\n• The \"What\u0027s new\" message reliably appears the first time you open the app after updating\n• The message keeps appearing until you tap \"Got it\", so you won\u0027t miss it if you close the app quickly\n• A peer running on the same computer is now labelled \"On this computer\" instead of \"This device\""
+              },
+    "summary":  {
+                    "ar":  "رسالة \"الجديد في الإصدار\" بقت بتظهر دايمًا بعد التحديث، وتسمية أوضح للجهاز المحلي.",
+                    "en":  "The \"What\u0027s new\" message now always appears after an update, and a clearer label for local peers."
+                },
+    "changes":  {
+                    "ar":  [
+                               "رسالة \"الجديد في الإصدار\" بتظهر مضمون أول ما تفتح التطبيق بعد التحديث",
+                               "الرسالة بتفضل تظهر لحد ما تدوس \"تمام\"، فمش هتفوتك لو قفلت التطبيق بسرعة",
+                               "الجهاز اللي شغال على نفس الكمبيوتر بقى اسمه \"على نفس الكمبيوتر\" بدل \"هذا الجهاز\""
+                           ],
+                    "en":  [
+                               "The \"What\u0027s new\" message reliably appears the first time you open the app after updating",
+                               "The message keeps appearing until you tap \"Got it\", so you won\u0027t miss it if you close the app quickly",
+                               "A peer running on the same computer is now labelled \"On this computer\" instead of \"This device\""
+                           ]
+                },
+    "assets":  {
+                   "windows-x64":  {
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.1.2/Tayer-0.1.2-windows-x64.zip",
+                                       "sha256":  "3924b3058144e41865aaca4a3cae7e52ac2cd3593e54a6d9c2819414772e60b2",
+                                       "size":  35174596
+                                   },
+                   "android":  {
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.1.2/Tayer-0.1.2-android.apk",
+                                   "sha256":  "bb4fbed7977a9b5c91dc6536cdd5817f43093b6247a316aa99ee0d507fa8af75",
+                                   "size":  62650585
+                               }
+               }
+}
