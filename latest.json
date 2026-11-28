@@ -1,47 +1,45 @@
 {
-    "version":  "0.3.1",
+    "version":  "0.3.2",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "مثبّت حقيقي لـ Windows بلوجو طاير، وتحديث شغال جوه Program Files، وتشغيل طاير مع بداية Windows.\n• ملف تثبيت لـ Windows بدل الملف المضغوط: بيتسطب في Program Files\\Tayer وتقدر تختار مكان تاني\n• اختار وقت التثبيت: اختصار على سطح المكتب، وفي قائمة ابدأ، وتثبيته في شريط المهام\n• التحديث بقى بيشغّل المثبّت الجديد وبيطلب صلاحية الأدمن مرة واحدة، وبيفضل في نفس الفولدر ونفس الاختصارات\n• خيار في الإعدادات: شغّل طاير مع بداية Windows، وهيفتح لوحده جنب الساعة جاهز يستقبل\n• طاير مجاني ومن غير إعلانات ومن غير حساب\n• صفحة المستلمة بتعرض اسم الفولدر الحقيقي Tayer",
-                  "en":  "A real Windows installer with Tayer\u0027s logo, updates that work inside Program Files, and starting with Windows.\n• A Windows installer instead of a zip: installs into Program Files\\Tayer, or a folder you choose\n• Choose during setup: a desktop shortcut, a Start menu entry, and pinning to the taskbar\n• Updates now run the new installer, ask for admin rights once, and keep the same folder and shortcuts\n• A Settings option to start Tayer with Windows, quietly in the tray and ready to receive\n• Tayer is free, with no ads and no account\n• The Received page shows the real folder name, Tayer"
+                  "ar":  "النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة \"الجديد\" اللي مكانتش بتقفل.\n• النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث\n• لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير\n• الملفات المستلمة بقت بتتحفظ في Tayer\\Downloads وجواها Music وVideos وDocuments وFolders وOthers\n• تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره\n• تصليح رسالة \"الجديد في الإصدار\" اللي مكانتش بتقفل بعد أنيميشن الافتتاح",
+                  "en":  "Bluetooth transfers, a new save location you can change, and a fix for the What\u0027s new message that would not close.\n• Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings\n• When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster\n• Received files now go to Tayer\\Downloads with Music, Videos, Documents, Folders and Others inside\n• Change the save location in Settings, and the category folders are created inside the folder you pick\n• Fixed the What\u0027s new message that would not close after the launch animation"
               },
     "summary":  {
-                    "ar":  "مثبّت حقيقي لـ Windows بلوجو طاير، وتحديث شغال جوه Program Files، وتشغيل طاير مع بداية Windows.",
-                    "en":  "A real Windows installer with Tayer\u0027s logo, updates that work inside Program Files, and starting with Windows."
+                    "ar":  "النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة \"الجديد\" اللي مكانتش بتقفل.",
+                    "en":  "Bluetooth transfers, a new save location you can change, and a fix for the What\u0027s new message that would not close."
                 },
     "changes":  {
                     "ar":  [
-                               "ملف تثبيت لـ Windows بدل الملف المضغوط: بيتسطب في Program Files\\Tayer وتقدر تختار مكان تاني",
-                               "اختار وقت التثبيت: اختصار على سطح المكتب، وفي قائمة ابدأ، وتثبيته في شريط المهام",
-                               "التحديث بقى بيشغّل المثبّت الجديد وبيطلب صلاحية الأدمن مرة واحدة، وبيفضل في نفس الفولدر ونفس الاختصارات",
-                               "خيار في الإعدادات: شغّل طاير مع بداية Windows، وهيفتح لوحده جنب الساعة جاهز يستقبل",
-                               "طاير مجاني ومن غير إعلانات ومن غير حساب",
-                               "صفحة المستلمة بتعرض اسم الفولدر الحقيقي Tayer"
+                               "النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث",
+                               "لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير",
+                               "الملفات المستلمة بقت بتتحفظ في Tayer\\Downloads وجواها Music وVideos وDocuments وFolders وOthers",
+                               "تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره",
+                               "تصليح رسالة \"الجديد في الإصدار\" اللي مكانتش بتقفل بعد أنيميشن الافتتاح"
                            ],
                     "en":  [
-                               "A Windows installer instead of a zip: installs into Program Files\\Tayer, or a folder you choose",
-                               "Choose during setup: a desktop shortcut, a Start menu entry, and pinning to the taskbar",
-                               "Updates now run the new installer, ask for admin rights once, and keep the same folder and shortcuts",
-                               "A Settings option to start Tayer with Windows, quietly in the tray and ready to receive",
-                               "Tayer is free, with no ads and no account",
-                               "The Received page shows the real folder name, Tayer"
+                               "Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings",
+                               "When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster",
+                               "Received files now go to Tayer\\Downloads with Music, Videos, Documents, Folders and Others inside",
+                               "Change the save location in Settings, and the category folders are created inside the folder you pick",
+                               "Fixed the What\u0027s new message that would not close after the launch animation"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-windows-x64.zip",
-                                       "sha256":  "426b0979bb363518f0b08ca2f11c0f264a5673260dc3cd8d262812cd14fca056",
-                                       "size":  36469219
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-windows-x64.zip",
+                                       "sha256":  "bc62c27d5a12eeedb19c08bf8a88fa8ec096e982bbbbf93216daded237fe168f",
+                                       "size":  36494881
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-windows-setup.exe",
-                                             "sha256":  "f8375d3279519e2ee6a837d3809d83a2a61568a5cd9d9a3c9d58908249a98338",
-                                             "size":  43528699
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-windows-setup.exe",
+                                             "sha256":  "2169e30bb2c97ffca049493725f4ed21956d9c1f0d8765ca943b76abed88fe26",
+                                             "size":  43550811
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.1/Tayer-0.3.1-android.apk",
-                                   "sha256":  "16fa45fbb838663d95a8c3fc1b581c26992560b7c48770acbcb148dc442fc055",
-                                   "size":  66516320
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-android.apk",
+                                   "sha256":  "c709ff7cd135fded2bcba4ebab32d3a7efcbae2177d39aa65a53ebd7cfa5828a",
+                                   "size":  66703296
                                }
                }
 }

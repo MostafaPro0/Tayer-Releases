@@ -1,5 +1,27 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.3.2 · 2026-11-28
+
+### بالعربي
+
+النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة "الجديد" اللي مكانتش بتقفل.
+
+- النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث
+- لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير
+- الملفات المستلمة بقت بتتحفظ في Tayer\Downloads وجواها Music وVideos وDocuments وFolders وOthers
+- تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره
+- تصليح رسالة "الجديد في الإصدار" اللي مكانتش بتقفل بعد أنيميشن الافتتاح
+
+### English
+
+Bluetooth transfers, a new save location you can change, and a fix for the What's new message that would not close.
+
+- Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings
+- When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster
+- Received files now go to Tayer\Downloads with Music, Videos, Documents, Folders and Others inside
+- Change the save location in Settings, and the category folders are created inside the folder you pick
+- Fixed the What's new message that would not close after the launch animation
+
 ## 0.3.1 · 2026-11-28
 
 ### بالعربي
