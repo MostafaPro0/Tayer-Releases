@@ -6,7 +6,89 @@
 
   const birdImg = new Image();
   birdImg.decoding = "async";
+
+  let riggedParts = null;
+
+  function slicePolygonLayer(img, pointsNorm) {
+    const w = img.naturalWidth;
+    const h = img.naturalHeight;
+    const c = document.createElement("canvas");
+    c.width = w;
+    c.height = h;
+    const g = c.getContext("2d");
+    if (!g) return null;
+    g.beginPath();
+    pointsNorm.forEach(([nx, ny], idx) => {
+      if (idx === 0) g.moveTo(nx * w, ny * h);
+      else g.lineTo(nx * w, ny * h);
+    });
+    g.closePath();
+    g.clip();
+    g.drawImage(img, 0, 0, w, h);
+    return c;
+  }
+
+  function makeDarkenedClone(sourceCanvas) {
+    const c = document.createElement("canvas");
+    c.width = sourceCanvas.width;
+    c.height = sourceCanvas.height;
+    const g = c.getContext("2d");
+    if (!g) return null;
+    g.drawImage(sourceCanvas, 0, 0);
+    g.globalCompositeOperation = "source-atop";
+    g.fillStyle = "rgba(4, 14, 18, 0.34)";
+    g.fillRect(0, 0, c.width, c.height);
+    return c;
+  }
+
+  function buildRiggedParts() {
+    if (riggedParts || !birdImg.complete || birdImg.naturalWidth === 0) return;
+    const leftPts = [
+      [0.000, 0.000],
+      [0.442, 0.000],
+      [0.442, 0.274],
+      [0.486, 0.305],
+      [0.472, 0.398],
+      [0.432, 0.436],
+      [0.000, 0.455],
+    ];
+    const rightPts = leftPts.map(([x, y]) => [1 - x, y]);
+    const bodyPts = [
+      [0.440, 0.180],
+      [0.560, 0.180],
+      [0.558, 0.276],
+      [0.568, 0.335],
+      [0.558, 0.436],
+      [0.620, 1.000],
+      [0.380, 1.000],
+      [0.442, 0.436],
+      [0.432, 0.335],
+      [0.442, 0.276],
+    ];
+    const left = slicePolygonLayer(birdImg, leftPts);
+    const right = slicePolygonLayer(birdImg, rightPts);
+    const body = slicePolygonLayer(birdImg, bodyPts);
+    if (left && right && body) {
+      riggedParts = {
+        left,
+        right,
+        body,
+        leftShade: makeDarkenedClone(left),
+        rightShade: makeDarkenedClone(right),
+      };
+    }
+  }
+
+  birdImg.addEventListener("load", buildRiggedParts);
   birdImg.src = BIRD_SRC;
+
+  function computeFlapWave(phase) {
+    const p = phase - Math.floor(phase);
+    if (p < 0.38) {
+      return Math.cos(Math.PI * (p / 0.38));
+    }
+    return -Math.cos(Math.PI * ((p - 0.38) / 0.62));
+  }
 
   function isDarkTheme() {
     return document.documentElement.dataset.theme === "dark";
@@ -186,7 +268,42 @@
     }
 
     if (birdImg.complete && birdImg.naturalWidth > 0) {
-      ctx.drawImage(birdImg, -birdSize / 2, -birdSize / 2, birdSize, birdSize);
+      buildRiggedParts();
+      if (riggedParts) {
+        const tuck = clamp(boost > 0.78 ? (boost - 0.78) / 0.22 : 0, 0, 1);
+        const flap = lerp(computeFlapWave(timeSec * 4.6), -0.92, tuck);
+        const sweepDeg = flap >= 0 ? flap * 19 : flap * 25;
+        const sweepRad = (sweepDeg * Math.PI) / 180;
+        const wingScaleX = 0.56 + 0.5 * ((flap + 1) * 0.5);
+        const downstrokeShade = clamp((1 - flap) * 0.42, 0, 0.85);
+        const surgeY = -birdSize * 0.024 * ((1 - flap) * 0.5) * (1 - tuck);
+
+        ctx.save();
+        ctx.translate(0, surgeY);
+
+        const drawWing = (wingCanvas, shadeCanvas, pivotNormX, angleRad) => {
+          const px = (pivotNormX - 0.5) * birdSize;
+          const py = (0.335 - 0.5) * birdSize;
+          ctx.save();
+          ctx.translate(px, py);
+          ctx.scale(wingScaleX, 1);
+          ctx.rotate(angleRad);
+          ctx.translate(-px, -py);
+          ctx.drawImage(wingCanvas, -birdSize / 2, -birdSize / 2, birdSize, birdSize);
+          if (shadeCanvas && downstrokeShade > 0.02) {
+            ctx.globalAlpha = opacity * downstrokeShade;
+            ctx.drawImage(shadeCanvas, -birdSize / 2, -birdSize / 2, birdSize, birdSize);
+          }
+          ctx.restore();
+        };
+
+        drawWing(riggedParts.left, riggedParts.leftShade, 0.442, sweepRad);
+        drawWing(riggedParts.right, riggedParts.rightShade, 0.558, -sweepRad);
+        ctx.drawImage(riggedParts.body, -birdSize / 2, -birdSize / 2, birdSize, birdSize);
+        ctx.restore();
+      } else {
+        ctx.drawImage(birdImg, -birdSize / 2, -birdSize / 2, birdSize, birdSize);
+      }
     }
 
     ctx.restore();

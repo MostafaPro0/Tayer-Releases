@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.5.1 · 2026-11-28
+
+### بالعربي
+
+طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.
+
+- جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو
+- إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال
+- موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين
+
+### English
+
+The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones.
+
+- Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo
+- Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on
+- The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo
+
 ## 0.5.0 · 2026-11-28
 
 ### بالعربي

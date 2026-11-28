@@ -1,47 +1,41 @@
 {
-    "version":  "0.5.0",
+    "version":  "0.5.1",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "الاستقبال من الأجهزة المقترنة بس، والاقتران بكود QR أو بطلب اقتران، وصفحات للأذونات.\n• الإعداد الجديد \"الاستقبال من الأجهزة المقترنة بس\" شغال من الأول: أي جهاز مش مقترن مش هيقدر يبعتلك حاجة\n• اقترن بأي جهاز من قايمته في صفحة الأجهزة، أو بتصوير كود QR\n• لو جهاز مش مقترن حاول يبعتلك، بيجيلك إشعار فيه زرار \"اقترن\"\n• صفحات جديدة للأذونات في الإعدادات: الأجهزة المقترنة والأجهزة المسموحلها تتصفح، وتقدر تشيل أي إذن منها\n• كل جهاز بيثبت هويته بشهادته، فمحدش يقدر ينتحل شخصية جهاز مقترن\n• مهم: حدّث كل أجهزتك لـ 0.5.0 عشان تقدر تنقل بينها",
-                  "en":  "Receive from paired devices only, pair with a QR code or a pair request, and new permission pages.\n• The new \"Receive from paired devices only\" setting is on by default: devices you haven\u0027t paired with can\u0027t send you anything\n• Pair with any device from its menu on the Devices page, or by scanning a QR code\n• When a device you haven\u0027t paired with tries to send you something, you get a notification with a Pair button\n• New permission pages in Settings: paired devices and devices allowed to browse, each with a way to remove access\n• Every device proves who it is with its certificate, so nobody can pretend to be a paired device\n• Important: update all your devices to 0.5.0 so they can keep transferring to each other"
+                  "ar":  "طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.\n• جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو\n• إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال\n• موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين",
+                  "en":  "The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones.\n• Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo\n• Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on\n• The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo"
               },
     "summary":  {
-                    "ar":  "الاستقبال من الأجهزة المقترنة بس، والاقتران بكود QR أو بطلب اقتران، وصفحات للأذونات.",
-                    "en":  "Receive from paired devices only, pair with a QR code or a pair request, and new permission pages."
+                    "ar":  "طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.",
+                    "en":  "The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones."
                 },
     "changes":  {
                     "ar":  [
-                               "الإعداد الجديد \"الاستقبال من الأجهزة المقترنة بس\" شغال من الأول: أي جهاز مش مقترن مش هيقدر يبعتلك حاجة",
-                               "اقترن بأي جهاز من قايمته في صفحة الأجهزة، أو بتصوير كود QR",
-                               "لو جهاز مش مقترن حاول يبعتلك، بيجيلك إشعار فيه زرار \"اقترن\"",
-                               "صفحات جديدة للأذونات في الإعدادات: الأجهزة المقترنة والأجهزة المسموحلها تتصفح، وتقدر تشيل أي إذن منها",
-                               "كل جهاز بيثبت هويته بشهادته، فمحدش يقدر ينتحل شخصية جهاز مقترن",
-                               "مهم: حدّث كل أجهزتك لـ 0.5.0 عشان تقدر تنقل بينها"
+                               "جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو",
+                               "إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال",
+                               "موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين"
                            ],
                     "en":  [
-                               "The new \"Receive from paired devices only\" setting is on by default: devices you haven\u0027t paired with can\u0027t send you anything",
-                               "Pair with any device from its menu on the Devices page, or by scanning a QR code",
-                               "When a device you haven\u0027t paired with tries to send you something, you get a notification with a Pair button",
-                               "New permission pages in Settings: paired devices and devices allowed to browse, each with a way to remove access",
-                               "Every device proves who it is with its certificate, so nobody can pretend to be a paired device",
-                               "Important: update all your devices to 0.5.0 so they can keep transferring to each other"
+                               "Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo",
+                               "Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on",
+                               "The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.0/Tayer-0.5.0-windows-x64.zip",
-                                       "sha256":  "67a76eb9300be31c9fdaf88d88f7145d12b90fcbb0e1438a5f290e9a14855e07",
-                                       "size":  38384919
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-windows-x64.zip",
+                                       "sha256":  "f1e06bf72a8a06def67323edf9b65baec6198cc367cc5d15766996713ffdc872",
+                                       "size":  38386922
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.0/Tayer-0.5.0-windows-setup.exe",
-                                             "sha256":  "db4bce863fb5e77b115e92272779a14d0fc55fdf5a17f9d5dfcc4d6429169db9",
-                                             "size":  45420568
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-windows-setup.exe",
+                                             "sha256":  "3f56133489fa9019c3adbbf929e1e7bb935ff15a95af2a283c796001f204e2a4",
+                                             "size":  45421523
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.0/Tayer-0.5.0-android.apk",
-                                   "sha256":  "d28ce9e9e60efd31dd7b3d94e306c67cef9dd7a00b329219015d9e9b3c1d72f4",
-                                   "size":  86166870
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-android.apk",
+                                   "sha256":  "dfebd928b36520fdf810ee939b16d23d0b8af3a25a2ededd0fa3050eadaa4a08",
+                                   "size":  86167306
                                }
                }
 }
