@@ -1,39 +1,39 @@
 {
-    "version":  "0.5.2",
+    "version":  "0.5.3",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "رسالة واضحة لما الإنترنت يكون فاصل وانت بتدور على تحديث.\n• لو الإنترنت فاصل، صفحة التحديثات بتقولك \"مفيش إنترنت\" بدل رسالة خطأ تقنية\n• لو سيرفر التحديثات مش بيرد، بتظهرلك رسالة واضحة إنك تجرب تاني بعد شوية",
-                  "en":  "A clear message when you check for updates without internet.\n• When the internet is off, the updates section says you\u0027re not connected instead of showing a technical error\n• When the update server doesn\u0027t answer, you get a clear message to try again in a little while"
+                  "ar":  "تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.\n• تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة\n• حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة",
+                  "en":  "Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see.\n• Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly\n• Smoother wingbeat rhythm on the launch screen and the device search radar"
               },
     "summary":  {
-                    "ar":  "رسالة واضحة لما الإنترنت يكون فاصل وانت بتدور على تحديث.",
-                    "en":  "A clear message when you check for updates without internet."
+                    "ar":  "تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.",
+                    "en":  "Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see."
                 },
     "changes":  {
                     "ar":  [
-                               "لو الإنترنت فاصل، صفحة التحديثات بتقولك \"مفيش إنترنت\" بدل رسالة خطأ تقنية",
-                               "لو سيرفر التحديثات مش بيرد، بتظهرلك رسالة واضحة إنك تجرب تاني بعد شوية"
+                               "تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة",
+                               "حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة"
                            ],
                     "en":  [
-                               "When the internet is off, the updates section says you\u0027re not connected instead of showing a technical error",
-                               "When the update server doesn\u0027t answer, you get a clear message to try again in a little while"
+                               "Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly",
+                               "Smoother wingbeat rhythm on the launch screen and the device search radar"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-windows-x64.zip",
-                                       "sha256":  "25b80813c576a0dae4cf2b8849946b5cf2c48696a13105742b610018846aae1d",
-                                       "size":  38388141
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-x64.zip",
+                                       "sha256":  "91909d3ca652f2de39696598bba3ded5cba6d176f051553cb9ee9dd649680a37",
+                                       "size":  38388398
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-windows-setup.exe",
-                                             "sha256":  "e70befe59f89557fe522a2381e1bffa3b5977c6329e2da0cf9e38f9f77a03e39",
-                                             "size":  45427489
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-setup.exe",
+                                             "sha256":  "cf6faafe05e42400c581fb3a42ff81f7ad3ad33765b6ab3d143b07b91a0fcf0a",
+                                             "size":  45427457
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-android.apk",
-                                   "sha256":  "9818204d23abd7909bc233f2a0cf2499e25a47197bb6c6571d59a7ff824463ec",
-                                   "size":  86183974
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-android.apk",
+                                   "sha256":  "785fa6b64cd5e3d3f45352aaa255f64bf775a2392d704fa410c6f63ceec8c136",
+                                   "size":  86184210
                                }
                }
 }

@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.5.3 · 2026-11-28
+
+### بالعربي
+
+تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.
+
+- تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة
+- حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة
+
+### English
+
+Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see.
+
+- Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly
+- Smoother wingbeat rhythm on the launch screen and the device search radar
+
 ## 0.5.2 · 2026-11-28
 
 ### بالعربي
