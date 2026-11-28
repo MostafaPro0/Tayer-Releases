@@ -1,47 +1,49 @@
 {
-    "version":  "0.3.3",
+    "version":  "0.4.0",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "صفحة نقل جديدة بتعرض كل ملف ونوعه مع معاينة الصور والفيديو، وقايمة جانبية جديدة، وطاير بيفتح لوحده بعد التحديث على الكمبيوتر.\n• كل نقل بيعرض ملفاته بأيقونة نوعها وحجمها، والصور بتظهر بصورة مصغرة\n• معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها\n• لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا\n• الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل\n• قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو\n• بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده",
-                  "en":  "A new Transfers page that lists each file with its type and previews pictures and videos, a new side navigation, and Tayer reopens by itself after a Windows update.\n• Each transfer lists its files with a type icon and size, with thumbnails for pictures\n• Preview pictures and videos inside the app, and other files open in their own app\n• A file that was moved or deleted says it can\u0027t be opened from here\n• Transfer cards show only the device name and size, plus speed while sending\n• A new side navigation on large screens and a new logo animation\n• After an update installs on Windows, Tayer opens again by itself"
+                  "ar":  "الاتصال بكود QR وشبكة مباشرة من غير راوتر، و\"إرسال بطاير\" من كليك يمين في Windows، والموافقة على الملفات من الإشعار على الموبايل.\n• اتصل بأي جهاز بكود QR: جهاز يعرض الكود والموبايل يصوّره، ويتوصلوا حتى لو الراوتر مانع ظهور الأجهزة\n• من غير واي فاي مشترك؟ شغّل \"شبكة واي فاي مباشرة\" من شاشة الكود، والموبايل اللي بيصوّر بيدخلها لوحده\n• في Windows: كليك يمين على ملفات أو فولدرات واختار \"إرسال بطاير\"، وبعدين اختار الجهاز أو اعرض الكود\n• لما حد يبعتلك ملفات على الموبايل، تقدر توافق أو ترفض من الإشعار نفسه من غير ما تفتح طاير\n• صفحة المستلمة بتتحدث لوحدها أول ما ملف يوصل، وفيها زرار تحديث\n• النور حوالين أيقونة الصفحة المختارة بقى أهدى\n• طاير على الكمبيوتر بقى نسخة واحدة بس، ولو فتحته تاني بيظهرلك المفتوح",
+                  "en":  "Connect with a QR code and a direct network without a router, Send with Tayer from the Windows right-click menu, and accept files from the phone notification.\n• Connect to any device with a QR code: one device shows the code and the phone scans it, even when the router hides devices from each other\n• No shared Wi-Fi? Turn on \"Create a direct Wi-Fi network\" on the code screen and the phone that scans joins it by itself\n• On Windows: right-click files or folders and choose \"Send with Tayer\", then pick a device or show your code\n• When someone sends you files on your phone, accept or decline right from the notification without opening Tayer\n• The Received page refreshes by itself as soon as a file arrives, and has a refresh button\n• A softer glow around the selected page icon\n• Tayer on Windows runs as a single copy, and opening it again brings the running one to the front"
               },
     "summary":  {
-                    "ar":  "صفحة نقل جديدة بتعرض كل ملف ونوعه مع معاينة الصور والفيديو، وقايمة جانبية جديدة، وطاير بيفتح لوحده بعد التحديث على الكمبيوتر.",
-                    "en":  "A new Transfers page that lists each file with its type and previews pictures and videos, a new side navigation, and Tayer reopens by itself after a Windows update."
+                    "ar":  "الاتصال بكود QR وشبكة مباشرة من غير راوتر، و\"إرسال بطاير\" من كليك يمين في Windows، والموافقة على الملفات من الإشعار على الموبايل.",
+                    "en":  "Connect with a QR code and a direct network without a router, Send with Tayer from the Windows right-click menu, and accept files from the phone notification."
                 },
     "changes":  {
                     "ar":  [
-                               "كل نقل بيعرض ملفاته بأيقونة نوعها وحجمها، والصور بتظهر بصورة مصغرة",
-                               "معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها",
-                               "لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا",
-                               "الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل",
-                               "قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو",
-                               "بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده"
+                               "اتصل بأي جهاز بكود QR: جهاز يعرض الكود والموبايل يصوّره، ويتوصلوا حتى لو الراوتر مانع ظهور الأجهزة",
+                               "من غير واي فاي مشترك؟ شغّل \"شبكة واي فاي مباشرة\" من شاشة الكود، والموبايل اللي بيصوّر بيدخلها لوحده",
+                               "في Windows: كليك يمين على ملفات أو فولدرات واختار \"إرسال بطاير\"، وبعدين اختار الجهاز أو اعرض الكود",
+                               "لما حد يبعتلك ملفات على الموبايل، تقدر توافق أو ترفض من الإشعار نفسه من غير ما تفتح طاير",
+                               "صفحة المستلمة بتتحدث لوحدها أول ما ملف يوصل، وفيها زرار تحديث",
+                               "النور حوالين أيقونة الصفحة المختارة بقى أهدى",
+                               "طاير على الكمبيوتر بقى نسخة واحدة بس، ولو فتحته تاني بيظهرلك المفتوح"
                            ],
                     "en":  [
-                               "Each transfer lists its files with a type icon and size, with thumbnails for pictures",
-                               "Preview pictures and videos inside the app, and other files open in their own app",
-                               "A file that was moved or deleted says it can\u0027t be opened from here",
-                               "Transfer cards show only the device name and size, plus speed while sending",
-                               "A new side navigation on large screens and a new logo animation",
-                               "After an update installs on Windows, Tayer opens again by itself"
+                               "Connect to any device with a QR code: one device shows the code and the phone scans it, even when the router hides devices from each other",
+                               "No shared Wi-Fi? Turn on \"Create a direct Wi-Fi network\" on the code screen and the phone that scans joins it by itself",
+                               "On Windows: right-click files or folders and choose \"Send with Tayer\", then pick a device or show your code",
+                               "When someone sends you files on your phone, accept or decline right from the notification without opening Tayer",
+                               "The Received page refreshes by itself as soon as a file arrives, and has a refresh button",
+                               "A softer glow around the selected page icon",
+                               "Tayer on Windows runs as a single copy, and opening it again brings the running one to the front"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-windows-x64.zip",
-                                       "sha256":  "387a2466061ff45da456426d73d6d832c2adef522170904f4195b0e38d47cfa9",
-                                       "size":  36638940
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.4.0/Tayer-0.4.0-windows-x64.zip",
+                                       "sha256":  "0f37bbe69532e3a829a376f58fdbf6eb00004e28f81fe02a155547dd9d2433e0",
+                                       "size":  15944526
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-windows-setup.exe",
-                                             "sha256":  "fe362165514e8fb011bb4c375fde452a82a28294aded1cfb4b7b83d636101df7",
-                                             "size":  43696914
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.4.0/Tayer-0.4.0-windows-setup.exe",
+                                             "sha256":  "a162b44360bcea4374293ecbd8d44f9ee41b644ba446802e2d0e49119988926d",
+                                             "size":  23238333
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-android.apk",
-                                   "sha256":  "09a23b7117801fbbabfb0202f9196d51556a85d29e3f70f023152bef5486be9e",
-                                   "size":  68052087
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.4.0/Tayer-0.4.0-android.apk",
+                                   "sha256":  "1d0742e3bede8d67a871a65127ce4078275bba6c0225a1ae7c00cc6f33858d6b",
+                                   "size":  85786746
                                }
                }
 }

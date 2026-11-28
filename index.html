@@ -4,89 +4,241 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>طاير · Tayer — تحميل</title>
-<meta name="description" content="طاير: نقل ملفات سريع جدًا بين الكمبيوتر والموبايل على نفس الشبكة.">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="description" content="طاير: نقل ملفات فائق السرعة بين الكمبيوتر والموبايل عبر الشبكة المحلية بدون إنترنت وبتشفير كامل.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="./">
-    <img src="icon.svg" alt="" width="36" height="36">
-    <span data-i18n="brand">طاير</span>
-  </a>
-  <button class="lang" id="language-toggle" type="button">English</button>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./">
+      <img class="brand-logo" src="logo.png" alt="" width="38" height="38">
+      <span class="brand-name" data-i18n="brand">طاير</span>
+      <span class="version-pill" id="header-version" hidden></span>
+    </a>
+
+    <div class="header-actions">
+      <a class="nav-link" href="https://github.com/MostafaPro0/Tayer-Releases/releases" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2"/></svg>
+        <span class="nav-link-text" data-i18n="releasesShort">الإصدارات</span>
+      </a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+      </button>
+      <button class="lang-btn" id="language-toggle" type="button">English</button>
+    </div>
+  </div>
 </header>
 
 <main>
   <section class="hero">
-    <h1 data-i18n="headline">انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة</h1>
-    <p class="lead" data-i18n="lead">على نفس الواي فاي أو كابل الشبكة. من غير إنترنت، ومن غير حساب، ومن غير إعلانات، ومشفّر من الطرفين.</p>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 data-i18n="headline">انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة للشبكة</h1>
+        <p class="lead" data-i18n="lead">عبر الواي فاي أو كابل الشبكة أو نقطة الاتصال مباشرة. بدون إنترنت، وبدون حساب، وبدون إعلانات، مع تشفير كامل واستكمال تلقائي للنقل.</p>
 
-    <div class="primary" id="primary-download" hidden>
-      <a class="button" id="primary-link" href="#">
-        <span class="button-icon" id="primary-icon"></span>
-        <span>
-          <strong id="primary-label"></strong>
-          <small id="primary-meta"></small>
-        </span>
-      </a>
-      <p class="detected" id="detected-note"></p>
-    </div>
+        <div class="hero-cta-group">
+          <div class="primary-wrap" id="primary-download" hidden>
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" id="primary-link" href="#">
+                <span class="btn-icon" id="primary-icon" aria-hidden="true"></span>
+                <span class="btn-text">
+                  <strong id="primary-label"></strong>
+                  <small id="primary-meta"></small>
+                </span>
+              </a>
+              <a class="btn btn-outline" href="#downloads" data-i18n="otherPlatforms">كل الأنظمة ↓</a>
+            </div>
+            <p class="detected-note" id="detected-note"></p>
+          </div>
 
-    <p class="unsupported" id="unsupported-note" hidden></p>
-  </section>
+          <div class="fallback-wrap" id="fallback-download">
+            <a class="btn btn-primary btn-lg" href="#downloads">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>
+              <span data-i18n="choosePlatform">اختر نسختك للتحميل</span>
+            </a>
+          </div>
 
-  <section class="platforms" aria-labelledby="all-downloads">
-    <h2 id="all-downloads" data-i18n="allDownloads">كل التنزيلات</h2>
-    <div class="cards">
-      <article class="card" id="card-windows">
-        <img src="screenshots/windows.png" alt="" loading="lazy">
-        <div class="card-body">
-          <h3>Windows</h3>
-          <p data-i18n="windowsHint">ويندوز 10 و11 بنظام 64 بت. شغّل ملف التثبيت وكمّل الخطوات.</p>
-          <a class="button secondary" data-asset="windows-x64-setup" href="#">
-            <span data-i18n="downloadWindows">تحميل لـ Windows</span>
-            <small data-size="windows-x64-setup"></small>
-          </a>
+          <p class="unsupported-note" id="unsupported-note" hidden></p>
         </div>
-      </article>
-      <article class="card" id="card-android">
-        <img src="screenshots/android.png" alt="" loading="lazy">
-        <div class="card-body">
-          <h3>Android</h3>
-          <p data-i18n="androidHint">Android 7.0 أو أحدث. افتح الملف واسمح بالتثبيت من المتصفح.</p>
-          <a class="button secondary" data-asset="android" href="#">
-            <span data-i18n="downloadAndroid">تحميل APK</span>
-            <small data-size="android"></small>
-          </a>
-        </div>
-      </article>
+
+        <dl class="spec-strip">
+          <div class="spec-item">
+            <dt>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg>
+              <span data-i18n="spec1Title">سرعة الشبكة الكاملة</span>
+            </dt>
+            <dd data-i18n="spec1Desc">Wi-Fi أو Ethernet أو Hotspot بدون إنترنت</dd>
+          </div>
+          <div class="spec-item">
+            <dt>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <span data-i18n="spec2Title">تشفير طرف لطرف</span>
+            </dt>
+            <dd data-i18n="spec2Desc">اتصال مباشر بدون أي خوادم سحابية</dd>
+          </div>
+          <div class="spec-item">
+            <dt>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              <span data-i18n="spec3Title">استكمال تلقائي</span>
+            </dt>
+            <dd data-i18n="spec3Desc">يكمل الملفات الكبيرة من حيث توقفت</dd>
+          </div>
+          <div class="spec-item">
+            <dt>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span data-i18n="spec4Title">مجاني ونظيف</span>
+            </dt>
+            <dd data-i18n="spec4Desc">بدون تسجيل حساب وبدون أي إعلانات</dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="hero-stage">
+        <img src="screenshots/hero-devices.png" alt="Tayer running on Windows PC and Android phone" width="1600" height="1060">
+      </figure>
     </div>
   </section>
 
-  <section class="whats-new" id="whats-new" hidden>
-    <h2 id="whats-new-title"></h2>
-    <p id="whats-new-summary"></p>
-    <ul id="whats-new-changes"></ul>
-    <p class="links">
-      <a href="CHANGELOG.md" data-i18n="fullChangelog">كل الإصدارات</a>
-      ·
-      <a href="https://github.com/MostafaPro0/Tayer-Releases/releases" data-i18n="releasesPage">صفحة الإصدارات على GitHub</a>
-    </p>
+  <section class="platforms" id="downloads" aria-labelledby="all-downloads">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="all-downloads" data-i18n="allDownloads">كل التنزيلات</h2>
+        <p class="section-sub" data-i18n="downloadsSub">ثبّت طاير على الكمبيوتر والموبايل لتبدأ الإرسال والاستقبال فورًا.</p>
+      </div>
+
+      <div class="platform-grid">
+        <article class="platform-card" id="card-windows">
+          <div class="card-media">
+            <img src="screenshots/windows.png" alt="Tayer for Windows desktop preview" width="1600" height="1000" loading="lazy">
+            <span class="rec-badge" data-i18n="recommendedBadge">مقترح لجهازك</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <div class="os-heading">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10 4.5v7H3zM11 4.3 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>
+                <h3>Windows</h3>
+              </div>
+              <span class="req-tag">Windows 10 / 11 · x64</span>
+            </div>
+
+            <p class="card-desc" data-i18n="windowsHint">ويندوز 10 و11 بنظام 64 بت. شغّل مثبّت البرنامج وكمّل الخطوات، أو استخدم النسخة المحمولة بدون تثبيت.</p>
+
+            <div class="card-actions">
+              <a class="btn btn-primary" data-asset="windows-x64-setup" href="https://github.com/MostafaPro0/Tayer-Releases/releases/latest">
+                <span data-i18n="downloadWindows">تحميل مثبّت Windows</span>
+                <small class="size-tag" data-size="windows-x64-setup"></small>
+              </a>
+              <a class="btn btn-subtle" id="portable-windows-btn" data-asset="windows-x64" href="https://github.com/MostafaPro0/Tayer-Releases/releases/latest" hidden>
+                <span data-i18n="downloadPortable">نسخة ZIP محمولة</span>
+                <small class="size-tag" data-size="windows-x64"></small>
+              </a>
+            </div>
+
+            <div class="checksum-bar" data-sha-box="windows-x64-setup" hidden>
+              <span class="checksum-label">SHA-256</span>
+              <code class="checksum-code" data-sha="windows-x64-setup"></code>
+              <button class="copy-btn" type="button" data-copy-sha="windows-x64-setup" data-i18n="copyHash">نسخ</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="platform-card" id="card-android">
+          <div class="card-media">
+            <img src="screenshots/android.png" alt="Tayer for Android smartphone preview" width="1600" height="1000" loading="lazy">
+            <span class="rec-badge" data-i18n="recommendedBadge">مقترح لجهازك</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <div class="os-heading">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 18a1 1 0 0 0 1 1h1v3h2v-3h4v3h2v-3h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.5 2.2l1.3-1.3-.7-.7-1.5 1.5A5.9 5.9 0 0 0 12 1a5.9 5.9 0 0 0-2.6.7L7.9.2l-.7.7 1.3 1.3A6 6 0 0 0 6 7h12a6 6 0 0 0-2.5-4.8M10 5H9V4h1zm5 0h-1V4h1z"/></svg>
+                <h3>Android</h3>
+              </div>
+              <span class="req-tag">Android 7.0+ · APK</span>
+            </div>
+
+            <p class="card-desc" data-i18n="androidHint">أندرويد 7.0 أو أحدث. افتح ملف الـ APK بعد التحميل واسمح بالتثبيت من المتصفح أو مدير الملفات.</p>
+
+            <div class="card-actions">
+              <a class="btn btn-primary" data-asset="android" href="https://github.com/MostafaPro0/Tayer-Releases/releases/latest">
+                <span data-i18n="downloadAndroid">تحميل ملف APK</span>
+                <small class="size-tag" data-size="android"></small>
+              </a>
+            </div>
+
+            <div class="checksum-bar" data-sha-box="android" hidden>
+              <span class="checksum-label">SHA-256</span>
+              <code class="checksum-code" data-sha="android"></code>
+              <button class="copy-btn" type="button" data-copy-sha="android" data-i18n="copyHash">نسخ</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
 
-  <section class="steps">
-    <h2 data-i18n="howTitle">إزاي تستخدمه</h2>
-    <ol>
-      <li data-i18n="step1">ثبّت طاير على الجهازين.</li>
-      <li data-i18n="step2">وصّلهم بنفس الواي فاي أو الكابل أو الـ Hotspot.</li>
-      <li data-i18n="step3">اختار الجهاز من القائمة وابعت الملفات، والطرف التاني يوافق.</li>
-    </ol>
+  <section class="details-section">
+    <div class="container details-grid">
+      <div class="steps-panel">
+        <h2 data-i18n="howTitle">إزاي تستخدمه</h2>
+        <ol class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <strong data-i18n="step1Title">ثبّت طاير على الجهازين</strong>
+              <p data-i18n="step1">نزّل نسخة Windows على الكمبيوتر وملف الـ APK على الموبايل.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <strong data-i18n="step2Title">وصّلهم على نفس الشبكة</strong>
+              <p data-i18n="step2">نفس الواي فاي أو كابل الشبكة أو نقطة اتصال الموبايل (Hotspot) بدون حاجة للإنترنت.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <strong data-i18n="step3Title">اختار الجهاز وابعت فورًا</strong>
+              <p data-i18n="step3">هيظهر الجهاز التاني تلقائيًا؛ اختار ملفاتك أو فولدراتك والطرف التاني يوافق على الاستلام.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="whats-new-panel" id="whats-new" hidden>
+        <div class="whats-new-head">
+          <h2 id="whats-new-title"></h2>
+          <span class="date-tag" id="whats-new-date"></span>
+        </div>
+        <p class="whats-new-summary" id="whats-new-summary"></p>
+        <ul class="whats-new-list" id="whats-new-changes"></ul>
+        <div class="whats-new-links">
+          <a href="CHANGELOG.md" data-i18n="fullChangelog">سجل كل الإصدارات</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/MostafaPro0/Tayer-Releases/releases" target="_blank" rel="noopener" data-i18n="releasesPage">صفحة الإصدارات على GitHub</a>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="bottom">
-  <span id="footer-version"></span>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="" width="24" height="24">
+      <span id="footer-version">طاير · Tayer</span>
+    </div>
+    <div class="footer-links">
+      <a href="CHANGELOG.md" data-i18n="fullChangelog">سجل كل الإصدارات</a>
+      <a href="https://github.com/MostafaPro0/Tayer-Releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
+    </div>
+  </div>
 </footer>
 
 <script src="download.js"></script>

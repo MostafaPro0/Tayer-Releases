@@ -1,63 +1,102 @@
 (() => {
   const MANIFEST_URL = "latest.json";
   const LANGUAGE_KEY = "tayer-language";
+  const THEME_KEY = "tayer-theme";
 
   const TEXT = {
     ar: {
       brand: "طاير",
-      headline: "انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة",
-      lead: "على نفس الواي فاي أو كابل الشبكة. من غير إنترنت، ومن غير حساب، ومن غير إعلانات، ومشفّر من الطرفين.",
+      releasesShort: "الإصدارات",
+      headline: "انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة للشبكة",
+      lead: "عبر الواي فاي أو كابل الشبكة أو نقطة الاتصال مباشرة. بدون إنترنت، وبدون حساب، وبدون إعلانات، مع تشفير كامل واستكمال تلقائي للنقل.",
+      otherPlatforms: "كل الأنظمة ↓",
+      choosePlatform: "اختر نسختك للتحميل",
+      spec1Title: "سرعة الشبكة الكاملة",
+      spec1Desc: "Wi-Fi أو Ethernet أو Hotspot بدون إنترنت",
+      spec2Title: "تشفير طرف لطرف",
+      spec2Desc: "اتصال مباشر بدون أي خوادم سحابية",
+      spec3Title: "استكمال تلقائي",
+      spec3Desc: "يكمل الملفات الكبيرة من حيث توقفت",
+      spec4Title: "مجاني ونظيف",
+      spec4Desc: "بدون تسجيل حساب وبدون أي إعلانات",
       allDownloads: "كل التنزيلات",
-      windowsHint: "ويندوز 10 و11 بنظام 64 بت. شغّل ملف التثبيت وكمّل الخطوات.",
-      androidHint: "Android 7.0 أو أحدث. افتح الملف واسمح بالتثبيت من المتصفح.",
-      downloadWindows: "تحميل لـ Windows",
-      downloadAndroid: "تحميل APK",
-      fullChangelog: "كل الإصدارات",
+      downloadsSub: "ثبّت طاير على الكمبيوتر والموبايل لتبدأ الإرسال والاستقبال فورًا.",
+      recommendedBadge: "مقترح لجهازك",
+      windowsHint: "ويندوز 10 و11 بنظام 64 بت. شغّل مثبّت البرنامج وكمّل الخطوات، أو استخدم النسخة المحمولة بدون تثبيت.",
+      androidHint: "أندرويد 7.0 أو أحدث. افتح ملف الـ APK بعد التحميل واسمح بالتثبيت من المتصفح أو مدير الملفات.",
+      downloadWindows: "تحميل مثبّت Windows",
+      downloadPortable: "نسخة ZIP محمولة",
+      downloadAndroid: "تحميل ملف APK",
+      copyHash: "نسخ",
+      copiedHash: "تم النسخ ✓",
+      fullChangelog: "سجل كل الإصدارات",
       releasesPage: "صفحة الإصدارات على GitHub",
       howTitle: "إزاي تستخدمه",
-      step1: "ثبّت طاير على الجهازين.",
-      step2: "وصّلهم بنفس الواي فاي أو الكابل أو الـ Hotspot.",
-      step3: "اختار الجهاز من القائمة وابعت الملفات، والطرف التاني يوافق.",
+      step1Title: "ثبّت طاير على الجهازين",
+      step1: "نزّل نسخة Windows على الكمبيوتر وملف الـ APK على الموبايل.",
+      step2Title: "وصّلهم على نفس الشبكة",
+      step2: "نفس الواي فاي أو كابل الشبكة أو نقطة اتصال الموبايل (Hotspot) بدون حاجة للإنترنت.",
+      step3Title: "اختار الجهاز وابعت فورًا",
+      step3: "هيظهر الجهاز التاني تلقائيًا؛ اختار ملفاتك أو فولدراتك والطرف التاني يوافق على الاستلام.",
       primaryWindows: "تحميل طاير لـ Windows",
       primaryAndroid: "تحميل طاير لـ Android",
-      detectedWindows: "اخترنالك نسخة Windows لأنك فاتح من كمبيوتر Windows.",
-      detectedAndroid: "اخترنالك ملف APK لأنك فاتح من موبايل Android.",
-      unsupported: "طاير لسه مش متاح على جهازك ده. نزّله على كمبيوتر Windows أو موبايل Android من تحت.",
+      detectedWindows: "اخترنالك مثبّت Windows تلقائيًا لأنك فاتح من كمبيوتر Windows.",
+      detectedAndroid: "اخترنالك ملف APK تلقائيًا لأنك فاتح من موبايل Android.",
+      unsupported: "طاير متاح حاليًا لأجهزة Windows و Android — تقدر تحمّلهم مباشرة من الأسفل.",
       version: (version) => `الإصدار ${version}`,
-      whatsNew: (version) => `الجديد في ${version}`,
+      whatsNew: (version) => `الجديد في الإصدار ${version}`,
       footer: (version, date) => `طاير ${version} · ${date}`,
       megabytes: (value) => `${value} ميجا`,
-      loadFailed: "مقدرناش نجيب آخر إصدار. افتح صفحة الإصدارات على GitHub.",
+      loadFailed: "تعذّر قراءة بيانات آخر إصدار تلقائيًا — يمكنك التحميل مباشرة من صفحة الإصدارات على GitHub.",
       switchTo: "English",
       title: "طاير · Tayer — تحميل",
     },
     en: {
       brand: "Tayer",
-      headline: "Move files between your PC and phone at full speed",
-      lead: "Over the same Wi-Fi or network cable. No internet, no account, no ads, encrypted end to end.",
+      releasesShort: "Releases",
+      headline: "Move files between your PC and phone at full LAN speed",
+      lead: "Directly over Wi-Fi, Ethernet, or hotspot. No internet, no account, no ads — encrypted end-to-end with automatic transfer resume.",
+      otherPlatforms: "All platforms ↓",
+      choosePlatform: "Choose your platform",
+      spec1Title: "Full Local Speed",
+      spec1Desc: "Wi-Fi, Ethernet, or hotspot with zero internet",
+      spec2Title: "End-to-End TLS",
+      spec2Desc: "Direct peer-to-peer with no cloud relay",
+      spec3Title: "Auto-Resume",
+      spec3Desc: "Continues interrupted multi-GB transfers",
+      spec4Title: "Free & Clean",
+      spec4Desc: "No account required and zero ads",
       allDownloads: "All downloads",
-      windowsHint: "Windows 10 and 11 (64-bit). Run the installer and follow the steps.",
-      androidHint: "Android 7.0 or newer. Open the file and allow installs from your browser.",
-      downloadWindows: "Download for Windows",
+      downloadsSub: "Install Tayer on your PC and phone to start sending and receiving right away.",
+      recommendedBadge: "Recommended for your device",
+      windowsHint: "Windows 10 and 11 (64-bit). Run the setup installer and follow the steps, or grab the portable ZIP.",
+      androidHint: "Android 7.0 or newer. Open the downloaded APK and allow installation from your browser or file manager.",
+      downloadWindows: "Download Installer (.exe)",
+      downloadPortable: "Portable (.zip)",
       downloadAndroid: "Download APK",
+      copyHash: "Copy",
+      copiedHash: "Copied ✓",
       fullChangelog: "All versions",
       releasesPage: "Releases on GitHub",
       howTitle: "How it works",
-      step1: "Install Tayer on both devices.",
-      step2: "Connect them to the same Wi-Fi, cable or hotspot.",
-      step3: "Pick the device from the list and send your files; the other side accepts.",
+      step1Title: "Install Tayer on both devices",
+      step1: "Install the Windows setup on your PC and the APK on your Android phone.",
+      step2Title: "Connect to the same network",
+      step2: "Same Wi-Fi router, Ethernet cable, or mobile hotspot — no internet connection needed.",
+      step3Title: "Pick the device and send",
+      step3: "Nearby devices appear automatically; pick your files or folders and accept on the other side.",
       primaryWindows: "Download Tayer for Windows",
       primaryAndroid: "Download Tayer for Android",
-      detectedWindows: "We picked the Windows version because you're on a Windows PC.",
-      detectedAndroid: "We picked the APK because you're on an Android phone.",
-      unsupported: "Tayer isn't available for this device yet. Get it for a Windows PC or an Android phone below.",
+      detectedWindows: "Selected the Windows 64-bit installer for your PC.",
+      detectedAndroid: "Selected the Android APK package for your phone.",
+      unsupported: "Tayer is currently available for Windows PCs and Android phones below.",
       version: (version) => `Version ${version}`,
       whatsNew: (version) => `What's new in ${version}`,
       footer: (version, date) => `Tayer ${version} · ${date}`,
       megabytes: (value) => `${value} MB`,
-      loadFailed: "Couldn't load the latest version. Open the releases page on GitHub.",
+      loadFailed: "Couldn't fetch the latest release metadata — you can download directly from GitHub Releases.",
       switchTo: "العربية",
-      title: "Tayer — Download",
+      title: "Tayer — Fast Local File Transfer",
     },
   };
 
@@ -82,11 +121,28 @@
 
   let manifest = null;
   let language = chooseLanguage();
+  let theme = chooseTheme();
 
   function chooseLanguage() {
-    const saved = localStorage.getItem(LANGUAGE_KEY);
-    if (saved && TEXT[saved]) return saved;
+    try {
+      const saved = localStorage.getItem(LANGUAGE_KEY);
+      if (saved && TEXT[saved]) return saved;
+    } catch (_) {}
     return (navigator.language || "ar").toLowerCase().startsWith("ar") ? "ar" : "en";
+  }
+
+  function chooseTheme() {
+    try {
+      const saved = localStorage.getItem(THEME_KEY);
+      if (saved === "dark" || saved === "light") return saved;
+    } catch (_) {}
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  }
+
+  function applyTheme() {
+    document.documentElement.dataset.theme = theme;
   }
 
   function detectPlatform() {
@@ -114,20 +170,43 @@
     document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
     document.title = text.title;
     document.querySelectorAll("[data-i18n]").forEach((element) => {
-      element.textContent = text[element.dataset.i18n];
+      const key = element.dataset.i18n;
+      if (text[key]) element.textContent = text[key];
     });
     document.getElementById("language-toggle").textContent = text.switchTo;
   }
 
   function applyAssets() {
-    if (!manifest) return;
+    if (!manifest || !manifest.assets) return;
+
+    const headerVer = document.getElementById("header-version");
+    if (manifest.version) {
+      headerVer.textContent = `v${manifest.version}`;
+      headerVer.hidden = false;
+    }
+
     document.querySelectorAll("[data-asset]").forEach((link) => {
       const asset = manifest.assets[link.dataset.asset];
-      if (asset) link.href = asset.url;
+      if (asset && asset.url) {
+        link.href = asset.url;
+        link.hidden = false;
+      }
     });
+
     document.querySelectorAll("[data-size]").forEach((element) => {
       const asset = manifest.assets[element.dataset.size];
-      element.textContent = asset ? formatSize(asset.size) : "";
+      element.textContent = asset && asset.size ? formatSize(asset.size) : "";
+    });
+
+    document.querySelectorAll("[data-sha-box]").forEach((box) => {
+      const key = box.dataset.shaBox;
+      const asset = manifest.assets[key];
+      const codeEl = box.querySelector("[data-sha]");
+      if (asset && asset.sha256 && codeEl) {
+        codeEl.textContent = asset.sha256;
+        codeEl.title = asset.sha256;
+        box.hidden = false;
+      }
     });
   }
 
@@ -135,13 +214,30 @@
     const text = TEXT[language];
     const platformKey = detectPlatform();
     const platform = platformKey && PLATFORMS[platformKey];
-    const asset = platform && manifest && manifest.assets[platform.asset];
-    document.getElementById("primary-download").hidden = !asset;
-    document.getElementById("unsupported-note").hidden = Boolean(platform);
-    document.getElementById("unsupported-note").textContent = text.unsupported;
+    const asset = platform && manifest && manifest.assets && manifest.assets[platform.asset];
+
     Object.values(PLATFORMS).forEach((candidate) => {
-      document.getElementById(candidate.card).classList.toggle("recommended", candidate === platform);
+      const card = document.getElementById(candidate.card);
+      if (card) card.classList.toggle("recommended", candidate === platform);
     });
+
+    const primaryWrap = document.getElementById("primary-download");
+    const fallbackWrap = document.getElementById("fallback-download");
+    const unsupportedNote = document.getElementById("unsupported-note");
+
+    if (!manifest) {
+      primaryWrap.hidden = true;
+      fallbackWrap.hidden = false;
+      return;
+    }
+
+    primaryWrap.hidden = !asset;
+    fallbackWrap.hidden = Boolean(asset);
+    unsupportedNote.hidden = Boolean(platform);
+    if (!platform) {
+      unsupportedNote.textContent = text.unsupported;
+    }
+
     if (!asset) return;
     document.getElementById("primary-link").href = asset.url;
     document.getElementById("primary-icon").innerHTML = platform.icon;
@@ -160,6 +256,7 @@
     const summary = notesFor("summary");
     const changes = notesFor("changes") || [];
     document.getElementById("whats-new-title").textContent = text.whatsNew(manifest.version);
+    document.getElementById("whats-new-date").textContent = manifest.published || "";
     document.getElementById("whats-new-summary").textContent = summary || "";
     const list = document.getElementById("whats-new-changes");
     list.replaceChildren(...changes.map((change) => {
@@ -178,17 +275,42 @@
   }
 
   function render() {
+    applyTheme();
     applyText();
+    applyPrimary();
     if (!manifest) return;
     applyAssets();
-    applyPrimary();
     applyWhatsNew();
   }
 
   document.getElementById("language-toggle").addEventListener("click", () => {
     language = language === "ar" ? "en" : "ar";
-    localStorage.setItem(LANGUAGE_KEY, language);
+    try {
+      localStorage.setItem(LANGUAGE_KEY, language);
+    } catch (_) {}
     render();
+  });
+
+  document.getElementById("theme-toggle").addEventListener("click", () => {
+    theme = theme === "dark" ? "light" : "dark";
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch (_) {}
+    applyTheme();
+  });
+
+  document.querySelectorAll("[data-copy-sha]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const key = button.dataset.copySha;
+      const asset = manifest && manifest.assets && manifest.assets[key];
+      if (!asset || !asset.sha256 || !navigator.clipboard) return;
+      navigator.clipboard.writeText(asset.sha256).then(() => {
+        button.textContent = TEXT[language].copiedHash;
+        setTimeout(() => {
+          button.textContent = TEXT[language].copyHash;
+        }, 1800);
+      });
+    });
   });
 
   render();
