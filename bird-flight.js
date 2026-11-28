@@ -1,8 +1,8 @@
 (() => {
   const BIRD_SRC = "t_bird_fg.png";
-  const ORBIT_DURATION_MS = 1400;
-  const LAUNCH_DURATION_MS = 620;
-  const FLYBY_DURATION_MS = 2400;
+  const ORBIT_DURATION_MS = 1800;
+  const LAUNCH_DURATION_MS = 720;
+  const FLYBY_DURATION_MS = 3200;
 
   const birdImg = new Image();
   birdImg.decoding = "async";
@@ -271,7 +271,7 @@
       buildRiggedParts();
       if (riggedParts) {
         const tuck = clamp(boost > 0.78 ? (boost - 0.78) / 0.22 : 0, 0, 1);
-        const flap = lerp(computeFlapWave(timeSec * 4.6), -0.92, tuck);
+        const flap = lerp(computeFlapWave(timeSec * 3.6), -0.92, tuck);
         const sweepDeg = flap >= 0 ? flap * 19 : flap * 25;
         const sweepRad = (sweepDeg * Math.PI) / 180;
         const wingScaleX = 0.56 + 0.5 * ((flap + 1) * 0.5);
@@ -670,7 +670,7 @@
 
       const liveTarget = centerOf(anchorElement);
       const pRgb = primaryRgb();
-      const u = 0.35 * raw + 0.65 * easeInOutSine(raw);
+      const u = 0.62 * raw + 0.38 * easeInOutSine(raw);
       const cur = sampleHermiteFlight(u, initialOrigin, liveTarget, w, h);
       const heading = (cur.vx * cur.vx + cur.vy * cur.vy) > 0.001
         ? Math.atan2(cur.vy, cur.vx) + Math.PI / 2

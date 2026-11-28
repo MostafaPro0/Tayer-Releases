@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.5.2 · 2026-11-28
+
+### بالعربي
+
+رسالة واضحة لما الإنترنت يكون فاصل وانت بتدور على تحديث.
+
+- لو الإنترنت فاصل، صفحة التحديثات بتقولك "مفيش إنترنت" بدل رسالة خطأ تقنية
+- لو سيرفر التحديثات مش بيرد، بتظهرلك رسالة واضحة إنك تجرب تاني بعد شوية
+
+### English
+
+A clear message when you check for updates without internet.
+
+- When the internet is off, the updates section says you're not connected instead of showing a technical error
+- When the update server doesn't answer, you get a clear message to try again in a little while
+
 ## 0.5.1 · 2026-11-28
 
 ### بالعربي

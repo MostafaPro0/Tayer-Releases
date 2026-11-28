@@ -1,41 +1,39 @@
 {
-    "version":  "0.5.1",
+    "version":  "0.5.2",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.\n• جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو\n• إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال\n• موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين",
-                  "en":  "The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones.\n• Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo\n• Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on\n• The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo"
+                  "ar":  "رسالة واضحة لما الإنترنت يكون فاصل وانت بتدور على تحديث.\n• لو الإنترنت فاصل، صفحة التحديثات بتقولك \"مفيش إنترنت\" بدل رسالة خطأ تقنية\n• لو سيرفر التحديثات مش بيرد، بتظهرلك رسالة واضحة إنك تجرب تاني بعد شوية",
+                  "en":  "A clear message when you check for updates without internet.\n• When the internet is off, the updates section says you\u0027re not connected instead of showing a technical error\n• When the update server doesn\u0027t answer, you get a clear message to try again in a little while"
               },
     "summary":  {
-                    "ar":  "طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.",
-                    "en":  "The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones."
+                    "ar":  "رسالة واضحة لما الإنترنت يكون فاصل وانت بتدور على تحديث.",
+                    "en":  "A clear message when you check for updates without internet."
                 },
     "changes":  {
                     "ar":  [
-                               "جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو",
-                               "إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال",
-                               "موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين"
+                               "لو الإنترنت فاصل، صفحة التحديثات بتقولك \"مفيش إنترنت\" بدل رسالة خطأ تقنية",
+                               "لو سيرفر التحديثات مش بيرد، بتظهرلك رسالة واضحة إنك تجرب تاني بعد شوية"
                            ],
                     "en":  [
-                               "Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo",
-                               "Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on",
-                               "The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo"
+                               "When the internet is off, the updates section says you\u0027re not connected instead of showing a technical error",
+                               "When the update server doesn\u0027t answer, you get a clear message to try again in a little while"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-windows-x64.zip",
-                                       "sha256":  "f1e06bf72a8a06def67323edf9b65baec6198cc367cc5d15766996713ffdc872",
-                                       "size":  38386922
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-windows-x64.zip",
+                                       "sha256":  "25b80813c576a0dae4cf2b8849946b5cf2c48696a13105742b610018846aae1d",
+                                       "size":  38388141
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-windows-setup.exe",
-                                             "sha256":  "3f56133489fa9019c3adbbf929e1e7bb935ff15a95af2a283c796001f204e2a4",
-                                             "size":  45421523
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-windows-setup.exe",
+                                             "sha256":  "e70befe59f89557fe522a2381e1bffa3b5977c6329e2da0cf9e38f9f77a03e39",
+                                             "size":  45427489
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.1/Tayer-0.5.1-android.apk",
-                                   "sha256":  "dfebd928b36520fdf810ee939b16d23d0b8af3a25a2ededd0fa3050eadaa4a08",
-                                   "size":  86167306
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.2/Tayer-0.5.2-android.apk",
+                                   "sha256":  "9818204d23abd7909bc233f2a0cf2499e25a47197bb6c6571d59a7ff824463ec",
+                                   "size":  86183974
                                }
                }
 }
