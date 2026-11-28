@@ -1,45 +1,47 @@
 {
-    "version":  "0.3.2",
+    "version":  "0.3.3",
     "published":  "2026-11-28",
     "notes":  {
-                  "ar":  "النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة \"الجديد\" اللي مكانتش بتقفل.\n• النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث\n• لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير\n• الملفات المستلمة بقت بتتحفظ في Tayer\\Downloads وجواها Music وVideos وDocuments وFolders وOthers\n• تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره\n• تصليح رسالة \"الجديد في الإصدار\" اللي مكانتش بتقفل بعد أنيميشن الافتتاح",
-                  "en":  "Bluetooth transfers, a new save location you can change, and a fix for the What\u0027s new message that would not close.\n• Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings\n• When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster\n• Received files now go to Tayer\\Downloads with Music, Videos, Documents, Folders and Others inside\n• Change the save location in Settings, and the category folders are created inside the folder you pick\n• Fixed the What\u0027s new message that would not close after the launch animation"
+                  "ar":  "صفحة نقل جديدة بتعرض كل ملف ونوعه مع معاينة الصور والفيديو، وقايمة جانبية جديدة، وطاير بيفتح لوحده بعد التحديث على الكمبيوتر.\n• كل نقل بيعرض ملفاته بأيقونة نوعها وحجمها، والصور بتظهر بصورة مصغرة\n• معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها\n• لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا\n• الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل\n• قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو\n• بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده",
+                  "en":  "A new Transfers page that lists each file with its type and previews pictures and videos, a new side navigation, and Tayer reopens by itself after a Windows update.\n• Each transfer lists its files with a type icon and size, with thumbnails for pictures\n• Preview pictures and videos inside the app, and other files open in their own app\n• A file that was moved or deleted says it can\u0027t be opened from here\n• Transfer cards show only the device name and size, plus speed while sending\n• A new side navigation on large screens and a new logo animation\n• After an update installs on Windows, Tayer opens again by itself"
               },
     "summary":  {
-                    "ar":  "النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة \"الجديد\" اللي مكانتش بتقفل.",
-                    "en":  "Bluetooth transfers, a new save location you can change, and a fix for the What\u0027s new message that would not close."
+                    "ar":  "صفحة نقل جديدة بتعرض كل ملف ونوعه مع معاينة الصور والفيديو، وقايمة جانبية جديدة، وطاير بيفتح لوحده بعد التحديث على الكمبيوتر.",
+                    "en":  "A new Transfers page that lists each file with its type and previews pictures and videos, a new side navigation, and Tayer reopens by itself after a Windows update."
                 },
     "changes":  {
                     "ar":  [
-                               "النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث",
-                               "لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير",
-                               "الملفات المستلمة بقت بتتحفظ في Tayer\\Downloads وجواها Music وVideos وDocuments وFolders وOthers",
-                               "تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره",
-                               "تصليح رسالة \"الجديد في الإصدار\" اللي مكانتش بتقفل بعد أنيميشن الافتتاح"
+                               "كل نقل بيعرض ملفاته بأيقونة نوعها وحجمها، والصور بتظهر بصورة مصغرة",
+                               "معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها",
+                               "لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا",
+                               "الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل",
+                               "قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو",
+                               "بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده"
                            ],
                     "en":  [
-                               "Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings",
-                               "When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster",
-                               "Received files now go to Tayer\\Downloads with Music, Videos, Documents, Folders and Others inside",
-                               "Change the save location in Settings, and the category folders are created inside the folder you pick",
-                               "Fixed the What\u0027s new message that would not close after the launch animation"
+                               "Each transfer lists its files with a type icon and size, with thumbnails for pictures",
+                               "Preview pictures and videos inside the app, and other files open in their own app",
+                               "A file that was moved or deleted says it can\u0027t be opened from here",
+                               "Transfer cards show only the device name and size, plus speed while sending",
+                               "A new side navigation on large screens and a new logo animation",
+                               "After an update installs on Windows, Tayer opens again by itself"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-windows-x64.zip",
-                                       "sha256":  "bc62c27d5a12eeedb19c08bf8a88fa8ec096e982bbbbf93216daded237fe168f",
-                                       "size":  36494881
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-windows-x64.zip",
+                                       "sha256":  "387a2466061ff45da456426d73d6d832c2adef522170904f4195b0e38d47cfa9",
+                                       "size":  36638940
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-windows-setup.exe",
-                                             "sha256":  "2169e30bb2c97ffca049493725f4ed21956d9c1f0d8765ca943b76abed88fe26",
-                                             "size":  43550811
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-windows-setup.exe",
+                                             "sha256":  "fe362165514e8fb011bb4c375fde452a82a28294aded1cfb4b7b83d636101df7",
+                                             "size":  43696914
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-android.apk",
-                                   "sha256":  "c709ff7cd135fded2bcba4ebab32d3a7efcbae2177d39aa65a53ebd7cfa5828a",
-                                   "size":  66703296
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-android.apk",
+                                   "sha256":  "09a23b7117801fbbabfb0202f9196d51556a85d29e3f70f023152bef5486be9e",
+                                   "size":  68052087
                                }
                }
 }

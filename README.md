@@ -5,29 +5,31 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.3.2 |
+| | 0.3.3 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.3.2-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.3.2-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.2/Tayer-0.3.2-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.3.3-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.3.3-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.3.3/Tayer-0.3.3-android.apk) |
 
-## الجديد في 0.3.2
+## الجديد في 0.3.3
 
-النقل بالبلوتوث، ومكان حفظ جديد تقدر تغيّره، وتصليح رسالة "الجديد" اللي مكانتش بتقفل.
+صفحة نقل جديدة بتعرض كل ملف ونوعه مع معاينة الصور والفيديو، وقايمة جانبية جديدة، وطاير بيفتح لوحده بعد التحديث على الكمبيوتر.
 
-- النقل بالبلوتوث بين الموبايل والكمبيوتر أو بين موبايلين، بعد ما تعمل اقتران للجهازين من إعدادات البلوتوث
-- لو الجهاز موجود على الواي فاي كمان، طاير بيستخدم الواي فاي لأنه أسرع بكتير
-- الملفات المستلمة بقت بتتحفظ في Tayer\Downloads وجواها Music وVideos وDocuments وFolders وOthers
-- تقدر تغيّر مكان الحفظ من الإعدادات، والأقسام بتتعمل جوه الفولدر اللي تختاره
-- تصليح رسالة "الجديد في الإصدار" اللي مكانتش بتقفل بعد أنيميشن الافتتاح
+- كل نقل بيعرض ملفاته بأيقونة نوعها وحجمها، والصور بتظهر بصورة مصغرة
+- معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها
+- لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا
+- الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل
+- قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو
+- بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده
 
-## What's new in 0.3.2
+## What's new in 0.3.3
 
-Bluetooth transfers, a new save location you can change, and a fix for the What's new message that would not close.
+A new Transfers page that lists each file with its type and previews pictures and videos, a new side navigation, and Tayer reopens by itself after a Windows update.
 
-- Transfer over Bluetooth between a phone and a PC or two phones, once the devices are paired in Bluetooth settings
-- When the device is also on Wi-Fi, Tayer uses Wi-Fi because it is much faster
-- Received files now go to Tayer\Downloads with Music, Videos, Documents, Folders and Others inside
-- Change the save location in Settings, and the category folders are created inside the folder you pick
-- Fixed the What's new message that would not close after the launch animation
+- Each transfer lists its files with a type icon and size, with thumbnails for pictures
+- Preview pictures and videos inside the app, and other files open in their own app
+- A file that was moved or deleted says it can't be opened from here
+- Transfer cards show only the device name and size, plus speed while sending
+- A new side navigation on large screens and a new logo animation
+- After an update installs on Windows, Tayer opens again by itself
 
 [سجل التغييرات · Changelog](CHANGELOG.md)
