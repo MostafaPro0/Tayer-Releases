@@ -6,6 +6,7 @@
   const TEXT = {
     ar: {
       brand: "طاير",
+      loadingSub: "نقل ملفات فائق السرعة عبر الشبكة المحلية",
       releasesShort: "الإصدارات",
       headline: "انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة للشبكة",
       lead: "عبر الواي فاي أو كابل الشبكة أو نقطة الاتصال مباشرة. بدون إنترنت، وبدون حساب، وبدون إعلانات، مع تشفير كامل واستكمال تلقائي للنقل.",
@@ -53,6 +54,7 @@
     },
     en: {
       brand: "Tayer",
+      loadingSub: "Fast local file transfer across your devices",
       releasesShort: "Releases",
       headline: "Move files between your PC and phone at full LAN speed",
       lead: "Directly over Wi-Fi, Ethernet, or hotspot. No internet, no account, no ads — encrypted end-to-end with automatic transfer resume.",

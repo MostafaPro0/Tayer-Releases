@@ -7,15 +7,37 @@
 <meta name="description" content="طاير: نقل ملفات فائق السرعة بين الكمبيوتر والموبايل عبر الشبكة المحلية بدون إنترنت وبتشفير كامل.">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="logo.png">
+<link rel="preload" href="t_bird_fg.png" as="image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+(() => {
+  try {
+    const t = localStorage.getItem("tayer-theme");
+    const dark = t ? t === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    const l = localStorage.getItem("tayer-language") || ((navigator.language || "ar").toLowerCase().startsWith("ar") ? "ar" : "en");
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  } catch (_) {}
+})();
+</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="tbird-loader" id="tbird-loader" aria-hidden="true">
+  <canvas id="tbird-loader-canvas"></canvas>
+  <div class="loader-caption" id="loader-caption">
+    <strong data-i18n="brand">طاير</strong>
+    <span data-i18n="loadingSub">نقل ملفات فائق السرعة عبر الشبكة المحلية</span>
+  </div>
+</div>
+<canvas class="tbird-flyby-canvas" id="tbird-flyby-canvas" aria-hidden="true" hidden></canvas>
+
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="./">
+    <a class="brand" id="brand-logo-btn" data-rocket-logo href="./">
       <img class="brand-logo" src="logo.png" alt="" width="38" height="38">
       <span class="brand-name" data-i18n="brand">طاير</span>
       <span class="version-pill" id="header-version" hidden></span>
@@ -230,10 +252,10 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <div class="footer-brand">
+    <button class="footer-brand" type="button" data-rocket-logo>
       <img src="logo.png" alt="" width="24" height="24">
       <span id="footer-version">طاير · Tayer</span>
-    </div>
+    </button>
     <div class="footer-links">
       <a href="CHANGELOG.md" data-i18n="fullChangelog">سجل كل الإصدارات</a>
       <a href="https://github.com/MostafaPro0/Tayer-Releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
@@ -242,5 +264,6 @@
 </footer>
 
 <script src="download.js"></script>
+<script src="bird-flight.js"></script>
 </body>
 </html>
