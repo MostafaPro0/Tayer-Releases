@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.6.1 · 2026-11-29
+
+### بالعربي
+
+الملفات اللي لسه بتستقبلها مبقتش تظهر وسط ملفاتك، وتقدر تفتح مكان الملف من الكمبيوتر.
+
+- الملفات اللي لسه بتوصل بتتحفظ في مكان مخفي، ومتظهرش في فولدر التحميلات غير لما تكمل
+- على الكمبيوتر: زرار جنب كل ملف في التحويلات يفتح مكانه، أو كليك يمين واختار "افتح مكان الملف"
+- تحسينات وإصلاحات بسيطة
+
+### English
+
+Files still being received no longer show up among your files, and you can open a file's location on your computer.
+
+- Files still arriving are kept in a hidden place and only appear in your downloads folder once they finish
+- On the computer: a button next to each file in transfers opens its location, or right-click and choose "Open file location"
+- Small fixes and improvements
+
 ## 0.6.0 · 2026-11-29
 
 ### بالعربي
