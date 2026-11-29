@@ -1,5 +1,25 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.9.0 · 2026-11-30
+
+### بالعربي
+
+تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.
+
+- وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك
+- لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف
+- طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق
+- رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية
+
+### English
+
+Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable.
+
+- While browsing another device, tap any picture, video or song to open it without saving it to your files
+- To pick files to download, tick the box next to each file
+- Browsing requests no longer fail when the phone is in the background; they wait until its owner answers
+- Clearer messages when the other device can't be reached, without technical details
+
 ## 0.8.1 · 2026-11-29
 
 ### بالعربي

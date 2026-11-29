@@ -5,21 +5,27 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.8.1 |
+| | 0.9.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.8.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.8.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.9.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.9.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-android.apk) |
 
-## الجديد في 0.8.1
+## الجديد في 0.9.0
 
-إصلاح التحديث على الكمبيوتر.
+تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.
 
-- التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود
+- وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك
+- لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف
+- طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق
+- رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية
 
-## What's new in 0.8.1
+## What's new in 0.9.0
 
-Fixed updating on the computer.
+Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable.
 
-- Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window
+- While browsing another device, tap any picture, video or song to open it without saving it to your files
+- To pick files to download, tick the box next to each file
+- Browsing requests no longer fail when the phone is in the background; they wait until its owner answers
+- Clearer messages when the other device can't be reached, without technical details
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

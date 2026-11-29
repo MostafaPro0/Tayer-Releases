@@ -1,37 +1,43 @@
 {
-    "version":  "0.8.1",
-    "published":  "2026-11-29",
+    "version":  "0.9.0",
+    "published":  "2026-11-30",
     "notes":  {
-                  "ar":  "إصلاح التحديث على الكمبيوتر.\n• التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود",
-                  "en":  "Fixed updating on the computer.\n• Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window"
+                  "ar":  "تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.\n• وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك\n• لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف\n• طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق\n• رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية",
+                  "en":  "Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable.\n• While browsing another device, tap any picture, video or song to open it without saving it to your files\n• To pick files to download, tick the box next to each file\n• Browsing requests no longer fail when the phone is in the background; they wait until its owner answers\n• Clearer messages when the other device can\u0027t be reached, without technical details"
               },
     "summary":  {
-                    "ar":  "إصلاح التحديث على الكمبيوتر.",
-                    "en":  "Fixed updating on the computer."
+                    "ar":  "تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.",
+                    "en":  "Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable."
                 },
     "changes":  {
                     "ar":  [
-                               "التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود"
+                               "وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك",
+                               "لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف",
+                               "طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق",
+                               "رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية"
                            ],
                     "en":  [
-                               "Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window"
+                               "While browsing another device, tap any picture, video or song to open it without saving it to your files",
+                               "To pick files to download, tick the box next to each file",
+                               "Browsing requests no longer fail when the phone is in the background; they wait until its owner answers",
+                               "Clearer messages when the other device can\u0027t be reached, without technical details"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-windows-x64.zip",
-                                       "sha256":  "3d7b0438c35572ab918cff222431da30e43c158075be491288f9caa5aba5b08f",
-                                       "size":  38542952
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-x64.zip",
+                                       "sha256":  "eac6802b9b7464cea51e54571f0eb8e82f929b04651f5ca8a8a9d0765b6eb4b1",
+                                       "size":  38577284
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-windows-setup.exe",
-                                             "sha256":  "97e02dd9c90637dcffebe90bdc3ffe9a8defdb843a0ee937f7f4f12ebf4b9f15",
-                                             "size":  45580273
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-setup.exe",
+                                             "sha256":  "43fea1a0a90222b5b9c0caf90c1601fb666dd6c5d2b09e4dca1fae3378f0faa4",
+                                             "size":  45618436
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-android.apk",
-                                   "sha256":  "08f6ef69a677eccfa3304bd3511059b35e44768f75b3c25660e51409fe371886",
-                                   "size":  87163915
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-android.apk",
+                                   "sha256":  "2e4c1bc45a0969bd73b5270d461c3c347029dc2ba04a311aa7e2d5ad2c1df7fb",
+                                   "size":  87260323
                                }
                }
 }
