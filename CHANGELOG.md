@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.8.1 · 2026-11-29
+
+### بالعربي
+
+إصلاح التحديث على الكمبيوتر.
+
+- التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود
+
+### English
+
+Fixed updating on the computer.
+
+- Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window
+
 ## 0.8.0 · 2026-11-29
 
 ### بالعربي

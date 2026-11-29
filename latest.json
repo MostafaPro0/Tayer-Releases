@@ -1,41 +1,37 @@
 {
-    "version":  "0.8.0",
+    "version":  "0.8.1",
     "published":  "2026-11-29",
     "notes":  {
-                  "ar":  "تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.\n• وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول\n• مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع\n• لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني",
-                  "en":  "View pictures and videos and play music inside Tayer while you browse your files.\n• While browsing files, pictures and videos open right inside the app\n• A music player inside the app: play, pause and seek\n• If a file can\u0027t be shown inside Tayer, a button lets you open it with another app"
+                  "ar":  "إصلاح التحديث على الكمبيوتر.\n• التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود",
+                  "en":  "Fixed updating on the computer.\n• Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window"
               },
     "summary":  {
-                    "ar":  "تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.",
-                    "en":  "View pictures and videos and play music inside Tayer while you browse your files."
+                    "ar":  "إصلاح التحديث على الكمبيوتر.",
+                    "en":  "Fixed updating on the computer."
                 },
     "changes":  {
                     "ar":  [
-                               "وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول",
-                               "مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع",
-                               "لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني"
+                               "التحديث على الكمبيوتر بقى يقفل البرنامج ويثبّت النسخة الجديدة لوحده، من غير ما تقفله بإيدك ومن غير أي شباك أسود"
                            ],
                     "en":  [
-                               "While browsing files, pictures and videos open right inside the app",
-                               "A music player inside the app: play, pause and seek",
-                               "If a file can\u0027t be shown inside Tayer, a button lets you open it with another app"
+                               "Updating on the computer now closes the app and installs the new version by itself, with no need to close it by hand and no black window"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-windows-x64.zip",
-                                       "sha256":  "89986ec37f36fe6e3edde12a543c146c0a8c1bc18452b77a26cbd5bed240a3b7",
-                                       "size":  38541680
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-windows-x64.zip",
+                                       "sha256":  "3d7b0438c35572ab918cff222431da30e43c158075be491288f9caa5aba5b08f",
+                                       "size":  38542952
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-windows-setup.exe",
-                                             "sha256":  "ac42294f77fe2c03029171bfe5d1ab2982179a6a195ddd4e5d77a0b120af1a96",
-                                             "size":  45579932
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-windows-setup.exe",
+                                             "sha256":  "97e02dd9c90637dcffebe90bdc3ffe9a8defdb843a0ee937f7f4f12ebf4b9f15",
+                                             "size":  45580273
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-android.apk",
-                                   "sha256":  "4c6e41569b6c1e8b788e5ec512f7683f1ddd356a84a2f8b77856a543e8432d23",
-                                   "size":  87163775
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.1/Tayer-0.8.1-android.apk",
+                                   "sha256":  "08f6ef69a677eccfa3304bd3511059b35e44768f75b3c25660e51409fe371886",
+                                   "size":  87163915
                                }
                }
 }
