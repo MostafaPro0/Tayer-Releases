@@ -7,7 +7,6 @@
     ar: {
       brand: "طاير",
       loadingSub: "نقل ملفات فائق السرعة عبر الشبكة المحلية",
-      releasesShort: "الإصدارات",
       headline: "انقل ملفاتك بين الكمبيوتر والموبايل بأقصى سرعة للشبكة",
       lead: "عبر الواي فاي أو كابل الشبكة أو نقطة الاتصال مباشرة. بدون إنترنت، وبدون حساب، وبدون إعلانات، مع تشفير كامل واستكمال تلقائي للنقل.",
       otherPlatforms: "كل الأنظمة ↓",
@@ -28,10 +27,6 @@
       downloadWindows: "تحميل مثبّت Windows",
       downloadPortable: "نسخة ZIP محمولة",
       downloadAndroid: "تحميل ملف APK",
-      copyHash: "نسخ",
-      copiedHash: "تم النسخ ✓",
-      fullChangelog: "سجل كل الإصدارات",
-      releasesPage: "صفحة الإصدارات على GitHub",
       howTitle: "إزاي تستخدمه",
       step1Title: "ثبّت طاير على الجهازين",
       step1: "نزّل نسخة Windows على الكمبيوتر وملف الـ APK على الموبايل.",
@@ -48,14 +43,13 @@
       whatsNew: (version) => `الجديد في الإصدار ${version}`,
       footer: (version, date) => `طاير ${version} · ${date}`,
       megabytes: (value) => `${value} ميجا`,
-      loadFailed: "تعذّر قراءة بيانات آخر إصدار تلقائيًا — يمكنك التحميل مباشرة من صفحة الإصدارات على GitHub.",
+      loadFailed: "تعذّر تحميل بيانات آخر إصدار. حدّث الصفحة وجرّب تاني.",
       switchTo: "English",
       title: "طاير · Tayer — تحميل",
     },
     en: {
       brand: "Tayer",
       loadingSub: "Fast local file transfer across your devices",
-      releasesShort: "Releases",
       headline: "Move files between your PC and phone at full LAN speed",
       lead: "Directly over Wi-Fi, Ethernet, or hotspot. No internet, no account, no ads — encrypted end-to-end with automatic transfer resume.",
       otherPlatforms: "All platforms ↓",
@@ -76,10 +70,6 @@
       downloadWindows: "Download Installer (.exe)",
       downloadPortable: "Portable (.zip)",
       downloadAndroid: "Download APK",
-      copyHash: "Copy",
-      copiedHash: "Copied ✓",
-      fullChangelog: "All versions",
-      releasesPage: "Releases on GitHub",
       howTitle: "How it works",
       step1Title: "Install Tayer on both devices",
       step1: "Install the Windows setup on your PC and the APK on your Android phone.",
@@ -96,7 +86,7 @@
       whatsNew: (version) => `What's new in ${version}`,
       footer: (version, date) => `Tayer ${version} · ${date}`,
       megabytes: (value) => `${value} MB`,
-      loadFailed: "Couldn't fetch the latest release metadata — you can download directly from GitHub Releases.",
+      loadFailed: "Couldn't load the latest release. Refresh the page and try again.",
       switchTo: "العربية",
       title: "Tayer — Fast Local File Transfer",
     },
@@ -200,16 +190,6 @@
       element.textContent = asset && asset.size ? formatSize(asset.size) : "";
     });
 
-    document.querySelectorAll("[data-sha-box]").forEach((box) => {
-      const key = box.dataset.shaBox;
-      const asset = manifest.assets[key];
-      const codeEl = box.querySelector("[data-sha]");
-      if (asset && asset.sha256 && codeEl) {
-        codeEl.textContent = asset.sha256;
-        codeEl.title = asset.sha256;
-        box.hidden = false;
-      }
-    });
   }
 
   function applyPrimary() {
@@ -301,19 +281,6 @@
     applyTheme();
   });
 
-  document.querySelectorAll("[data-copy-sha]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const key = button.dataset.copySha;
-      const asset = manifest && manifest.assets && manifest.assets[key];
-      if (!asset || !asset.sha256 || !navigator.clipboard) return;
-      navigator.clipboard.writeText(asset.sha256).then(() => {
-        button.textContent = TEXT[language].copiedHash;
-        setTimeout(() => {
-          button.textContent = TEXT[language].copyHash;
-        }, 1800);
-      });
-    });
-  });
 
   render();
   fetch(MANIFEST_URL, { cache: "no-cache" })
