@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.7.0 · 2026-11-29
+
+### بالعربي
+
+نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.
+
+- نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)
+- لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه
+
+### English
+
+Transfer progress now matches on both devices, and the app is ready for important updates.
+
+- The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)
+- If an important update is required, the app will ask you to update before you keep using it
+
 ## 0.6.2 · 2026-11-29
 
 ### بالعربي

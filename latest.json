@@ -1,39 +1,39 @@
 {
-    "version":  "0.6.2",
+    "version":  "0.7.0",
     "published":  "2026-11-29",
     "notes":  {
-                  "ar":  "على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.\n• إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير\n• نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية",
-                  "en":  "On phones, updates now appear in your notifications along with the download progress.\n• A notification when a new update is available; tap it to open Tayer\n• The update\u0027s download progress shows in your notifications while you do other things"
+                  "ar":  "نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.\n• نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)\n• لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه",
+                  "en":  "Transfer progress now matches on both devices, and the app is ready for important updates.\n• The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)\n• If an important update is required, the app will ask you to update before you keep using it"
               },
     "summary":  {
-                    "ar":  "على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.",
-                    "en":  "On phones, updates now appear in your notifications along with the download progress."
+                    "ar":  "نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.",
+                    "en":  "Transfer progress now matches on both devices, and the app is ready for important updates."
                 },
     "changes":  {
                     "ar":  [
-                               "إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير",
-                               "نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية"
+                               "نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)",
+                               "لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه"
                            ],
                     "en":  [
-                               "A notification when a new update is available; tap it to open Tayer",
-                               "The update\u0027s download progress shows in your notifications while you do other things"
+                               "The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)",
+                               "If an important update is required, the app will ask you to update before you keep using it"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-windows-x64.zip",
-                                       "sha256":  "d54d44c440c9d9ac4b7facb11aa6f6b53c3baeab87cf9e29bb36b346d53c4eef",
-                                       "size":  38490726
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-windows-x64.zip",
+                                       "sha256":  "da85a0c654dbcf5e5af49c02186bd78061b65eb3b50324d8686b2b6af684d193",
+                                       "size":  38503830
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-windows-setup.exe",
-                                             "sha256":  "f47cdd4965841030f55e4c1f60b0493ae9d41eae94607d9bcc44549bfe45d2dc",
-                                             "size":  45526197
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-windows-setup.exe",
+                                             "sha256":  "6bdf0e3b23ebd6900c15847effbaa506cea4627bfdac325e96223555bf932045",
+                                             "size":  45538978
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-android.apk",
-                                   "sha256":  "d5c41f917f60e48f99b39490e1599f965f66cd68d21d0561c966a171a36b9048",
-                                   "size":  86720287
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-android.apk",
+                                   "sha256":  "ecec16286c6e952388919b99fe3fcd46373f572ab94bdb85a0fa01f475c4b12b",
+                                   "size":  86786615
                                }
                }
 }
