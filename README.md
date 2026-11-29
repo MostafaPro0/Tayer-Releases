@@ -5,23 +5,25 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.7.0 |
+| | 0.8.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.7.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.7.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.8.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.8.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-android.apk) |
 
-## الجديد في 0.7.0
+## الجديد في 0.8.0
 
-نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.
+تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.
 
-- نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)
-- لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه
+- وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول
+- مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع
+- لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني
 
-## What's new in 0.7.0
+## What's new in 0.8.0
 
-Transfer progress now matches on both devices, and the app is ready for important updates.
+View pictures and videos and play music inside Tayer while you browse your files.
 
-- The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)
-- If an important update is required, the app will ask you to update before you keep using it
+- While browsing files, pictures and videos open right inside the app
+- A music player inside the app: play, pause and seek
+- If a file can't be shown inside Tayer, a button lets you open it with another app
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

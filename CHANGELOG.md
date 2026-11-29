@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.8.0 · 2026-11-29
+
+### بالعربي
+
+تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.
+
+- وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول
+- مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع
+- لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني
+
+### English
+
+View pictures and videos and play music inside Tayer while you browse your files.
+
+- While browsing files, pictures and videos open right inside the app
+- A music player inside the app: play, pause and seek
+- If a file can't be shown inside Tayer, a button lets you open it with another app
+
 ## 0.7.0 · 2026-11-29
 
 ### بالعربي

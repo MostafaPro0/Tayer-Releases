@@ -1,39 +1,41 @@
 {
-    "version":  "0.7.0",
+    "version":  "0.8.0",
     "published":  "2026-11-29",
     "notes":  {
-                  "ar":  "نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.\n• نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)\n• لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه",
-                  "en":  "Transfer progress now matches on both devices, and the app is ready for important updates.\n• The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)\n• If an important update is required, the app will ask you to update before you keep using it"
+                  "ar":  "تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.\n• وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول\n• مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع\n• لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني",
+                  "en":  "View pictures and videos and play music inside Tayer while you browse your files.\n• While browsing files, pictures and videos open right inside the app\n• A music player inside the app: play, pause and seek\n• If a file can\u0027t be shown inside Tayer, a button lets you open it with another app"
               },
     "summary":  {
-                    "ar":  "نسبة النقل بقت واحدة على الجهازين، والبرنامج بقى جاهز للتحديثات المهمة.",
-                    "en":  "Transfer progress now matches on both devices, and the app is ready for important updates."
+                    "ar":  "تقدر تتفرج على الصور والفيديوهات وتسمع الأغاني جوه طاير وانت بتتصفح ملفاتك.",
+                    "en":  "View pictures and videos and play music inside Tayer while you browse your files."
                 },
     "changes":  {
                     "ar":  [
-                               "نسبة النقل اللي بتظهر عند المرسل بقت نفس اللي عند المستلم بالظبط (لما الجهازين يكونوا على النسخة دي أو أحدث)",
-                               "لو نزل تحديث مهم ولازم يتعمل، البرنامج هيطلب منك تحدّث قبل ما تكمل استخدامه"
+                               "وانت بتتصفح الملفات، الصور والفيديوهات بتتفتح جوه البرنامج على طول",
+                               "مشغّل أغاني جوه البرنامج: تشغيل وإيقاف وتقديم وترجيع",
+                               "لو الملف مش هينفع يتعرض جوه طاير، هيظهرلك زرار تفتحه بيه ببرنامج تاني"
                            ],
                     "en":  [
-                               "The progress the sender sees now matches the receiver exactly (when both devices run this version or newer)",
-                               "If an important update is required, the app will ask you to update before you keep using it"
+                               "While browsing files, pictures and videos open right inside the app",
+                               "A music player inside the app: play, pause and seek",
+                               "If a file can\u0027t be shown inside Tayer, a button lets you open it with another app"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-windows-x64.zip",
-                                       "sha256":  "da85a0c654dbcf5e5af49c02186bd78061b65eb3b50324d8686b2b6af684d193",
-                                       "size":  38503830
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-windows-x64.zip",
+                                       "sha256":  "89986ec37f36fe6e3edde12a543c146c0a8c1bc18452b77a26cbd5bed240a3b7",
+                                       "size":  38541680
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-windows-setup.exe",
-                                             "sha256":  "6bdf0e3b23ebd6900c15847effbaa506cea4627bfdac325e96223555bf932045",
-                                             "size":  45538978
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-windows-setup.exe",
+                                             "sha256":  "ac42294f77fe2c03029171bfe5d1ab2982179a6a195ddd4e5d77a0b120af1a96",
+                                             "size":  45579932
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.7.0/Tayer-0.7.0-android.apk",
-                                   "sha256":  "ecec16286c6e952388919b99fe3fcd46373f572ab94bdb85a0fa01f475c4b12b",
-                                   "size":  86786615
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.8.0/Tayer-0.8.0-android.apk",
+                                   "sha256":  "4c6e41569b6c1e8b788e5ec512f7683f1ddd356a84a2f8b77856a543e8432d23",
+                                   "size":  87163775
                                }
                }
 }
