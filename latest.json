@@ -1,41 +1,39 @@
 {
-    "version":  "0.6.1",
+    "version":  "0.6.2",
     "published":  "2026-11-29",
     "notes":  {
-                  "ar":  "الملفات اللي لسه بتستقبلها مبقتش تظهر وسط ملفاتك، وتقدر تفتح مكان الملف من الكمبيوتر.\n• الملفات اللي لسه بتوصل بتتحفظ في مكان مخفي، ومتظهرش في فولدر التحميلات غير لما تكمل\n• على الكمبيوتر: زرار جنب كل ملف في التحويلات يفتح مكانه، أو كليك يمين واختار \"افتح مكان الملف\"\n• تحسينات وإصلاحات بسيطة",
-                  "en":  "Files still being received no longer show up among your files, and you can open a file\u0027s location on your computer.\n• Files still arriving are kept in a hidden place and only appear in your downloads folder once they finish\n• On the computer: a button next to each file in transfers opens its location, or right-click and choose \"Open file location\"\n• Small fixes and improvements"
+                  "ar":  "على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.\n• إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير\n• نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية",
+                  "en":  "On phones, updates now appear in your notifications along with the download progress.\n• A notification when a new update is available; tap it to open Tayer\n• The update\u0027s download progress shows in your notifications while you do other things"
               },
     "summary":  {
-                    "ar":  "الملفات اللي لسه بتستقبلها مبقتش تظهر وسط ملفاتك، وتقدر تفتح مكان الملف من الكمبيوتر.",
-                    "en":  "Files still being received no longer show up among your files, and you can open a file\u0027s location on your computer."
+                    "ar":  "على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.",
+                    "en":  "On phones, updates now appear in your notifications along with the download progress."
                 },
     "changes":  {
                     "ar":  [
-                               "الملفات اللي لسه بتوصل بتتحفظ في مكان مخفي، ومتظهرش في فولدر التحميلات غير لما تكمل",
-                               "على الكمبيوتر: زرار جنب كل ملف في التحويلات يفتح مكانه، أو كليك يمين واختار \"افتح مكان الملف\"",
-                               "تحسينات وإصلاحات بسيطة"
+                               "إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير",
+                               "نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية"
                            ],
                     "en":  [
-                               "Files still arriving are kept in a hidden place and only appear in your downloads folder once they finish",
-                               "On the computer: a button next to each file in transfers opens its location, or right-click and choose \"Open file location\"",
-                               "Small fixes and improvements"
+                               "A notification when a new update is available; tap it to open Tayer",
+                               "The update\u0027s download progress shows in your notifications while you do other things"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.1/Tayer-0.6.1-windows-x64.zip",
-                                       "sha256":  "aa220409866788cdc68b12464dab68f97277331801dfebc13d50c5e98e080cb3",
-                                       "size":  38486552
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-windows-x64.zip",
+                                       "sha256":  "d54d44c440c9d9ac4b7facb11aa6f6b53c3baeab87cf9e29bb36b346d53c4eef",
+                                       "size":  38490726
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.1/Tayer-0.6.1-windows-setup.exe",
-                                             "sha256":  "099d3b3ae108e7d2d4c30308a34225306672dbb24a01c64e2a39e50dcfdce160",
-                                             "size":  45524883
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-windows-setup.exe",
+                                             "sha256":  "f47cdd4965841030f55e4c1f60b0493ae9d41eae94607d9bcc44549bfe45d2dc",
+                                             "size":  45526197
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.1/Tayer-0.6.1-android.apk",
-                                   "sha256":  "5f94949781f0c587a617b75d75073260c4096bbcc444708967ef01d05c83c7a6",
-                                   "size":  86703263
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-android.apk",
+                                   "sha256":  "d5c41f917f60e48f99b39490e1599f965f66cd68d21d0561c966a171a36b9048",
+                                   "size":  86720287
                                }
                }
 }

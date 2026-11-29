@@ -5,25 +5,23 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.6.1 |
+| | 0.6.2 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.6.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.1/Tayer-0.6.1-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.6.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.1/Tayer-0.6.1-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.6.2-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.6.2-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.2/Tayer-0.6.2-android.apk) |
 
-## الجديد في 0.6.1
+## الجديد في 0.6.2
 
-الملفات اللي لسه بتستقبلها مبقتش تظهر وسط ملفاتك، وتقدر تفتح مكان الملف من الكمبيوتر.
+على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.
 
-- الملفات اللي لسه بتوصل بتتحفظ في مكان مخفي، ومتظهرش في فولدر التحميلات غير لما تكمل
-- على الكمبيوتر: زرار جنب كل ملف في التحويلات يفتح مكانه، أو كليك يمين واختار "افتح مكان الملف"
-- تحسينات وإصلاحات بسيطة
+- إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير
+- نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية
 
-## What's new in 0.6.1
+## What's new in 0.6.2
 
-Files still being received no longer show up among your files, and you can open a file's location on your computer.
+On phones, updates now appear in your notifications along with the download progress.
 
-- Files still arriving are kept in a hidden place and only appear in your downloads folder once they finish
-- On the computer: a button next to each file in transfers opens its location, or right-click and choose "Open file location"
-- Small fixes and improvements
+- A notification when a new update is available; tap it to open Tayer
+- The update's download progress shows in your notifications while you do other things
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

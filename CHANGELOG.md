@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.6.2 · 2026-11-29
+
+### بالعربي
+
+على الموبايل، التحديث بقى يظهر في الإشعارات ومعاه نسبة التحميل.
+
+- إشعار لما يكون فيه تحديث جديد، تضغط عليه يفتحلك طاير
+- نسبة تحميل التحديث بتظهر في الإشعارات وانت بتعمل أي حاجة تانية
+
+### English
+
+On phones, updates now appear in your notifications along with the download progress.
+
+- A notification when a new update is available; tap it to open Tayer
+- The update's download progress shows in your notifications while you do other things
+
 ## 0.6.1 · 2026-11-29
 
 ### بالعربي
