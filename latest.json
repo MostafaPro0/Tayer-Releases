@@ -1,37 +1,41 @@
 {
-    "version": "0.5.3",
-    "published": "2026-11-28",
-    "notes": {
-        "ar": "تحسينات بسيطة في التصميم.\n• تحسينات في التصميم والحركة",
-        "en": "Small design improvements.\n• Design and animation improvements"
-    },
-    "summary": {
-        "ar": "تحسينات بسيطة في التصميم.",
-        "en": "Small design improvements."
-    },
-    "changes": {
-        "ar": [
-            "تحسينات في التصميم والحركة"
-        ],
-        "en": [
-            "Design and animation improvements"
-        ]
-    },
-    "assets": {
-        "windows-x64": {
-            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-x64.zip",
-            "sha256": "91909d3ca652f2de39696598bba3ded5cba6d176f051553cb9ee9dd649680a37",
-            "size": 38388398
-        },
-        "windows-x64-setup": {
-            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-setup.exe",
-            "sha256": "cf6faafe05e42400c581fb3a42ff81f7ad3ad33765b6ab3d143b07b91a0fcf0a",
-            "size": 45427457
-        },
-        "android": {
-            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-android.apk",
-            "sha256": "785fa6b64cd5e3d3f45352aaa255f64bf775a2392d704fa410c6f63ceec8c136",
-            "size": 86184210
-        }
-    }
+    "version":  "0.6.0",
+    "published":  "2026-11-29",
+    "notes":  {
+                  "ar":  "دليل استخدام كامل جوه البرنامج، ومقارنة بين سرعات طرق التوصيل، وصفحة للتواصل معانا.\n• دليل الاستخدام في الإعدادات: إزاي توصّل أجهزتك وتبعت وتستقبل وتقترن، ومشاكل شائعة وحلها\n• مقارنة سرعات طرق التوصيل (كابل نت، واي فاي، USB Tethering، Hotspot، بلوتوث) والأفضل لكل حالة\n• صفحة \"تواصل معانا\" تكلّم منها المطوّر بالتليفون أو واتساب أو الإيميل",
+                  "en":  "A full user guide in the app, a comparison of connection speeds, and a Contact us page.\n• A user guide in Settings: how to connect your devices, send, receive and pair, plus common problems and fixes\n• Compare the speed of each way to connect (network cable, Wi-Fi, USB tethering, hotspot, Bluetooth) and see the best one for each case\n• A Contact us page to reach the developer by phone, WhatsApp or email"
+              },
+    "summary":  {
+                    "ar":  "دليل استخدام كامل جوه البرنامج، ومقارنة بين سرعات طرق التوصيل، وصفحة للتواصل معانا.",
+                    "en":  "A full user guide in the app, a comparison of connection speeds, and a Contact us page."
+                },
+    "changes":  {
+                    "ar":  [
+                               "دليل الاستخدام في الإعدادات: إزاي توصّل أجهزتك وتبعت وتستقبل وتقترن، ومشاكل شائعة وحلها",
+                               "مقارنة سرعات طرق التوصيل (كابل نت، واي فاي، USB Tethering، Hotspot، بلوتوث) والأفضل لكل حالة",
+                               "صفحة \"تواصل معانا\" تكلّم منها المطوّر بالتليفون أو واتساب أو الإيميل"
+                           ],
+                    "en":  [
+                               "A user guide in Settings: how to connect your devices, send, receive and pair, plus common problems and fixes",
+                               "Compare the speed of each way to connect (network cable, Wi-Fi, USB tethering, hotspot, Bluetooth) and see the best one for each case",
+                               "A Contact us page to reach the developer by phone, WhatsApp or email"
+                           ]
+                },
+    "assets":  {
+                   "windows-x64":  {
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.0/Tayer-0.6.0-windows-x64.zip",
+                                       "sha256":  "36a367162441b6e1db3a85683df86285a0b2d2cb75160b81f48e1840ce1cb234",
+                                       "size":  38486911
+                                   },
+                   "windows-x64-setup":  {
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.0/Tayer-0.6.0-windows-setup.exe",
+                                             "sha256":  "e4a88bffa15b3d7f7d53d3235d4e064c53af6bd698d3404b85a23a1d6973d135",
+                                             "size":  45524332
+                                         },
+                   "android":  {
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.0/Tayer-0.6.0-android.apk",
+                                   "sha256":  "20fbc1632b1f114470fe830d93035178199a5772e826ced4575f8466dfee57d9",
+                                   "size":  86685451
+                               }
+               }
 }

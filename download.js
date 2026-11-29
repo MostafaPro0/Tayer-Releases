@@ -27,6 +27,17 @@
       downloadWindows: "تحميل مثبّت Windows",
       downloadPortable: "نسخة ZIP محمولة",
       downloadAndroid: "تحميل ملف APK",
+      guideNav: "دليل الاستخدام",
+      contactNav: "تواصل معانا",
+      guideTitle: "دليل الاستخدام",
+      guideSub: "كل اللي محتاجه عشان توصّل أجهزتك وتبعت وتستقبل، خطوة بخطوة.",
+      contactTitle: "تواصل معانا",
+      contactSub: "عندك سؤال أو فكرة أو مشكلة؟ كلّم المطوّر على طول.",
+      developerName: "مصطفى محمد",
+      developerRole: "مطوّر طاير",
+      contactCall: "اتصال",
+      contactWhatsApp: "واتساب",
+      contactEmail: "إيميل",
       howTitle: "إزاي تستخدمه",
       step1Title: "ثبّت طاير على الجهازين",
       step1: "نزّل نسخة Windows على الكمبيوتر وملف الـ APK على الموبايل.",
@@ -70,6 +81,17 @@
       downloadWindows: "Download Installer (.exe)",
       downloadPortable: "Portable (.zip)",
       downloadAndroid: "Download APK",
+      guideNav: "User guide",
+      contactNav: "Contact us",
+      guideTitle: "User guide",
+      guideSub: "Everything you need to connect your devices, send and receive, step by step.",
+      contactTitle: "Contact us",
+      contactSub: "Questions, ideas or a problem? Reach the developer directly.",
+      developerName: "Mostafa Mohamed",
+      developerRole: "Tayer developer",
+      contactCall: "Call",
+      contactWhatsApp: "WhatsApp",
+      contactEmail: "Email",
       howTitle: "How it works",
       step1Title: "Install Tayer on both devices",
       step1: "Install the Windows setup on your PC and the APK on your Android phone.",
@@ -107,6 +129,145 @@
       note: "detectedAndroid",
       icon: '<svg viewBox="0 0 24 24"><path d="M6 18a1 1 0 0 0 1 1h1v3h2v-3h4v3h2v-3h1a1 1 0 0 0 1-1V8H6zM3.5 8A1.5 1.5 0 0 0 2 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 3.5 8m17 0A1.5 1.5 0 0 0 19 9.5v6a1.5 1.5 0 0 0 3 0v-6A1.5 1.5 0 0 0 20.5 8M15.5 2.2l1.3-1.3-.7-.7-1.5 1.5A5.9 5.9 0 0 0 12 1a5.9 5.9 0 0 0-2.6.7L7.9.2l-.7.7 1.3 1.3A6 6 0 0 0 6 7h12a6 6 0 0 0-2.5-4.8M10 5H9V4h1zm5 0h-1V4h1z"/></svg>',
     },
+  };
+
+  const GUIDE = {
+    "ar": [
+      [
+        "البداية",
+        [
+          "نزّل طاير على كل جهاز عايز تنقل بينه، من الصفحة دي.",
+          "افتح طاير على الجهازين، وكل جهاز هيظهر للتاني في صفحة الأجهزة لوحده."
+        ]
+      ],
+      [
+        "توصيل الأجهزة",
+        [
+          "أسهل طريقة: وصّل الجهازين على نفس الواي فاي، أو على نفس الراوتر بكابل.",
+          "مفيش واي فاي؟ شغّل الـ Hotspot من موبايل ووصّل الجهاز التاني عليه.",
+          "الجهاز مش ظاهر؟ دوس على أيقونة الـ QR فوق في صفحة الأجهزة وصوّر الكود من الجهاز التاني، ومن نفس الشاشة تقدر تعمل شبكة واي فاي مباشرة.",
+          "بين موبايل وكمبيوتر تقدر تستخدم كابل USB: شغّل USB Tethering من إعدادات الموبايل.",
+          "كابل بين موبايلين مش بيعمل شبكة، استخدم كود QR بداله."
+        ]
+      ],
+      [
+        "إرسال الملفات",
+        [
+          "في صفحة الأجهزة اختار الجهاز، وبعدين اختار ملفات أو فولدر.",
+          "على Windows اسحب الملفات وسيبها على الجهاز، أو اعمل كليك يمين عليها واختار “إرسال بطاير”.",
+          "على Android شارك أي ملف من أي تطبيق واختار طاير.",
+          "ابعت نص أو لينك من قايمة الجهاز، والطرف التاني ينسخه بضغطة."
+        ]
+      ],
+      [
+        "استلام الملفات",
+        [
+          "قبل أي استلام بتظهرلك رسالة توافق أو ترفض، وعلى الموبايل تقدر ترد من الإشعار.",
+          "الملفات بتتحفظ في فولدر Tayer ومتقسمة حسب نوعها، وتلاقيها كلها في صفحة “المستلمة”.",
+          "تقدر تغيّر مكان الحفظ من الإعدادات."
+        ]
+      ],
+      [
+        "الاقتران والخصوصية",
+        [
+          "طاير بيستقبل من الأجهزة المقترنة بس. اقترن بجهاز من قايمته في صفحة الأجهزة، أو بتصوير كود QR.",
+          "لو جهاز مش مقترن حاول يبعتلك، هيجيلك إشعار فيه زرار “اقترن”.",
+          "تقدر تقفل الإعداد ده أو تشيل أي جهاز مقترن من الإعدادات في “الخصوصية والأذونات”.",
+          "كل نقل متشفّر ورايح على طول بين الجهازين، من غير أي سيرفر في النص."
+        ]
+      ],
+      [
+        "تصفّح ملفات جهاز تاني",
+        [
+          "اختار “تصفّح الملفات” من قايمة الجهاز ونزّل اللي محتاجه.",
+          "الجهاز التاني لازم يوافق الأول، مرة واحدة أو على طول."
+        ]
+      ],
+      [
+        "لو النقل وقف",
+        [
+          "لو الاتصال اتقطع، كمّل النقل من “لم يكتمل” في صفحة النقل من غير ما تبدأ من الأول.",
+          "النقل اللي فشل فيه زرار “حاول تاني”."
+        ]
+      ],
+      [
+        "مشاكل وحلول",
+        [
+          "الجهاز مش ظاهر: اتأكد إن طاير مفتوح على الجهازين وإنهم على نفس الشبكة، أو استخدم كود QR.",
+          "النقل بطيء: استخدم كابل أو واي فاي 5 جيجا وخليك قريب من الراوتر. جدول السرعات كامل موجود جوه البرنامج في الإعدادات > دليل الاستخدام.",
+          "اترفض عشان مش مقترن: اقترن بالجهاز الأول.",
+          "على Windows لو ظهرلك سؤال عن صلاحية الشبكة، اسمح لطاير."
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "Getting started",
+        [
+          "Install Tayer on every device you want to move files between, from this page.",
+          "Open Tayer on both devices. Each one shows up on the other's Devices page by itself."
+        ]
+      ],
+      [
+        "Connecting devices",
+        [
+          "The easiest way: put both devices on the same Wi-Fi, or plug them into the same router with a cable.",
+          "No Wi-Fi? Turn on the hotspot on a phone and connect the other device to it.",
+          "Device not showing? Tap the QR icon at the top of the Devices page and scan the code from the other device. The same screen can also create a direct Wi-Fi network.",
+          "Between a phone and a computer you can use a USB cable: turn on USB tethering in the phone's settings.",
+          "A cable between two phones doesn't create a network. Use a QR code instead."
+        ]
+      ],
+      [
+        "Sending files",
+        [
+          "On the Devices page pick a device, then choose files or a folder.",
+          "On Windows, drag files onto a device, or right-click files and choose “Send with Tayer”.",
+          "On Android, share any file from any app and choose Tayer.",
+          "Send text or a link from the device's menu, and the other side copies it with one tap."
+        ]
+      ],
+      [
+        "Receiving files",
+        [
+          "Before anything arrives you're asked to accept or decline. On a phone you can answer from the notification.",
+          "Files are saved in the Tayer folder, sorted by type, and you'll find them all on the Received page.",
+          "You can change where files are saved from Settings."
+        ]
+      ],
+      [
+        "Pairing and privacy",
+        [
+          "Tayer receives from paired devices only. Pair from a device's menu on the Devices page, or by scanning a QR code.",
+          "When a device you haven't paired with tries to send you something, you get a notification with a Pair button.",
+          "Turn this off, or remove paired devices, from Settings under Privacy and permissions.",
+          "Every transfer is encrypted and goes straight between the two devices, with no server in between."
+        ]
+      ],
+      [
+        "Browsing another device",
+        [
+          "Choose “Browse files” from a device's menu and download what you need.",
+          "The other device has to allow it first, once or always."
+        ]
+      ],
+      [
+        "If a transfer stops",
+        [
+          "If the connection drops, finish the transfer from “Unfinished” on the Transfers page without starting over.",
+          "A transfer that failed has a Try again button."
+        ]
+      ],
+      [
+        "Problems and fixes",
+        [
+          "Device not showing: make sure Tayer is open on both and they're on the same network, or use a QR code.",
+          "Slow transfer: use a cable or 5 GHz Wi-Fi and stay close to the router. The full speed comparison is in the app under Settings > User guide.",
+          "Refused because you're not paired: pair with the device first.",
+          "On Windows, if you're asked about network access, allow Tayer."
+        ]
+      ]
+    ]
   };
 
   const BYTES_PER_MEGABYTE = 1024 * 1024;
@@ -166,6 +327,25 @@
       if (text[key]) element.textContent = text[key];
     });
     document.getElementById("language-toggle").textContent = text.switchTo;
+  }
+
+  function applyGuide() {
+    const list = document.getElementById("guide-list");
+    list.replaceChildren(...GUIDE[language].map(([title, steps], index) => {
+      const topic = document.createElement("details");
+      topic.className = "guide-topic";
+      topic.open = index === 0;
+      const summary = document.createElement("summary");
+      summary.textContent = title;
+      const items = document.createElement("ol");
+      items.replaceChildren(...steps.map((step) => {
+        const item = document.createElement("li");
+        item.textContent = step;
+        return item;
+      }));
+      topic.append(summary, items);
+      return topic;
+    }));
   }
 
   function applyAssets() {
@@ -259,6 +439,7 @@
   function render() {
     applyTheme();
     applyText();
+    applyGuide();
     applyPrimary();
     if (!manifest) return;
     applyAssets();

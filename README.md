@@ -5,21 +5,25 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.5.3 |
+| | 0.6.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.5.3-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.5.3-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.6.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.0/Tayer-0.6.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.6.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.6.0/Tayer-0.6.0-android.apk) |
 
-## الجديد في 0.5.3
+## الجديد في 0.6.0
 
-تحسينات بسيطة في التصميم.
+دليل استخدام كامل جوه البرنامج، ومقارنة بين سرعات طرق التوصيل، وصفحة للتواصل معانا.
 
-- تحسينات في التصميم والحركة
+- دليل الاستخدام في الإعدادات: إزاي توصّل أجهزتك وتبعت وتستقبل وتقترن، ومشاكل شائعة وحلها
+- مقارنة سرعات طرق التوصيل (كابل نت، واي فاي، USB Tethering، Hotspot، بلوتوث) والأفضل لكل حالة
+- صفحة "تواصل معانا" تكلّم منها المطوّر بالتليفون أو واتساب أو الإيميل
 
-## What's new in 0.5.3
+## What's new in 0.6.0
 
-Small design improvements.
+A full user guide in the app, a comparison of connection speeds, and a Contact us page.
 
-- Design and animation improvements
+- A user guide in Settings: how to connect your devices, send, receive and pair, plus common problems and fixes
+- Compare the speed of each way to connect (network cable, Wi-Fi, USB tethering, hotspot, Bluetooth) and see the best one for each case
+- A Contact us page to reach the developer by phone, WhatsApp or email
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

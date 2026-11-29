@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.6.0 · 2026-11-29
+
+### بالعربي
+
+دليل استخدام كامل جوه البرنامج، ومقارنة بين سرعات طرق التوصيل، وصفحة للتواصل معانا.
+
+- دليل الاستخدام في الإعدادات: إزاي توصّل أجهزتك وتبعت وتستقبل وتقترن، ومشاكل شائعة وحلها
+- مقارنة سرعات طرق التوصيل (كابل نت، واي فاي، USB Tethering، Hotspot، بلوتوث) والأفضل لكل حالة
+- صفحة "تواصل معانا" تكلّم منها المطوّر بالتليفون أو واتساب أو الإيميل
+
+### English
+
+A full user guide in the app, a comparison of connection speeds, and a Contact us page.
+
+- A user guide in Settings: how to connect your devices, send, receive and pair, plus common problems and fixes
+- Compare the speed of each way to connect (network cable, Wi-Fi, USB tethering, hotspot, Bluetooth) and see the best one for each case
+- A Contact us page to reach the developer by phone, WhatsApp or email
+
 ## 0.5.3 · 2026-11-28
 
 ### بالعربي
