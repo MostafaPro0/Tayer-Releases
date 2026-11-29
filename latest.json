@@ -1,39 +1,37 @@
 {
-    "version":  "0.5.3",
-    "published":  "2026-11-28",
-    "notes":  {
-                  "ar":  "تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.\n• تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة\n• حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة",
-                  "en":  "Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see.\n• Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly\n• Smoother wingbeat rhythm on the launch screen and the device search radar"
-              },
-    "summary":  {
-                    "ar":  "تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.",
-                    "en":  "Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see."
-                },
-    "changes":  {
-                    "ar":  [
-                               "تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة",
-                               "حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة"
-                           ],
-                    "en":  [
-                               "Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly",
-                               "Smoother wingbeat rhythm on the launch screen and the device search radar"
-                           ]
-                },
-    "assets":  {
-                   "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-x64.zip",
-                                       "sha256":  "91909d3ca652f2de39696598bba3ded5cba6d176f051553cb9ee9dd649680a37",
-                                       "size":  38388398
-                                   },
-                   "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-setup.exe",
-                                             "sha256":  "cf6faafe05e42400c581fb3a42ff81f7ad3ad33765b6ab3d143b07b91a0fcf0a",
-                                             "size":  45427457
-                                         },
-                   "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-android.apk",
-                                   "sha256":  "785fa6b64cd5e3d3f45352aaa255f64bf775a2392d704fa410c6f63ceec8c136",
-                                   "size":  86184210
-                               }
-               }
+    "version": "0.5.3",
+    "published": "2026-11-28",
+    "notes": {
+        "ar": "تحسينات بسيطة في التصميم.\n• تحسينات في التصميم والحركة",
+        "en": "Small design improvements.\n• Design and animation improvements"
+    },
+    "summary": {
+        "ar": "تحسينات بسيطة في التصميم.",
+        "en": "Small design improvements."
+    },
+    "changes": {
+        "ar": [
+            "تحسينات في التصميم والحركة"
+        ],
+        "en": [
+            "Design and animation improvements"
+        ]
+    },
+    "assets": {
+        "windows-x64": {
+            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-x64.zip",
+            "sha256": "91909d3ca652f2de39696598bba3ded5cba6d176f051553cb9ee9dd649680a37",
+            "size": 38388398
+        },
+        "windows-x64-setup": {
+            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-windows-setup.exe",
+            "sha256": "cf6faafe05e42400c581fb3a42ff81f7ad3ad33765b6ab3d143b07b91a0fcf0a",
+            "size": 45427457
+        },
+        "android": {
+            "url": "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.5.3/Tayer-0.5.3-android.apk",
+            "sha256": "785fa6b64cd5e3d3f45352aaa255f64bf775a2392d704fa410c6f63ceec8c136",
+            "size": 86184210
+        }
+    }
 }

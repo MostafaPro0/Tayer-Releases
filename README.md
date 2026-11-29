@@ -12,16 +12,14 @@ Open the page on your device and it picks the right download for you.
 
 ## الجديد في 0.5.3
 
-تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.
+تحسينات بسيطة في التصميم.
 
-- تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة
-- حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة
+- تحسينات في التصميم والحركة
 
 ## What's new in 0.5.3
 
-Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see.
+Small design improvements.
 
-- Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly
-- Smoother wingbeat rhythm on the launch screen and the device search radar
+- Design and animation improvements
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

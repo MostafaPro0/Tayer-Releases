@@ -4,17 +4,15 @@
 
 ### بالعربي
 
-تهدئة سرعة طيران الطائر شوية بسيطة جوه البرنامج وعلى موقع التحميل عشان حركة رفرفة الجناحين تبان بوضوح.
+تحسينات بسيطة في التصميم.
 
-- تقليل سرعة لفة الطائر لما تدوس على اللوجو في البرنامج وفي الموقع عشان تشوف رفرفة الجناحين بوضوح من غير ما تبقى بطيئة
-- حركة أهدى وأنعم لرفرفة جناحين الطائر في شاشة البداية ورادار البحث عن الأجهزة
+- تحسينات في التصميم والحركة
 
 ### English
 
-Slightly gentler bird flight speed across the app and the download site so every wingbeat is easy to see.
+Small design improvements.
 
-- Slightly slower, steadier flight loop when tapping or clicking the logo in the app and on the website so the flapping wings stand out clearly
-- Smoother wingbeat rhythm on the launch screen and the device search radar
+- Design and animation improvements
 
 ## 0.5.2 · 2026-11-28
 
@@ -36,19 +34,15 @@ A clear message when you check for updates without internet.
 
 ### بالعربي
 
-طائر طاير بقى بيرفرف بجناحيه وهو بيطير جوه البرنامج وعلى موقع التحميل، مع تحسين حركة الطيران على الموبايل.
+تحسينات في شكل البرنامج وفي موقع التحميل.
 
-- جناحين الطائر بيرفرفوا بحركة ثلاثية الأبعاد واقعية وقت فتح البرنامج، وفي رادار البحث عن الأجهزة، ولما تدوس على اللوجو
-- إصلاح سرعة ومسار طيران الطائر لما تدوس على اللوجو من موبايل Android حتى لو موفر البطارية شغال
-- موقع التحميل بقى بيفتح بأنيميشن الطائر والرادار، ولما تدوس على اللوجو في الموقع بيطير ويلف في الشاشة بنفس رفرفة الجناحين
+- تحسينات في التصميم والحركة
 
 ### English
 
-The Tayer bird now flaps its wings in 3D across the app and the download site, with smoother logo flight on Android phones.
+Design improvements in the app and on the download site.
 
-- Realistic 3D wing flapping during app launch, on the device search radar, and when tapping the navbar logo
-- Fixed the logo flight speed and path on Android phones, even when Battery Saver or reduced animations are on
-- The download website now opens with the radar-and-launch bird animation and flies around the screen when clicking the logo
+- Design and animation improvements
 
 ## 0.5.0 · 2026-11-28
 
@@ -85,7 +79,7 @@ Receive from paired devices only, pair with a QR code or a pair request, and new
 - في Windows: كليك يمين على ملفات أو فولدرات واختار "إرسال بطاير"، وبعدين اختار الجهاز أو اعرض الكود
 - لما حد يبعتلك ملفات على الموبايل، تقدر توافق أو ترفض من الإشعار نفسه من غير ما تفتح طاير
 - صفحة المستلمة بتتحدث لوحدها أول ما ملف يوصل، وفيها زرار تحديث
-- النور حوالين أيقونة الصفحة المختارة بقى أهدى
+- تحسينات في التصميم
 - طاير على الكمبيوتر بقى نسخة واحدة بس، ولو فتحته تاني بيظهرلك المفتوح
 
 ### English
@@ -97,7 +91,7 @@ Connect with a QR code and a direct network without a router, Send with Tayer fr
 - On Windows: right-click files or folders and choose "Send with Tayer", then pick a device or show your code
 - When someone sends you files on your phone, accept or decline right from the notification without opening Tayer
 - The Received page refreshes by itself as soon as a file arrives, and has a refresh button
-- A softer glow around the selected page icon
+- Design improvements
 - Tayer on Windows runs as a single copy, and opening it again brings the running one to the front
 
 ## 0.3.3 · 2026-11-28
@@ -110,7 +104,7 @@ Connect with a QR code and a direct network without a router, Send with Tayer fr
 - معاينة الصور والفيديو جوه البرنامج من غير ما تخرج منه، وباقي الملفات بتتفتح ببرنامجها
 - لو الملف اتنقل أو اتمسح، بيظهر تحته إنك مش هتقدر تفتحه من هنا
 - الكارت بقى بيعرض اسم الجهاز والحجم بس، والسرعة وقت النقل
-- قايمة تنقل جانبية جديدة على الشاشات الكبيرة، وأنيميشن جديد للوجو
+- قايمة تنقل جانبية جديدة على الشاشات الكبيرة
 - بعد تثبيت التحديث على الكمبيوتر، طاير بيفتح تاني لوحده
 
 ### English
@@ -121,7 +115,7 @@ A new Transfers page that lists each file with its type and previews pictures an
 - Preview pictures and videos inside the app, and other files open in their own app
 - A file that was moved or deleted says it can't be opened from here
 - Transfer cards show only the device name and size, plus speed while sending
-- A new side navigation on large screens and a new logo animation
+- A new side navigation on large screens
 - After an update installs on Windows, Tayer opens again by itself
 
 ## 0.3.2 · 2026-11-28
