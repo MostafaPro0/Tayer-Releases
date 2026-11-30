@@ -1,43 +1,37 @@
 {
-    "version":  "0.9.1",
+    "version":  "0.9.2",
     "published":  "2026-11-30",
     "notes":  {
-                  "ar":  "معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.\n• وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد\n• لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول\n• زرار جديد جوه المعاينة لتنزيل الملف على جهازك\n• المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل",
-                  "en":  "Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it.\n• While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key\n• If the other device stops sending, the preview stops and tells you instead of loading forever\n• A new button inside the preview downloads the file to your device\n• Previews show in the transfer history as previews, not as transfers"
+                  "ar":  "إصلاح بسيط.\n• رقم الإصدار في صفحة الإعدادات بقى بيظهر صح",
+                  "en":  "A small fix.\n• The version number in Settings now shows correctly"
               },
     "summary":  {
-                    "ar":  "معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.",
-                    "en":  "Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it."
+                    "ar":  "إصلاح بسيط.",
+                    "en":  "A small fix."
                 },
     "changes":  {
                     "ar":  [
-                               "وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد",
-                               "لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول",
-                               "زرار جديد جوه المعاينة لتنزيل الملف على جهازك",
-                               "المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل"
+                               "رقم الإصدار في صفحة الإعدادات بقى بيظهر صح"
                            ],
                     "en":  [
-                               "While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key",
-                               "If the other device stops sending, the preview stops and tells you instead of loading forever",
-                               "A new button inside the preview downloads the file to your device",
-                               "Previews show in the transfer history as previews, not as transfers"
+                               "The version number in Settings now shows correctly"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-windows-x64.zip",
-                                       "sha256":  "18b1856e7b1e7bdb382a7d303a84bd439a158e6361cf4b7f470f4b9b5e0272ff",
-                                       "size":  38591640
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.2/Tayer-0.9.2-windows-x64.zip",
+                                       "sha256":  "d3e6732daadcef27fb40d9e9cd27872b6c4bf508cc644182d249633ead62202e",
+                                       "size":  38591903
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-windows-setup.exe",
-                                             "sha256":  "32e737aa373241d15adc053825a49dc306157c716b14bbc1a8e8aebf89ff558a",
-                                             "size":  45624275
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.2/Tayer-0.9.2-windows-setup.exe",
+                                             "sha256":  "630d63edae2d9d3349d3c73d5a0914e9390e9446d123db61659bf8e606de967a",
+                                             "size":  45622378
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-android.apk",
-                                   "sha256":  "7fad6da816e4087215d2fd14483f032990194f906437fe77579cd3f918ddba85",
-                                   "size":  87294127
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.2/Tayer-0.9.2-android.apk",
+                                   "sha256":  "1a441d4bacef942233f57a2c3f7708723f8b2c4011dbdbce56eea9f9d1250be3",
+                                   "size":  87294199
                                }
                }
 }

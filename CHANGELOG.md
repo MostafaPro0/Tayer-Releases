@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.9.2 · 2026-11-30
+
+### بالعربي
+
+إصلاح بسيط.
+
+- رقم الإصدار في صفحة الإعدادات بقى بيظهر صح
+
+### English
+
+A small fix.
+
+- The version number in Settings now shows correctly
+
 ## 0.9.1 · 2026-11-30
 
 ### بالعربي
