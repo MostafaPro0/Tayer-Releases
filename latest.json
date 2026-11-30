@@ -1,43 +1,43 @@
 {
-    "version":  "0.9.0",
+    "version":  "0.9.1",
     "published":  "2026-11-30",
     "notes":  {
-                  "ar":  "تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.\n• وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك\n• لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف\n• طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق\n• رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية",
-                  "en":  "Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable.\n• While browsing another device, tap any picture, video or song to open it without saving it to your files\n• To pick files to download, tick the box next to each file\n• Browsing requests no longer fail when the phone is in the background; they wait until its owner answers\n• Clearer messages when the other device can\u0027t be reached, without technical details"
+                  "ar":  "معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.\n• وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد\n• لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول\n• زرار جديد جوه المعاينة لتنزيل الملف على جهازك\n• المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل",
+                  "en":  "Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it.\n• While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key\n• If the other device stops sending, the preview stops and tells you instead of loading forever\n• A new button inside the preview downloads the file to your device\n• Previews show in the transfer history as previews, not as transfers"
               },
     "summary":  {
-                    "ar":  "تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.",
-                    "en":  "Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable."
+                    "ar":  "معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.",
+                    "en":  "Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it."
                 },
     "changes":  {
                     "ar":  [
-                               "وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك",
-                               "لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف",
-                               "طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق",
-                               "رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية"
+                               "وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد",
+                               "لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول",
+                               "زرار جديد جوه المعاينة لتنزيل الملف على جهازك",
+                               "المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل"
                            ],
                     "en":  [
-                               "While browsing another device, tap any picture, video or song to open it without saving it to your files",
-                               "To pick files to download, tick the box next to each file",
-                               "Browsing requests no longer fail when the phone is in the background; they wait until its owner answers",
-                               "Clearer messages when the other device can\u0027t be reached, without technical details"
+                               "While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key",
+                               "If the other device stops sending, the preview stops and tells you instead of loading forever",
+                               "A new button inside the preview downloads the file to your device",
+                               "Previews show in the transfer history as previews, not as transfers"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-x64.zip",
-                                       "sha256":  "eac6802b9b7464cea51e54571f0eb8e82f929b04651f5ca8a8a9d0765b6eb4b1",
-                                       "size":  38577284
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-windows-x64.zip",
+                                       "sha256":  "18b1856e7b1e7bdb382a7d303a84bd439a158e6361cf4b7f470f4b9b5e0272ff",
+                                       "size":  38591640
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-setup.exe",
-                                             "sha256":  "43fea1a0a90222b5b9c0caf90c1601fb666dd6c5d2b09e4dca1fae3378f0faa4",
-                                             "size":  45618436
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-windows-setup.exe",
+                                             "sha256":  "32e737aa373241d15adc053825a49dc306157c716b14bbc1a8e8aebf89ff558a",
+                                             "size":  45624275
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-android.apk",
-                                   "sha256":  "2e4c1bc45a0969bd73b5270d461c3c347029dc2ba04a311aa7e2d5ad2c1df7fb",
-                                   "size":  87260323
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-android.apk",
+                                   "sha256":  "7fad6da816e4087215d2fd14483f032990194f906437fe77579cd3f918ddba85",
+                                   "size":  87294127
                                }
                }
 }

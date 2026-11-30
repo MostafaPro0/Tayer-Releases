@@ -1,5 +1,25 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.9.1 · 2026-11-30
+
+### بالعربي
+
+معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.
+
+- وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد
+- لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول
+- زرار جديد جوه المعاينة لتنزيل الملف على جهازك
+- المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل
+
+### English
+
+Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it.
+
+- While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key
+- If the other device stops sending, the preview stops and tells you instead of loading forever
+- A new button inside the preview downloads the file to your device
+- Previews show in the transfer history as previews, not as transfers
+
 ## 0.9.0 · 2026-11-30
 
 ### بالعربي

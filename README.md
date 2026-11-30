@@ -5,27 +5,27 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.9.0 |
+| | 0.9.1 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.9.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.9.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.0/Tayer-0.9.0-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.9.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.9.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.9.1/Tayer-0.9.1-android.apk) |
 
-## الجديد في 0.9.0
+## الجديد في 0.9.1
 
-تقدر تتفرج على صور وفيديوهات وأغاني الجهاز التاني قبل ما تنزّلها، وتصفح الملفات بقى أثبت.
+معاينة ملفات الجهاز التاني بقت أوضح: بتشوف النسبة، وتقدر تلغيها أو تنزّل الملف منها.
 
-- وانت بتتصفح ملفات جهاز تاني، اضغط على أي صورة أو فيديو أو أغنية وهتتفتح قدامك من غير ما تنزل في ملفاتك
-- لاختيار ملفات للتنزيل، علّم على المربع اللي جنب الملف
-- طلب تصفح الملفات مبقاش بيفشل لو الموبايل كان في الخلفية، وبيستنى لحد ما صاحبه يوافق
-- رسائل أوضح لما الجهاز التاني ميكونش متاح، من غير تفاصيل تقنية
+- وانت مستني المعاينة هتشوف نسبة التحميل، ولو طولت تقدر تلغيها بزرار إلغاء أو بزرار Esc في الكيبورد
+- لو الجهاز التاني بطّل يبعت، المعاينة بتقف وبتقولك بدل ما تفضل تحمّل على طول
+- زرار جديد جوه المعاينة لتنزيل الملف على جهازك
+- المعاينة بتظهر في سجل النقل على إنها معاينة مش نقل
 
-## What's new in 0.9.0
+## What's new in 0.9.1
 
-Preview pictures, videos and music on the other device before downloading them, and browsing files is more reliable.
+Previewing files on the other device is clearer: you see the progress, and you can cancel it or download the file from it.
 
-- While browsing another device, tap any picture, video or song to open it without saving it to your files
-- To pick files to download, tick the box next to each file
-- Browsing requests no longer fail when the phone is in the background; they wait until its owner answers
-- Clearer messages when the other device can't be reached, without technical details
+- While a preview loads you see its progress, and you can cancel it with the Cancel button or the Esc key
+- If the other device stops sending, the preview stops and tells you instead of loading forever
+- A new button inside the preview downloads the file to your device
+- Previews show in the transfer history as previews, not as transfers
 
 [سجل التغييرات · Changelog](CHANGELOG.md)
