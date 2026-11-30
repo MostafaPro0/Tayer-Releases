@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.10.0 · 2026-11-30
+
+### بالعربي
+
+لو الواي فاي مقفول وانت بتعمل مسح للكود، طاير بيقولك ويخليك تشغّله من غير ما تخرج من التطبيق.
+
+- في شاشة مسح الكود، لو الواي فاي مقفول هيظهرلك تنبيه وزرار "شغّل الواي فاي"
+- الزرار بيفتحلك لوحة الواي فاي فوق التطبيق، تشغّله بلمسة وترجع تكمل على طول
+
+### English
+
+If Wi-Fi is off while you scan a code, Tayer tells you and lets you turn it on without leaving the app.
+
+- On the scan screen, a notice with a "Turn on Wi-Fi" button appears when Wi-Fi is off
+- The button opens the Wi-Fi panel over the app so you can switch it on with one tap and carry on
+
 ## 0.9.2 · 2026-11-30
 
 ### بالعربي
