@@ -1,39 +1,39 @@
 {
-    "version":  "0.10.0",
-    "published":  "2026-11-30",
+    "version":  "0.11.0",
+    "published":  "2026-12-04",
     "notes":  {
-                  "ar":  "لو الواي فاي مقفول وانت بتعمل مسح للكود، طاير بيقولك ويخليك تشغّله من غير ما تخرج من التطبيق.\n• في شاشة مسح الكود، لو الواي فاي مقفول هيظهرلك تنبيه وزرار \"شغّل الواي فاي\"\n• الزرار بيفتحلك لوحة الواي فاي فوق التطبيق، تشغّله بلمسة وترجع تكمل على طول",
-                  "en":  "If Wi-Fi is off while you scan a code, Tayer tells you and lets you turn it on without leaving the app.\n• On the scan screen, a notice with a \"Turn on Wi-Fi\" button appears when Wi-Fi is off\n• The button opens the Wi-Fi panel over the app so you can switch it on with one tap and carry on"
+                  "ar":  "على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.\n• خيار جديد في الإعدادات اسمه \"شارك النت بالكابل\": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك\n• طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله",
+                  "en":  "On Windows you can now give another computer your internet through a network cable, with one switch in Settings.\n• A new \"Share internet over cable\" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet\n• Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off"
               },
     "summary":  {
-                    "ar":  "لو الواي فاي مقفول وانت بتعمل مسح للكود، طاير بيقولك ويخليك تشغّله من غير ما تخرج من التطبيق.",
-                    "en":  "If Wi-Fi is off while you scan a code, Tayer tells you and lets you turn it on without leaving the app."
+                    "ar":  "على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.",
+                    "en":  "On Windows you can now give another computer your internet through a network cable, with one switch in Settings."
                 },
     "changes":  {
                     "ar":  [
-                               "في شاشة مسح الكود، لو الواي فاي مقفول هيظهرلك تنبيه وزرار \"شغّل الواي فاي\"",
-                               "الزرار بيفتحلك لوحة الواي فاي فوق التطبيق، تشغّله بلمسة وترجع تكمل على طول"
+                               "خيار جديد في الإعدادات اسمه \"شارك النت بالكابل\": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك",
+                               "طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله"
                            ],
                     "en":  [
-                               "On the scan screen, a notice with a \"Turn on Wi-Fi\" button appears when Wi-Fi is off",
-                               "The button opens the Wi-Fi panel over the app so you can switch it on with one tap and carry on"
+                               "A new \"Share internet over cable\" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet",
+                               "Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.10.0/Tayer-0.10.0-windows-x64.zip",
-                                       "sha256":  "9df868fa4fefbcdd8ac486b0c9938712fda63a14b27baaa13d249afd7170effd",
-                                       "size":  38593478
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-windows-x64.zip",
+                                       "sha256":  "ab42912e180a175183ff95af2b04a8b76485ba6bc64659ab937aef796f8f1b1d",
+                                       "size":  38606846
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.10.0/Tayer-0.10.0-windows-setup.exe",
-                                             "sha256":  "e46bd97e65dd84d19be0fb20aae686df018228caacceb6b05f34e356a48a38c9",
-                                             "size":  45623981
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-windows-setup.exe",
+                                             "sha256":  "ff1cff70a51c7e14ad4f771c91f949a4a2c0e3d6829e391ac770c28f2dd5484f",
+                                             "size":  45638098
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.10.0/Tayer-0.10.0-android.apk",
-                                   "sha256":  "3110c1fa17c275f438148e6a5b3293d7e3a148ea3c0f01284c44f9885b30e602",
-                                   "size":  87327519
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-android.apk",
+                                   "sha256":  "d915824d8f329b81fa54fc61ba994799e61799cd825f7364530a6e6e9f28f87b",
+                                   "size":  87327847
                                }
                }
 }

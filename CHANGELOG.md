@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.11.0 · 2026-12-04
+
+### بالعربي
+
+على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.
+
+- خيار جديد في الإعدادات اسمه "شارك النت بالكابل": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك
+- طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله
+
+### English
+
+On Windows you can now give another computer your internet through a network cable, with one switch in Settings.
+
+- A new "Share internet over cable" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet
+- Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off
+
 ## 0.10.0 · 2026-11-30
 
 ### بالعربي
