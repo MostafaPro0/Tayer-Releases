@@ -1,39 +1,37 @@
 {
-    "version":  "0.11.0",
+    "version":  "0.11.1",
     "published":  "2026-12-04",
     "notes":  {
-                  "ar":  "على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.\n• خيار جديد في الإعدادات اسمه \"شارك النت بالكابل\": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك\n• طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله",
-                  "en":  "On Windows you can now give another computer your internet through a network cable, with one switch in Settings.\n• A new \"Share internet over cable\" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet\n• Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off"
+                  "ar":  "زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.\n• في الإعدادات على الموبايل فيه زرار \"شارك نت الموبايل\" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث",
+                  "en":  "A new button on the phone takes you straight to the internet sharing settings.\n• Settings on the phone has a \"Share this phone\u0027s internet\" button that opens the hotspot, USB tethering and Bluetooth sharing screen"
               },
     "summary":  {
-                    "ar":  "على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.",
-                    "en":  "On Windows you can now give another computer your internet through a network cable, with one switch in Settings."
+                    "ar":  "زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.",
+                    "en":  "A new button on the phone takes you straight to the internet sharing settings."
                 },
     "changes":  {
                     "ar":  [
-                               "خيار جديد في الإعدادات اسمه \"شارك النت بالكابل\": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك",
-                               "طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله"
+                               "في الإعدادات على الموبايل فيه زرار \"شارك نت الموبايل\" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث"
                            ],
                     "en":  [
-                               "A new \"Share internet over cable\" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet",
-                               "Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off"
+                               "Settings on the phone has a \"Share this phone\u0027s internet\" button that opens the hotspot, USB tethering and Bluetooth sharing screen"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-windows-x64.zip",
-                                       "sha256":  "ab42912e180a175183ff95af2b04a8b76485ba6bc64659ab937aef796f8f1b1d",
-                                       "size":  38606846
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-x64.zip",
+                                       "sha256":  "3af49b3fa08a1bf340804088fdaae1c7e17a7c5ff86996b45a41d05d9cdd509f",
+                                       "size":  38607594
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-windows-setup.exe",
-                                             "sha256":  "ff1cff70a51c7e14ad4f771c91f949a4a2c0e3d6829e391ac770c28f2dd5484f",
-                                             "size":  45638098
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-setup.exe",
+                                             "sha256":  "ca0aea000fc6ecbfefbb4e0e49fa4bae4a697da3b924762ef5354b69edaaa08a",
+                                             "size":  45636708
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-android.apk",
-                                   "sha256":  "d915824d8f329b81fa54fc61ba994799e61799cd825f7364530a6e6e9f28f87b",
-                                   "size":  87327847
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-android.apk",
+                                   "sha256":  "1720c885178215925b99070184a1802e16a8e0a012daa365b1310ea18147961f",
+                                   "size":  87327991
                                }
                }
 }

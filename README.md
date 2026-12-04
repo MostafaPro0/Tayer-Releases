@@ -5,23 +5,21 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.11.0 |
+| | 0.11.1 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.11.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.11.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.0/Tayer-0.11.0-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.11.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.11.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-android.apk) |
 
-## الجديد في 0.11.0
+## الجديد في 0.11.1
 
-على Windows تقدر دلوقتي تدّي كمبيوتر تاني النت اللي عندك عن طريق كابل نت، بزرار واحد من الإعدادات.
+زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.
 
-- خيار جديد في الإعدادات اسمه "شارك النت بالكابل": وصّل الكمبيوتر التاني بكابل نت وشغّل الخيار، وهياخد النت من الجهاز بتاعك
-- طاير بيختار لوحده الشبكة اللي عليها النت ومدخل الكابل، وWindows هيطلب موافقتك مرة لما تشغّله أو تقفله
+- في الإعدادات على الموبايل فيه زرار "شارك نت الموبايل" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث
 
-## What's new in 0.11.0
+## What's new in 0.11.1
 
-On Windows you can now give another computer your internet through a network cable, with one switch in Settings.
+A new button on the phone takes you straight to the internet sharing settings.
 
-- A new "Share internet over cable" option in Settings: connect the other computer with a network cable, turn it on, and it gets your internet
-- Tayer picks the connection that has the internet and the cable port for you; Windows asks for your permission when you turn it on or off
+- Settings on the phone has a "Share this phone's internet" button that opens the hotspot, USB tethering and Bluetooth sharing screen
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

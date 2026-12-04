@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.11.1 · 2026-12-04
+
+### بالعربي
+
+زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.
+
+- في الإعدادات على الموبايل فيه زرار "شارك نت الموبايل" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث
+
+### English
+
+A new button on the phone takes you straight to the internet sharing settings.
+
+- Settings on the phone has a "Share this phone's internet" button that opens the hotspot, USB tethering and Bluetooth sharing screen
+
 ## 0.11.0 · 2026-12-04
 
 ### بالعربي
