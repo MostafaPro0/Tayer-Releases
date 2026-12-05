@@ -5,21 +5,27 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.11.1 |
+| | 0.12.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.11.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.11.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.12.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.0/Tayer-0.12.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.12.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.0/Tayer-0.12.0-android.apk) |
 
-## الجديد في 0.11.1
+## الجديد في 0.12.0
 
-زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.
+دلوقتي تقدر تنقل ملفات مع أي جهاز عليه متصفح، حتى لو مش عليه طاير، زي كمبيوتر ويندوز 7 أو Mac.
 
-- في الإعدادات على الموبايل فيه زرار "شارك نت الموبايل" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث
+- زرار جديد "النقل من المتصفح" في صفحة الأجهزة: بيديك عنوان وكود QR تفتحهم من متصفح الجهاز التاني
+- من المتصفح تقدر تبعت ملفات لجهازك، وتنزّل الملفات اللي انت اخترت تشاركها
+- الملفات اللي توصل من المتصفح بتتحفظ في فولدر التنزيلات وبتظهر في صفحة النقل
+- العنوان فيه كود سري بيتغيّر كل مرة، والمشاركة بتقف أول ما تخرج من الصفحة
 
-## What's new in 0.11.1
+## What's new in 0.12.0
 
-A new button on the phone takes you straight to the internet sharing settings.
+You can now move files with any device that has a browser, even without Tayer on it, like a Windows 7 PC or a Mac.
 
-- Settings on the phone has a "Share this phone's internet" button that opens the hotspot, USB tethering and Bluetooth sharing screen
+- A new "Share with a browser" button on the Devices page gives you an address and a QR code to open in the other device's browser
+- From the browser you can send files to your device and download the files you chose to share
+- Files that arrive from the browser are saved in your downloads folder and show up in Transfers
+- The address has a secret code that changes every time, and sharing stops when you leave the page
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

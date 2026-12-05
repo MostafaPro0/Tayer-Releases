@@ -1,37 +1,43 @@
 {
-    "version":  "0.11.1",
-    "published":  "2026-12-04",
+    "version":  "0.12.0",
+    "published":  "2026-12-05",
     "notes":  {
-                  "ar":  "زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.\n• في الإعدادات على الموبايل فيه زرار \"شارك نت الموبايل\" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث",
-                  "en":  "A new button on the phone takes you straight to the internet sharing settings.\n• Settings on the phone has a \"Share this phone\u0027s internet\" button that opens the hotspot, USB tethering and Bluetooth sharing screen"
+                  "ar":  "دلوقتي تقدر تنقل ملفات مع أي جهاز عليه متصفح، حتى لو مش عليه طاير، زي كمبيوتر ويندوز 7 أو Mac.\n• زرار جديد \"النقل من المتصفح\" في صفحة الأجهزة: بيديك عنوان وكود QR تفتحهم من متصفح الجهاز التاني\n• من المتصفح تقدر تبعت ملفات لجهازك، وتنزّل الملفات اللي انت اخترت تشاركها\n• الملفات اللي توصل من المتصفح بتتحفظ في فولدر التنزيلات وبتظهر في صفحة النقل\n• العنوان فيه كود سري بيتغيّر كل مرة، والمشاركة بتقف أول ما تخرج من الصفحة",
+                  "en":  "You can now move files with any device that has a browser, even without Tayer on it, like a Windows 7 PC or a Mac.\n• A new \"Share with a browser\" button on the Devices page gives you an address and a QR code to open in the other device\u0027s browser\n• From the browser you can send files to your device and download the files you chose to share\n• Files that arrive from the browser are saved in your downloads folder and show up in Transfers\n• The address has a secret code that changes every time, and sharing stops when you leave the page"
               },
     "summary":  {
-                    "ar":  "زرار جديد على الموبايل بيفتحلك إعدادات مشاركة النت على طول.",
-                    "en":  "A new button on the phone takes you straight to the internet sharing settings."
+                    "ar":  "دلوقتي تقدر تنقل ملفات مع أي جهاز عليه متصفح، حتى لو مش عليه طاير، زي كمبيوتر ويندوز 7 أو Mac.",
+                    "en":  "You can now move files with any device that has a browser, even without Tayer on it, like a Windows 7 PC or a Mac."
                 },
     "changes":  {
                     "ar":  [
-                               "في الإعدادات على الموبايل فيه زرار \"شارك نت الموبايل\" بيفتح شاشة نقطة الاتصال وUSB Tethering والبلوتوث"
+                               "زرار جديد \"النقل من المتصفح\" في صفحة الأجهزة: بيديك عنوان وكود QR تفتحهم من متصفح الجهاز التاني",
+                               "من المتصفح تقدر تبعت ملفات لجهازك، وتنزّل الملفات اللي انت اخترت تشاركها",
+                               "الملفات اللي توصل من المتصفح بتتحفظ في فولدر التنزيلات وبتظهر في صفحة النقل",
+                               "العنوان فيه كود سري بيتغيّر كل مرة، والمشاركة بتقف أول ما تخرج من الصفحة"
                            ],
                     "en":  [
-                               "Settings on the phone has a \"Share this phone\u0027s internet\" button that opens the hotspot, USB tethering and Bluetooth sharing screen"
+                               "A new \"Share with a browser\" button on the Devices page gives you an address and a QR code to open in the other device\u0027s browser",
+                               "From the browser you can send files to your device and download the files you chose to share",
+                               "Files that arrive from the browser are saved in your downloads folder and show up in Transfers",
+                               "The address has a secret code that changes every time, and sharing stops when you leave the page"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-x64.zip",
-                                       "sha256":  "3af49b3fa08a1bf340804088fdaae1c7e17a7c5ff86996b45a41d05d9cdd509f",
-                                       "size":  38607594
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.0/Tayer-0.12.0-windows-x64.zip",
+                                       "sha256":  "0e75d6447cd7a7af4ca2355ec2cf7fe654f4b60c86c89e703ecee77a059c2c72",
+                                       "size":  38713692
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-windows-setup.exe",
-                                             "sha256":  "ca0aea000fc6ecbfefbb4e0e49fa4bae4a697da3b924762ef5354b69edaaa08a",
-                                             "size":  45636708
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.0/Tayer-0.12.0-windows-setup.exe",
+                                             "sha256":  "3781288c20878d523e58f6969b7d03405bde9dba4c1dfe2fc942ad34496fc590",
+                                             "size":  45747433
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.11.1/Tayer-0.11.1-android.apk",
-                                   "sha256":  "1720c885178215925b99070184a1802e16a8e0a012daa365b1310ea18147961f",
-                                   "size":  87327991
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.0/Tayer-0.12.0-android.apk",
+                                   "sha256":  "519659efe153e5900d350338f60bb3007fae18abe1bf5da72133a687b7365aef",
+                                   "size":  87960915
                                }
                }
 }
