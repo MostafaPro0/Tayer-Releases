@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.12.1 · 2026-12-05
+
+### بالعربي
+
+تحميل التحديث بقى يكمل في الخلفية حتى لو خرجت من التطبيق.
+
+- لو بدأت تحمّل تحديث وروحت لتطبيق تاني أو قفلت الشاشة، التحميل بيكمل وبتتابعه من الإشعارات
+
+### English
+
+Update downloads now keep going in the background, even when you leave the app.
+
+- If you start downloading an update and switch to another app or lock the screen, the download carries on and you can follow it in the notifications
+
 ## 0.12.0 · 2026-12-05
 
 ### بالعربي
