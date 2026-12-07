@@ -1,45 +1,37 @@
 {
-    "version":  "0.13.0",
+    "version":  "0.13.1",
     "published":  "2026-12-07",
     "notes":  {
-                  "ar":  "دعم فني جوه التطبيق: ابعت مشكلتك أو اقتراحك وتابع رد فريق الدعم من غير ما تخرج من طاير.\n• صفحة دعم فني جديدة من قسم المساعدة: تفتح تذكرة، وتتابع ردود فريق الدعم وترد عليهم\n• زرار «إبلاغ عن مشكلة» تبلّغنا بيه بأي حاجة مش شغالة صح\n• علامة على قسم المساعدة لما يوصلك رد جديد من الدعم\n• لو حصل خطأ في التطبيق بيتبعت لفريق الدعم لوحده عشان نصلّحه بسرعة، وتقدر تتابعه وتشوف ردنا عليه في صفحة الدعم\n• طريقة تواصل جديدة: موقعنا على الإنترنت",
-                  "en":  "Support inside the app: send a problem or a suggestion and follow the support team\u0027s reply without leaving Tayer.\n• A new support page in Help: open a ticket, follow the support team\u0027s replies and answer them\n• A “Report a problem” button to tell us about anything that isn\u0027t working right\n• A badge on Help when support sends you a new reply\n• If something goes wrong in the app, it\u0027s sent to the support team on its own so we can fix it quickly, and you can follow it and see our reply on the support page\n• A new way to reach us: our website"
+                  "ar":  "تقدر تضيف إيميلك لفريق الدعم الفني.\n• خانة إيميل اختيارية مع الاسم ورقم الموبايل في الدعم الفني، عشان نقدر نتواصل معاك بيها",
+                  "en":  "You can now add your email for the support team.\n• An optional email field next to your name and mobile number in support, so we can reach you by email"
               },
     "summary":  {
-                    "ar":  "دعم فني جوه التطبيق: ابعت مشكلتك أو اقتراحك وتابع رد فريق الدعم من غير ما تخرج من طاير.",
-                    "en":  "Support inside the app: send a problem or a suggestion and follow the support team\u0027s reply without leaving Tayer."
+                    "ar":  "تقدر تضيف إيميلك لفريق الدعم الفني.",
+                    "en":  "You can now add your email for the support team."
                 },
     "changes":  {
                     "ar":  [
-                               "صفحة دعم فني جديدة من قسم المساعدة: تفتح تذكرة، وتتابع ردود فريق الدعم وترد عليهم",
-                               "زرار «إبلاغ عن مشكلة» تبلّغنا بيه بأي حاجة مش شغالة صح",
-                               "علامة على قسم المساعدة لما يوصلك رد جديد من الدعم",
-                               "لو حصل خطأ في التطبيق بيتبعت لفريق الدعم لوحده عشان نصلّحه بسرعة، وتقدر تتابعه وتشوف ردنا عليه في صفحة الدعم",
-                               "طريقة تواصل جديدة: موقعنا على الإنترنت"
+                               "خانة إيميل اختيارية مع الاسم ورقم الموبايل في الدعم الفني، عشان نقدر نتواصل معاك بيها"
                            ],
                     "en":  [
-                               "A new support page in Help: open a ticket, follow the support team\u0027s replies and answer them",
-                               "A “Report a problem” button to tell us about anything that isn\u0027t working right",
-                               "A badge on Help when support sends you a new reply",
-                               "If something goes wrong in the app, it\u0027s sent to the support team on its own so we can fix it quickly, and you can follow it and see our reply on the support page",
-                               "A new way to reach us: our website"
+                               "An optional email field next to your name and mobile number in support, so we can reach you by email"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-windows-x64.zip",
-                                       "sha256":  "7ebc62d5c443ffc042f12b37f7ebbf8130f9f72455f6935b318cfc1740613373",
-                                       "size":  38819647
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-windows-x64.zip",
+                                       "sha256":  "591b06022af8fa6dbc679f3de87645f8a3c35444a69ffdc007100eb7018962a7",
+                                       "size":  38819565
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-windows-setup.exe",
-                                             "sha256":  "c82ead829ad6cebbe52cd853f401644b6b1923f33e8053c92d83e027562ef768",
-                                             "size":  45854200
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-windows-setup.exe",
+                                             "sha256":  "0ac441aacc35bf752178ed1f8d266b16fa092a9635b790aadcda3c3776273376",
+                                             "size":  45853695
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-android.apk",
-                                   "sha256":  "799fa1728f96290e903e7c48c4131e4fbf84c09035178e5c4cdb3d9e8cdaba5e",
-                                   "size":  88570023
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-android.apk",
+                                   "sha256":  "bca722d8650d050bc23ff100fc061a01356bbccb1b2faa7c881f36ac2168e1e0",
+                                   "size":  88570155
                                }
                }
 }

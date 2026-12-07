@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.13.1 · 2026-12-07
+
+### بالعربي
+
+تقدر تضيف إيميلك لفريق الدعم الفني.
+
+- خانة إيميل اختيارية مع الاسم ورقم الموبايل في الدعم الفني، عشان نقدر نتواصل معاك بيها
+
+### English
+
+You can now add your email for the support team.
+
+- An optional email field next to your name and mobile number in support, so we can reach you by email
+
 ## 0.13.0 · 2026-12-07
 
 ### بالعربي
