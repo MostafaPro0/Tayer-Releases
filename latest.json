@@ -1,37 +1,45 @@
 {
-    "version":  "0.12.1",
-    "published":  "2026-12-05",
+    "version":  "0.13.0",
+    "published":  "2026-12-07",
     "notes":  {
-                  "ar":  "تحميل التحديث بقى يكمل في الخلفية حتى لو خرجت من التطبيق.\n• لو بدأت تحمّل تحديث وروحت لتطبيق تاني أو قفلت الشاشة، التحميل بيكمل وبتتابعه من الإشعارات",
-                  "en":  "Update downloads now keep going in the background, even when you leave the app.\n• If you start downloading an update and switch to another app or lock the screen, the download carries on and you can follow it in the notifications"
+                  "ar":  "دعم فني جوه التطبيق: ابعت مشكلتك أو اقتراحك وتابع رد فريق الدعم من غير ما تخرج من طاير.\n• صفحة دعم فني جديدة من قسم المساعدة: تفتح تذكرة، وتتابع ردود فريق الدعم وترد عليهم\n• زرار «إبلاغ عن مشكلة» تبلّغنا بيه بأي حاجة مش شغالة صح\n• علامة على قسم المساعدة لما يوصلك رد جديد من الدعم\n• لو حصل خطأ في التطبيق بيتبعت لفريق الدعم لوحده عشان نصلّحه بسرعة، وتقدر تتابعه وتشوف ردنا عليه في صفحة الدعم\n• طريقة تواصل جديدة: موقعنا على الإنترنت",
+                  "en":  "Support inside the app: send a problem or a suggestion and follow the support team\u0027s reply without leaving Tayer.\n• A new support page in Help: open a ticket, follow the support team\u0027s replies and answer them\n• A “Report a problem” button to tell us about anything that isn\u0027t working right\n• A badge on Help when support sends you a new reply\n• If something goes wrong in the app, it\u0027s sent to the support team on its own so we can fix it quickly, and you can follow it and see our reply on the support page\n• A new way to reach us: our website"
               },
     "summary":  {
-                    "ar":  "تحميل التحديث بقى يكمل في الخلفية حتى لو خرجت من التطبيق.",
-                    "en":  "Update downloads now keep going in the background, even when you leave the app."
+                    "ar":  "دعم فني جوه التطبيق: ابعت مشكلتك أو اقتراحك وتابع رد فريق الدعم من غير ما تخرج من طاير.",
+                    "en":  "Support inside the app: send a problem or a suggestion and follow the support team\u0027s reply without leaving Tayer."
                 },
     "changes":  {
                     "ar":  [
-                               "لو بدأت تحمّل تحديث وروحت لتطبيق تاني أو قفلت الشاشة، التحميل بيكمل وبتتابعه من الإشعارات"
+                               "صفحة دعم فني جديدة من قسم المساعدة: تفتح تذكرة، وتتابع ردود فريق الدعم وترد عليهم",
+                               "زرار «إبلاغ عن مشكلة» تبلّغنا بيه بأي حاجة مش شغالة صح",
+                               "علامة على قسم المساعدة لما يوصلك رد جديد من الدعم",
+                               "لو حصل خطأ في التطبيق بيتبعت لفريق الدعم لوحده عشان نصلّحه بسرعة، وتقدر تتابعه وتشوف ردنا عليه في صفحة الدعم",
+                               "طريقة تواصل جديدة: موقعنا على الإنترنت"
                            ],
                     "en":  [
-                               "If you start downloading an update and switch to another app or lock the screen, the download carries on and you can follow it in the notifications"
+                               "A new support page in Help: open a ticket, follow the support team\u0027s replies and answer them",
+                               "A “Report a problem” button to tell us about anything that isn\u0027t working right",
+                               "A badge on Help when support sends you a new reply",
+                               "If something goes wrong in the app, it\u0027s sent to the support team on its own so we can fix it quickly, and you can follow it and see our reply on the support page",
+                               "A new way to reach us: our website"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.1/Tayer-0.12.1-windows-x64.zip",
-                                       "sha256":  "3943a43a3990a82bc4a6924bdd5d9ca8c08f737e1998482e6de6347d20075197",
-                                       "size":  38713851
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-windows-x64.zip",
+                                       "sha256":  "7ebc62d5c443ffc042f12b37f7ebbf8130f9f72455f6935b318cfc1740613373",
+                                       "size":  38819647
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.1/Tayer-0.12.1-windows-setup.exe",
-                                             "sha256":  "ec9bf0de7a664f6674190e483283db01e27d77324913cde69b3ea91429e0a909",
-                                             "size":  45748789
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-windows-setup.exe",
+                                             "sha256":  "c82ead829ad6cebbe52cd853f401644b6b1923f33e8053c92d83e027562ef768",
+                                             "size":  45854200
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.12.1/Tayer-0.12.1-android.apk",
-                                   "sha256":  "08dc1e14ee34f494a9a4d0818ee33cae5606efa83d36dd56d93e193d1cbea248",
-                                   "size":  87961075
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.0/Tayer-0.13.0-android.apk",
+                                   "sha256":  "799fa1728f96290e903e7c48c4131e4fbf84c09035178e5c4cdb3d9e8cdaba5e",
+                                   "size":  88570023
                                }
                }
 }
