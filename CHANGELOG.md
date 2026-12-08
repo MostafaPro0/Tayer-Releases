@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.14.1 · 2026-12-08
+
+### بالعربي
+
+إصلاح نقل كان بيخلص بس يفضل ظاهر إنه لم يكتمل.
+
+- لو جهاز تاني حمّل ملفات من موبايلك، النقل اللي خلص مبقاش بيظهر تاني تحت «لم يكتمل»
+
+### English
+
+Fixes a finished transfer that still showed as incomplete.
+
+- When another device downloads files from your phone, a finished transfer no longer shows up again under “Incomplete”
+
 ## 0.14.0 · 2026-12-08
 
 ### بالعربي
