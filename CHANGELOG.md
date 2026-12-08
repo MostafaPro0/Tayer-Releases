@@ -1,5 +1,27 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.14.0 · 2026-12-08
+
+### بالعربي
+
+بحث جديد في تصفح الملفات: دوّر على أي ملف أو فولدر بالاسم.
+
+- زرار بحث في تصفح الملفات تكتب فيه الاسم وتلاقي اللي بتدوّر عليه
+- تقدر تختار تدوّر في الكل أو في الملفات بس أو في الفولدرات بس
+- تقدر تدوّر في الفولدر المفتوح بس، أو فيه وفي كل الفولدرات اللي جواه، وكل نتيجة بيظهر جنبها مكانها
+- البحث جوه الفولدرات على جهاز تاني محتاج الجهاز ده يكون متحدّث لآخر نسخة
+- لو الواي فاي فصل في نص النقل وعملت محاولة تانية، النقل بقى بيكمّل عادي والكارت بيوصل لـ "تم" بدل ما يفضل واقف على "بينقل"
+
+### English
+
+New search in file browsing: find any file or folder by its name.
+
+- A search button in file browsing: type a name and find what you're looking for
+- Choose to search everything, only files or only folders
+- Search only the open folder, or the folder and every folder inside it, with each result showing where it is
+- Searching inside the folders of another device needs that device to have the latest version
+- If Wi-Fi drops mid-transfer and you try again, the transfer now finishes normally instead of staying stuck on "Transferring"
+
 ## 0.13.1 · 2026-12-07
 
 ### بالعربي

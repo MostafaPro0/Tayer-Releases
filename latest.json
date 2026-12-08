@@ -1,37 +1,45 @@
 {
-    "version":  "0.13.1",
-    "published":  "2026-12-07",
+    "version":  "0.14.0",
+    "published":  "2026-12-08",
     "notes":  {
-                  "ar":  "تقدر تضيف إيميلك لفريق الدعم الفني.\n• خانة إيميل اختيارية مع الاسم ورقم الموبايل في الدعم الفني، عشان نقدر نتواصل معاك بيها",
-                  "en":  "You can now add your email for the support team.\n• An optional email field next to your name and mobile number in support, so we can reach you by email"
+                  "ar":  "بحث جديد في تصفح الملفات: دوّر على أي ملف أو فولدر بالاسم.\n• زرار بحث في تصفح الملفات تكتب فيه الاسم وتلاقي اللي بتدوّر عليه\n• تقدر تختار تدوّر في الكل أو في الملفات بس أو في الفولدرات بس\n• تقدر تدوّر في الفولدر المفتوح بس، أو فيه وفي كل الفولدرات اللي جواه، وكل نتيجة بيظهر جنبها مكانها\n• البحث جوه الفولدرات على جهاز تاني محتاج الجهاز ده يكون متحدّث لآخر نسخة\n• لو الواي فاي فصل في نص النقل وعملت محاولة تانية، النقل بقى بيكمّل عادي والكارت بيوصل لـ \"تم\" بدل ما يفضل واقف على \"بينقل\"",
+                  "en":  "New search in file browsing: find any file or folder by its name.\n• A search button in file browsing: type a name and find what you\u0027re looking for\n• Choose to search everything, only files or only folders\n• Search only the open folder, or the folder and every folder inside it, with each result showing where it is\n• Searching inside the folders of another device needs that device to have the latest version\n• If Wi-Fi drops mid-transfer and you try again, the transfer now finishes normally instead of staying stuck on \"Transferring\""
               },
     "summary":  {
-                    "ar":  "تقدر تضيف إيميلك لفريق الدعم الفني.",
-                    "en":  "You can now add your email for the support team."
+                    "ar":  "بحث جديد في تصفح الملفات: دوّر على أي ملف أو فولدر بالاسم.",
+                    "en":  "New search in file browsing: find any file or folder by its name."
                 },
     "changes":  {
                     "ar":  [
-                               "خانة إيميل اختيارية مع الاسم ورقم الموبايل في الدعم الفني، عشان نقدر نتواصل معاك بيها"
+                               "زرار بحث في تصفح الملفات تكتب فيه الاسم وتلاقي اللي بتدوّر عليه",
+                               "تقدر تختار تدوّر في الكل أو في الملفات بس أو في الفولدرات بس",
+                               "تقدر تدوّر في الفولدر المفتوح بس، أو فيه وفي كل الفولدرات اللي جواه، وكل نتيجة بيظهر جنبها مكانها",
+                               "البحث جوه الفولدرات على جهاز تاني محتاج الجهاز ده يكون متحدّث لآخر نسخة",
+                               "لو الواي فاي فصل في نص النقل وعملت محاولة تانية، النقل بقى بيكمّل عادي والكارت بيوصل لـ \"تم\" بدل ما يفضل واقف على \"بينقل\""
                            ],
                     "en":  [
-                               "An optional email field next to your name and mobile number in support, so we can reach you by email"
+                               "A search button in file browsing: type a name and find what you\u0027re looking for",
+                               "Choose to search everything, only files or only folders",
+                               "Search only the open folder, or the folder and every folder inside it, with each result showing where it is",
+                               "Searching inside the folders of another device needs that device to have the latest version",
+                               "If Wi-Fi drops mid-transfer and you try again, the transfer now finishes normally instead of staying stuck on \"Transferring\""
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-windows-x64.zip",
-                                       "sha256":  "591b06022af8fa6dbc679f3de87645f8a3c35444a69ffdc007100eb7018962a7",
-                                       "size":  38819565
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.0/Tayer-0.14.0-windows-x64.zip",
+                                       "sha256":  "52402f71f8ef02b4c5eef656ef267cf02d23c54628df4e0f0bf6a7b96b8e74b1",
+                                       "size":  38853883
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-windows-setup.exe",
-                                             "sha256":  "0ac441aacc35bf752178ed1f8d266b16fa092a9635b790aadcda3c3776273376",
-                                             "size":  45853695
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.0/Tayer-0.14.0-windows-setup.exe",
+                                             "sha256":  "598b39c16767e54e775d5a5de0b108db60b8496f326aa8c8bf83b68973b99157",
+                                             "size":  45888798
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.13.1/Tayer-0.13.1-android.apk",
-                                   "sha256":  "bca722d8650d050bc23ff100fc061a01356bbccb1b2faa7c881f36ac2168e1e0",
-                                   "size":  88570155
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.0/Tayer-0.14.0-android.apk",
+                                   "sha256":  "3b0d82ebfdfffebba59af2ed9b65eca2242c1a34b85614e790e7d1c10da66548",
+                                   "size":  88898219
                                }
                }
 }
