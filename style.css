@@ -874,6 +874,21 @@ html[lang="en"] .hero-copy h1 {
   color: var(--accent);
 }
 
+.footer-credit {
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+.footer-credit strong {
+  color: var(--ink-secondary);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.footer-credit:hover strong {
+  color: var(--accent);
+}
+
 @media (max-width: 960px) {
   .hero-grid {
     grid-template-columns: 1fr;

@@ -1,37 +1,37 @@
 {
-    "version":  "0.14.1",
-    "published":  "2026-12-08",
+    "version":  "0.14.2",
+    "published":  "2026-12-09",
     "notes":  {
-                  "ar":  "إصلاح نقل كان بيخلص بس يفضل ظاهر إنه لم يكتمل.\n• لو جهاز تاني حمّل ملفات من موبايلك، النقل اللي خلص مبقاش بيظهر تاني تحت «لم يكتمل»",
-                  "en":  "Fixes a finished transfer that still showed as incomplete.\n• When another device downloads files from your phone, a finished transfer no longer shows up again under “Incomplete”"
+                  "ar":  "تحسينات بسيطة في صفحة التواصل.\n• صفحة «تواصل معانا» بقى فيها اسم الشركة اللي برمجت طاير، BaytBit، وتقدر تدوس عليه تفتح موقعها",
+                  "en":  "Small improvements to the Contact page.\n• The Contact page now shows BaytBit, the company that built Tayer, with a link to its website"
               },
     "summary":  {
-                    "ar":  "إصلاح نقل كان بيخلص بس يفضل ظاهر إنه لم يكتمل.",
-                    "en":  "Fixes a finished transfer that still showed as incomplete."
+                    "ar":  "تحسينات بسيطة في صفحة التواصل.",
+                    "en":  "Small improvements to the Contact page."
                 },
     "changes":  {
                     "ar":  [
-                               "لو جهاز تاني حمّل ملفات من موبايلك، النقل اللي خلص مبقاش بيظهر تاني تحت «لم يكتمل»"
+                               "صفحة «تواصل معانا» بقى فيها اسم الشركة اللي برمجت طاير، BaytBit، وتقدر تدوس عليه تفتح موقعها"
                            ],
                     "en":  [
-                               "When another device downloads files from your phone, a finished transfer no longer shows up again under “Incomplete”"
+                               "The Contact page now shows BaytBit, the company that built Tayer, with a link to its website"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.1/Tayer-0.14.1-windows-x64.zip",
-                                       "sha256":  "7701fa1f7cc017f0b2685109c5adaff4a24342125d233a5f40cfd1cdc415d16f",
-                                       "size":  38850847
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-windows-x64.zip",
+                                       "sha256":  "0f15b14207ba18aba13d7fd1d9a9189baee0703530ac8e1503783e8a46cc168d",
+                                       "size":  38850439
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.1/Tayer-0.14.1-windows-setup.exe",
-                                             "sha256":  "5115d910011e1974a3a8c9e8b224fed9a24a7e5980e24e4c591b5858b39f0797",
-                                             "size":  45887818
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-windows-setup.exe",
+                                             "sha256":  "b4013156d339a8447e3b46fb2befc183fc696176a1bde2ff0bbbfd61fb9ca020",
+                                             "size":  45889396
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.1/Tayer-0.14.1-android.apk",
-                                   "sha256":  "25acadf93757c41ef0ad33dadca6c31d5e104e61dca9ea0f11b5d71b703ac5dd",
-                                   "size":  88926591
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-android.apk",
+                                   "sha256":  "08dfc464ba430714cee7b7ad32b5102f368a51469b842d03d81376305959a40f",
+                                   "size":  88926719
                                }
                }
 }

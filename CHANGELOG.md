@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.14.2 · 2026-12-09
+
+### بالعربي
+
+تحسينات بسيطة في صفحة التواصل.
+
+- صفحة «تواصل معانا» بقى فيها اسم الشركة اللي برمجت طاير، BaytBit، وتقدر تدوس عليه تفتح موقعها
+
+### English
+
+Small improvements to the Contact page.
+
+- The Contact page now shows BaytBit, the company that built Tayer, with a link to its website
+
 ## 0.14.1 · 2026-12-08
 
 ### بالعربي
