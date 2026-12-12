@@ -1,37 +1,43 @@
 {
-    "version":  "0.14.2",
-    "published":  "2026-12-09",
+    "version":  "0.15.0",
+    "published":  "2026-12-12",
     "notes":  {
-                  "ar":  "تحسينات بسيطة في صفحة التواصل.\n• صفحة «تواصل معانا» بقى فيها اسم الشركة اللي برمجت طاير، BaytBit، وتقدر تدوس عليه تفتح موقعها",
-                  "en":  "Small improvements to the Contact page.\n• The Contact page now shows BaytBit, the company that built Tayer, with a link to its website"
+                  "ar":  "قائمة إرسال جديدة: لمّ ملفات وفولدرات من أماكن كتير وابعتهم كلهم مرة واحدة.\n• قائمة إرسال جديدة تجمع فيها ملفات وفولدرات من أي مكان على مراحل، وبعدين تبعتهم كلهم لجهاز واحد بدوسة واحدة\n• في Windows: كليك يمين على أي ملف أو فولدر واختار «إضافة لقائمة طاير»، أو اسحبهم جوه القائمة\n• في الموبايل: شارك الملفات من أي تطبيق واختار طاير، وبعدين «إضافة لقائمة الإرسال»\n• القائمة بتفضل محفوظة حتى لو قفلت طاير، وتقدر تشيل أي عنصر منها أو تمسحها كلها",
+                  "en":  "New send list: collect files and folders from many places and send them all at once.\n• A new send list where you collect files and folders from anywhere, bit by bit, then send them all to one device in a single tap\n• On Windows: right-click any file or folder and choose \"Add to Tayer list\", or drag them into the list\n• On phones: share files from any app, choose Tayer, then tap \"Add to send list\"\n• The list is kept even after you close Tayer, and you can remove any item or clear the whole list"
               },
     "summary":  {
-                    "ar":  "تحسينات بسيطة في صفحة التواصل.",
-                    "en":  "Small improvements to the Contact page."
+                    "ar":  "قائمة إرسال جديدة: لمّ ملفات وفولدرات من أماكن كتير وابعتهم كلهم مرة واحدة.",
+                    "en":  "New send list: collect files and folders from many places and send them all at once."
                 },
     "changes":  {
                     "ar":  [
-                               "صفحة «تواصل معانا» بقى فيها اسم الشركة اللي برمجت طاير، BaytBit، وتقدر تدوس عليه تفتح موقعها"
+                               "قائمة إرسال جديدة تجمع فيها ملفات وفولدرات من أي مكان على مراحل، وبعدين تبعتهم كلهم لجهاز واحد بدوسة واحدة",
+                               "في Windows: كليك يمين على أي ملف أو فولدر واختار «إضافة لقائمة طاير»، أو اسحبهم جوه القائمة",
+                               "في الموبايل: شارك الملفات من أي تطبيق واختار طاير، وبعدين «إضافة لقائمة الإرسال»",
+                               "القائمة بتفضل محفوظة حتى لو قفلت طاير، وتقدر تشيل أي عنصر منها أو تمسحها كلها"
                            ],
                     "en":  [
-                               "The Contact page now shows BaytBit, the company that built Tayer, with a link to its website"
+                               "A new send list where you collect files and folders from anywhere, bit by bit, then send them all to one device in a single tap",
+                               "On Windows: right-click any file or folder and choose \"Add to Tayer list\", or drag them into the list",
+                               "On phones: share files from any app, choose Tayer, then tap \"Add to send list\"",
+                               "The list is kept even after you close Tayer, and you can remove any item or clear the whole list"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-windows-x64.zip",
-                                       "sha256":  "0f15b14207ba18aba13d7fd1d9a9189baee0703530ac8e1503783e8a46cc168d",
-                                       "size":  38850439
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-windows-x64.zip",
+                                       "sha256":  "691fe4de9f8b1af21cefdb96271ba437f338764ac96a8261a589595e588e4ab5",
+                                       "size":  38866075
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-windows-setup.exe",
-                                             "sha256":  "b4013156d339a8447e3b46fb2befc183fc696176a1bde2ff0bbbfd61fb9ca020",
-                                             "size":  45889396
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-windows-setup.exe",
+                                             "sha256":  "3aefa0e74791d2165392c48df19a811e74bf1e22925c5d7eaca35a1b2ce654df",
+                                             "size":  45900356
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.14.2/Tayer-0.14.2-android.apk",
-                                   "sha256":  "08dfc464ba430714cee7b7ad32b5102f368a51469b842d03d81376305959a40f",
-                                   "size":  88926719
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-android.apk",
+                                   "sha256":  "55359f2338b102bac47049c4cf302552ae1cb1a9e4cf62608b8f7ae6fcd6fd12",
+                                   "size":  89025763
                                }
                }
 }
