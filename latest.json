@@ -1,43 +1,41 @@
 {
-    "version":  "0.15.0",
-    "published":  "2026-12-12",
+    "version":  "0.16.0",
+    "published":  "2026-12-16",
     "notes":  {
-                  "ar":  "قائمة إرسال جديدة: لمّ ملفات وفولدرات من أماكن كتير وابعتهم كلهم مرة واحدة.\n• قائمة إرسال جديدة تجمع فيها ملفات وفولدرات من أي مكان على مراحل، وبعدين تبعتهم كلهم لجهاز واحد بدوسة واحدة\n• في Windows: كليك يمين على أي ملف أو فولدر واختار «إضافة لقائمة طاير»، أو اسحبهم جوه القائمة\n• في الموبايل: شارك الملفات من أي تطبيق واختار طاير، وبعدين «إضافة لقائمة الإرسال»\n• القائمة بتفضل محفوظة حتى لو قفلت طاير، وتقدر تشيل أي عنصر منها أو تمسحها كلها",
-                  "en":  "New send list: collect files and folders from many places and send them all at once.\n• A new send list where you collect files and folders from anywhere, bit by bit, then send them all to one device in a single tap\n• On Windows: right-click any file or folder and choose \"Add to Tayer list\", or drag them into the list\n• On phones: share files from any app, choose Tayer, then tap \"Add to send list\"\n• The list is kept even after you close Tayer, and you can remove any item or clear the whole list"
+                  "ar":  "تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.\n• تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم\n• اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال\n• التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول",
+                  "en":  "New on Android: share any app on your phone with Tayer or WhatsApp.\n• A new Apps tab on Android lists the apps on your phone, with search by name\n• Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list\n• Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away"
               },
     "summary":  {
-                    "ar":  "قائمة إرسال جديدة: لمّ ملفات وفولدرات من أماكن كتير وابعتهم كلهم مرة واحدة.",
-                    "en":  "New send list: collect files and folders from many places and send them all at once."
+                    "ar":  "تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.",
+                    "en":  "New on Android: share any app on your phone with Tayer or WhatsApp."
                 },
     "changes":  {
                     "ar":  [
-                               "قائمة إرسال جديدة تجمع فيها ملفات وفولدرات من أي مكان على مراحل، وبعدين تبعتهم كلهم لجهاز واحد بدوسة واحدة",
-                               "في Windows: كليك يمين على أي ملف أو فولدر واختار «إضافة لقائمة طاير»، أو اسحبهم جوه القائمة",
-                               "في الموبايل: شارك الملفات من أي تطبيق واختار طاير، وبعدين «إضافة لقائمة الإرسال»",
-                               "القائمة بتفضل محفوظة حتى لو قفلت طاير، وتقدر تشيل أي عنصر منها أو تمسحها كلها"
+                               "تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم",
+                               "اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال",
+                               "التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول"
                            ],
                     "en":  [
-                               "A new send list where you collect files and folders from anywhere, bit by bit, then send them all to one device in a single tap",
-                               "On Windows: right-click any file or folder and choose \"Add to Tayer list\", or drag them into the list",
-                               "On phones: share files from any app, choose Tayer, then tap \"Add to send list\"",
-                               "The list is kept even after you close Tayer, and you can remove any item or clear the whole list"
+                               "A new Apps tab on Android lists the apps on your phone, with search by name",
+                               "Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list",
+                               "Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-windows-x64.zip",
-                                       "sha256":  "691fe4de9f8b1af21cefdb96271ba437f338764ac96a8261a589595e588e4ab5",
-                                       "size":  38866075
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-x64.zip",
+                                       "sha256":  "79be70488d2547b1d72733eb9f46fbfc37c699f9560aadf3be4470eab663be60",
+                                       "size":  38892710
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-windows-setup.exe",
-                                             "sha256":  "3aefa0e74791d2165392c48df19a811e74bf1e22925c5d7eaca35a1b2ce654df",
-                                             "size":  45900356
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-setup.exe",
+                                             "sha256":  "b9bb4e9dd1a61f7b4f10347914f7102eefd2ee5462ef0268c38c6636f1387e95",
+                                             "size":  45934669
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-android.apk",
-                                   "sha256":  "55359f2338b102bac47049c4cf302552ae1cb1a9e4cf62608b8f7ae6fcd6fd12",
-                                   "size":  89025763
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-android.apk",
+                                   "sha256":  "8a00c9cc15c02502052ffef38d91d3e1967ada1abc6ec2fce649992ad4f3798c",
+                                   "size":  89092843
                                }
                }
 }

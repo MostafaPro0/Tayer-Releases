@@ -5,27 +5,25 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.15.0 |
+| | 0.16.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.15.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.15.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.15.0/Tayer-0.15.0-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.16.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.16.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-android.apk) |
 
-## الجديد في 0.15.0
+## الجديد في 0.16.0
 
-قائمة إرسال جديدة: لمّ ملفات وفولدرات من أماكن كتير وابعتهم كلهم مرة واحدة.
+تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.
 
-- قائمة إرسال جديدة تجمع فيها ملفات وفولدرات من أي مكان على مراحل، وبعدين تبعتهم كلهم لجهاز واحد بدوسة واحدة
-- في Windows: كليك يمين على أي ملف أو فولدر واختار «إضافة لقائمة طاير»، أو اسحبهم جوه القائمة
-- في الموبايل: شارك الملفات من أي تطبيق واختار طاير، وبعدين «إضافة لقائمة الإرسال»
-- القائمة بتفضل محفوظة حتى لو قفلت طاير، وتقدر تشيل أي عنصر منها أو تمسحها كلها
+- تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم
+- اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال
+- التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول
 
-## What's new in 0.15.0
+## What's new in 0.16.0
 
-New send list: collect files and folders from many places and send them all at once.
+New on Android: share any app on your phone with Tayer or WhatsApp.
 
-- A new send list where you collect files and folders from anywhere, bit by bit, then send them all to one device in a single tap
-- On Windows: right-click any file or folder and choose "Add to Tayer list", or drag them into the list
-- On phones: share files from any app, choose Tayer, then tap "Add to send list"
-- The list is kept even after you close Tayer, and you can remove any item or clear the whole list
+- A new Apps tab on Android lists the apps on your phone, with search by name
+- Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list
+- Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

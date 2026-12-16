@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.16.0 · 2026-12-16
+
+### بالعربي
+
+تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.
+
+- تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم
+- اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال
+- التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول
+
+### English
+
+New on Android: share any app on your phone with Tayer or WhatsApp.
+
+- A new Apps tab on Android lists the apps on your phone, with search by name
+- Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list
+- Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away
+
 ## 0.15.0 · 2026-12-12
 
 ### بالعربي
