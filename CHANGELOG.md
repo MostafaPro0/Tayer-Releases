@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.17.1 · 2026-12-17
+
+### بالعربي
+
+إصلاح شاشة سودا كانت بتظهر في تاب التطبيقات.
+
+- إصلاح مشكلة كانت بتخلّي تاب التطبيقات يبقى شاشة سودا بعد مشاركة تطبيق أو إضافته لقائمة الإرسال
+
+### English
+
+Fixed a black screen in the Apps tab.
+
+- Fixed the Apps tab turning into a black screen after sharing an app or adding it to the send list
+
 ## 0.17.0 · 2026-12-17
 
 ### بالعربي
