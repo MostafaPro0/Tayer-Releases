@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.17.2 · 2026-12-17
+
+### بالعربي
+
+تحميل التحديث بقى يكمّل حتى لو الشاشة اتقفلت، وانت اللي بتدوس تثبيت.
+
+- تحميل التحديث بيكمّل في الخلفية حتى لو الشاشة اتقفلت، ولو النت فصل بيكمّل من مكان ما وقف بدل ما يبدأ من الأول
+- بعد ما التحديث يتحمّل بيظهر زرار «ثبّت» وإشعار إنه جاهز، فتثبّته وقت ما تحب من غير ما تحمّله تاني
+
+### English
+
+Update downloads now keep going when the screen locks, and you choose when to install.
+
+- Updates keep downloading in the background when the screen locks, and if the connection drops they continue from where they stopped instead of starting over
+- When the download finishes, an Install button and a notification appear, so you can install whenever you like without downloading again
+
 ## 0.17.1 · 2026-12-17
 
 ### بالعربي

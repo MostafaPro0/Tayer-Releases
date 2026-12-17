@@ -1,37 +1,39 @@
 {
-    "version":  "0.17.1",
+    "version":  "0.17.2",
     "published":  "2026-12-17",
     "notes":  {
-                  "ar":  "إصلاح شاشة سودا كانت بتظهر في تاب التطبيقات.\n• إصلاح مشكلة كانت بتخلّي تاب التطبيقات يبقى شاشة سودا بعد مشاركة تطبيق أو إضافته لقائمة الإرسال",
-                  "en":  "Fixed a black screen in the Apps tab.\n• Fixed the Apps tab turning into a black screen after sharing an app or adding it to the send list"
+                  "ar":  "تحميل التحديث بقى يكمّل حتى لو الشاشة اتقفلت، وانت اللي بتدوس تثبيت.\n• تحميل التحديث بيكمّل في الخلفية حتى لو الشاشة اتقفلت، ولو النت فصل بيكمّل من مكان ما وقف بدل ما يبدأ من الأول\n• بعد ما التحديث يتحمّل بيظهر زرار «ثبّت» وإشعار إنه جاهز، فتثبّته وقت ما تحب من غير ما تحمّله تاني",
+                  "en":  "Update downloads now keep going when the screen locks, and you choose when to install.\n• Updates keep downloading in the background when the screen locks, and if the connection drops they continue from where they stopped instead of starting over\n• When the download finishes, an Install button and a notification appear, so you can install whenever you like without downloading again"
               },
     "summary":  {
-                    "ar":  "إصلاح شاشة سودا كانت بتظهر في تاب التطبيقات.",
-                    "en":  "Fixed a black screen in the Apps tab."
+                    "ar":  "تحميل التحديث بقى يكمّل حتى لو الشاشة اتقفلت، وانت اللي بتدوس تثبيت.",
+                    "en":  "Update downloads now keep going when the screen locks, and you choose when to install."
                 },
     "changes":  {
                     "ar":  [
-                               "إصلاح مشكلة كانت بتخلّي تاب التطبيقات يبقى شاشة سودا بعد مشاركة تطبيق أو إضافته لقائمة الإرسال"
+                               "تحميل التحديث بيكمّل في الخلفية حتى لو الشاشة اتقفلت، ولو النت فصل بيكمّل من مكان ما وقف بدل ما يبدأ من الأول",
+                               "بعد ما التحديث يتحمّل بيظهر زرار «ثبّت» وإشعار إنه جاهز، فتثبّته وقت ما تحب من غير ما تحمّله تاني"
                            ],
                     "en":  [
-                               "Fixed the Apps tab turning into a black screen after sharing an app or adding it to the send list"
+                               "Updates keep downloading in the background when the screen locks, and if the connection drops they continue from where they stopped instead of starting over",
+                               "When the download finishes, an Install button and a notification appear, so you can install whenever you like without downloading again"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.1/Tayer-0.17.1-windows-x64.zip",
-                                       "sha256":  "29595f217da4cd5adee53c634d823aac750c1481c6857c59d835f0f8c36ba569",
-                                       "size":  38889030
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.2/Tayer-0.17.2-windows-x64.zip",
+                                       "sha256":  "e9f0a049cb0946f1005e2eefe4f75e31767a8502ea446fffdf1ab41ddefefd39",
+                                       "size":  38896133
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.1/Tayer-0.17.1-windows-setup.exe",
-                                             "sha256":  "53fc1ca44c25a930be84a781e189e321056d96a136c2bb15c41e0247e809e424",
-                                             "size":  45922181
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.2/Tayer-0.17.2-windows-setup.exe",
+                                             "sha256":  "9bac940c594b0a5aff5248fab9a6fae3cb15912e9e56c4b556a95bab0c7a8f03",
+                                             "size":  45928188
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.1/Tayer-0.17.1-android.apk",
-                                   "sha256":  "021ef2540415a552c970d0f3fc969cbb9c7274aeaefd75ec0a2f588e0f0d1d05",
-                                   "size":  89110203
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.2/Tayer-0.17.2-android.apk",
+                                   "sha256":  "a7588c1d8b43bc67a2f7c1c645aa11503dc226b497fc392b48a1bb46ea157a8b",
+                                   "size":  89257967
                                }
                }
 }
