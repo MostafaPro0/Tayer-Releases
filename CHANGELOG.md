@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.17.0 · 2026-12-17
+
+### بالعربي
+
+التطبيقات بقت تظهر مربعات زي شاشة الموبايل، وتقدر تختار كذا تطبيق وتبعتهم مرة واحدة.
+
+- تاب التطبيقات بقى يعرضها مربعات جنب بعض زي شاشة الموبايل، وتقدر ترجع لعرض القايمة بزرار، وطاير بيفتكر اختيارك
+- اضغط ضغطة طويلة على أي تطبيق عشان تختار كذا تطبيق، أو «اختار الكل»، وبعدين ابعتهم بطاير أو شاركهم على واتساب أو ضيفهم لقائمة الإرسال مرة واحدة
+
+### English
+
+Apps now show as a grid like your phone's home screen, and you can pick several and send them at once.
+
+- The Apps tab now shows apps side by side like your phone's home screen, with a button to switch back to the list. Tayer remembers your choice
+- Long-press any app to pick several, or tap "Select all", then send them with Tayer, share them to WhatsApp, or add them to the send list in one go
+
 ## 0.16.0 · 2026-12-16
 
 ### بالعربي

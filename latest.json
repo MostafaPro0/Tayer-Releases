@@ -1,41 +1,39 @@
 {
-    "version":  "0.16.0",
-    "published":  "2026-12-16",
+    "version":  "0.17.0",
+    "published":  "2026-12-17",
     "notes":  {
-                  "ar":  "تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.\n• تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم\n• اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال\n• التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول",
-                  "en":  "New on Android: share any app on your phone with Tayer or WhatsApp.\n• A new Apps tab on Android lists the apps on your phone, with search by name\n• Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list\n• Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away"
+                  "ar":  "التطبيقات بقت تظهر مربعات زي شاشة الموبايل، وتقدر تختار كذا تطبيق وتبعتهم مرة واحدة.\n• تاب التطبيقات بقى يعرضها مربعات جنب بعض زي شاشة الموبايل، وتقدر ترجع لعرض القايمة بزرار، وطاير بيفتكر اختيارك\n• اضغط ضغطة طويلة على أي تطبيق عشان تختار كذا تطبيق، أو «اختار الكل»، وبعدين ابعتهم بطاير أو شاركهم على واتساب أو ضيفهم لقائمة الإرسال مرة واحدة",
+                  "en":  "Apps now show as a grid like your phone\u0027s home screen, and you can pick several and send them at once.\n• The Apps tab now shows apps side by side like your phone\u0027s home screen, with a button to switch back to the list. Tayer remembers your choice\n• Long-press any app to pick several, or tap \"Select all\", then send them with Tayer, share them to WhatsApp, or add them to the send list in one go"
               },
     "summary":  {
-                    "ar":  "تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.",
-                    "en":  "New on Android: share any app on your phone with Tayer or WhatsApp."
+                    "ar":  "التطبيقات بقت تظهر مربعات زي شاشة الموبايل، وتقدر تختار كذا تطبيق وتبعتهم مرة واحدة.",
+                    "en":  "Apps now show as a grid like your phone\u0027s home screen, and you can pick several and send them at once."
                 },
     "changes":  {
                     "ar":  [
-                               "تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم",
-                               "اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال",
-                               "التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول"
+                               "تاب التطبيقات بقى يعرضها مربعات جنب بعض زي شاشة الموبايل، وتقدر ترجع لعرض القايمة بزرار، وطاير بيفتكر اختيارك",
+                               "اضغط ضغطة طويلة على أي تطبيق عشان تختار كذا تطبيق، أو «اختار الكل»، وبعدين ابعتهم بطاير أو شاركهم على واتساب أو ضيفهم لقائمة الإرسال مرة واحدة"
                            ],
                     "en":  [
-                               "A new Apps tab on Android lists the apps on your phone, with search by name",
-                               "Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list",
-                               "Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away"
+                               "The Apps tab now shows apps side by side like your phone\u0027s home screen, with a button to switch back to the list. Tayer remembers your choice",
+                               "Long-press any app to pick several, or tap \"Select all\", then send them with Tayer, share them to WhatsApp, or add them to the send list in one go"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-x64.zip",
-                                       "sha256":  "79be70488d2547b1d72733eb9f46fbfc37c699f9560aadf3be4470eab663be60",
-                                       "size":  38892710
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.0/Tayer-0.17.0-windows-x64.zip",
+                                       "sha256":  "45bcd30a7ca6f2bb6b15c19ad424a9414d2c5d7e82ab7a1c576086d31b1644ce",
+                                       "size":  38888914
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-setup.exe",
-                                             "sha256":  "b9bb4e9dd1a61f7b4f10347914f7102eefd2ee5462ef0268c38c6636f1387e95",
-                                             "size":  45934669
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.0/Tayer-0.17.0-windows-setup.exe",
+                                             "sha256":  "c7d07b07a8fb39595df4e2a808979ee7bdf372ae3406c5860b836f66779ff112",
+                                             "size":  45919608
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-android.apk",
-                                   "sha256":  "8a00c9cc15c02502052ffef38d91d3e1967ada1abc6ec2fce649992ad4f3798c",
-                                   "size":  89092843
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.0/Tayer-0.17.0-android.apk",
+                                   "sha256":  "3762ba70db62ce0ae62a4df1ed9a4c8cde0d3a5cbf15d2214f0b65227d27b2f7",
+                                   "size":  89110087
                                }
                }
 }

@@ -5,25 +5,23 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.16.0 |
+| | 0.17.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.16.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.16.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.16.0/Tayer-0.16.0-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.17.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.0/Tayer-0.17.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.17.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.0/Tayer-0.17.0-android.apk) |
 
-## الجديد في 0.16.0
+## الجديد في 0.17.0
 
-تاب جديد في أندرويد: شارك أي تطبيق على موبايلك بطاير أو على واتساب.
+التطبيقات بقت تظهر مربعات زي شاشة الموبايل، وتقدر تختار كذا تطبيق وتبعتهم مرة واحدة.
 
-- تاب «التطبيقات» الجديد في أندرويد بيعرض التطبيقات اللي على موبايلك، وتقدر تدوّر فيها بالاسم
-- اختار أي تطبيق وابعته بطاير لجهاز تاني، أو شاركه على واتساب أو أي تطبيق تاني، أو ضيفه لقائمة الإرسال
-- التطبيقات الكبيرة اللي متقسمة أجزاء بتتبعت كملف واحد، ولما تفتحه بطاير على الموبايل التاني بيتسطّب على طول
+- تاب التطبيقات بقى يعرضها مربعات جنب بعض زي شاشة الموبايل، وتقدر ترجع لعرض القايمة بزرار، وطاير بيفتكر اختيارك
+- اضغط ضغطة طويلة على أي تطبيق عشان تختار كذا تطبيق، أو «اختار الكل»، وبعدين ابعتهم بطاير أو شاركهم على واتساب أو ضيفهم لقائمة الإرسال مرة واحدة
 
-## What's new in 0.16.0
+## What's new in 0.17.0
 
-New on Android: share any app on your phone with Tayer or WhatsApp.
+Apps now show as a grid like your phone's home screen, and you can pick several and send them at once.
 
-- A new Apps tab on Android lists the apps on your phone, with search by name
-- Pick any app to send it with Tayer to another device, share it to WhatsApp or any other app, or add it to the send list
-- Large apps that come in several parts are sent as one file, and opening it with Tayer on the other phone installs it right away
+- The Apps tab now shows apps side by side like your phone's home screen, with a button to switch back to the list. Tayer remembers your choice
+- Long-press any app to pick several, or tap "Select all", then send them with Tayer, share them to WhatsApp, or add them to the send list in one go
 
 [سجل التغييرات · Changelog](CHANGELOG.md)
