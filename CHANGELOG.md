@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.18.2 · 2026-12-22
+
+### بالعربي
+
+تحسينات في تصميم الوضع الداكن.
+
+- تحسينات في تصميم الوضع الداكن ووضوح الكلام فيه
+
+### English
+
+Dark mode design improvements.
+
+- Dark mode design improvements with clearer, easier-to-read text
+
 ## 0.18.1 · 2026-12-22
 
 ### بالعربي

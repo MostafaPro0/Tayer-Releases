@@ -5,21 +5,21 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.18.1 |
+| | 0.18.2 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.18.1-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.1/Tayer-0.18.1-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.18.1-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.1/Tayer-0.18.1-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.18.2-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.18.2-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-android.apk) |
 
-## الجديد في 0.18.1
+## الجديد في 0.18.2
 
-صفحة «تواصل معانا» بقت باسم BaytBit.
+تحسينات في تصميم الوضع الداكن.
 
-- صفحة «تواصل معانا» بقت بتوصّلك بفريق BaytBit، والإيميل بقى info@baytbit.com
+- تحسينات في تصميم الوضع الداكن ووضوح الكلام فيه
 
-## What's new in 0.18.1
+## What's new in 0.18.2
 
-The Contact us page now reaches BaytBit.
+Dark mode design improvements.
 
-- The Contact us page now connects you to the BaytBit team, with the email info@baytbit.com
+- Dark mode design improvements with clearer, easier-to-read text
 
 [سجل التغييرات · Changelog](CHANGELOG.md)
