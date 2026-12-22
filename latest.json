@@ -1,37 +1,37 @@
 {
-    "version":  "0.18.2",
+    "version":  "0.18.3",
     "published":  "2026-12-22",
     "notes":  {
-                  "ar":  "تحسينات في تصميم الوضع الداكن.\n• تحسينات في تصميم الوضع الداكن ووضوح الكلام فيه",
-                  "en":  "Dark mode design improvements.\n• Dark mode design improvements with clearer, easier-to-read text"
+                  "ar":  "تحسينات بسيطة في التصميم.\n• تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح",
+                  "en":  "Small design improvements.\n• Design improvements, with a clearer navigation bar in light mode"
               },
     "summary":  {
-                    "ar":  "تحسينات في تصميم الوضع الداكن.",
-                    "en":  "Dark mode design improvements."
+                    "ar":  "تحسينات بسيطة في التصميم.",
+                    "en":  "Small design improvements."
                 },
     "changes":  {
                     "ar":  [
-                               "تحسينات في تصميم الوضع الداكن ووضوح الكلام فيه"
+                               "تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح"
                            ],
                     "en":  [
-                               "Dark mode design improvements with clearer, easier-to-read text"
+                               "Design improvements, with a clearer navigation bar in light mode"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-windows-x64.zip",
-                                       "sha256":  "918946938cff30682618ab020897d392c7641e905d84ab587454c5289e860de3",
-                                       "size":  38945972
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-windows-x64.zip",
+                                       "sha256":  "a594133e0a21703d198841a4cd16b40e763d67ef89e9fa568f1199afd591afa3",
+                                       "size":  38946033
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-windows-setup.exe",
-                                             "sha256":  "938a0a7d96412907daed0c879aa597c92f0ec0b140a9e8267584df4a4a642a84",
-                                             "size":  45982719
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-windows-setup.exe",
+                                             "sha256":  "c3294793d688dd5c95f9f34deb91185e633322672783c9c07a095c7849810b0d",
+                                             "size":  45981924
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-android.apk",
-                                   "sha256":  "8b9564ebbeb7e73363b1b01880ba3e27d56ebc181db9359dea7735986d4abe35",
-                                   "size":  89259019
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-android.apk",
+                                   "sha256":  "7be77be88f025510d5f790bb5d4cf88fbc73304c659772d0adae0ec8804e5a01",
+                                   "size":  89259087
                                }
                }
 }

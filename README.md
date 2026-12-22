@@ -5,21 +5,21 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.18.2 |
+| | 0.18.3 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.18.2-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.18.2-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.2/Tayer-0.18.2-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.18.3-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.18.3-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-android.apk) |
 
-## الجديد في 0.18.2
+## الجديد في 0.18.3
 
-تحسينات في تصميم الوضع الداكن.
+تحسينات بسيطة في التصميم.
 
-- تحسينات في تصميم الوضع الداكن ووضوح الكلام فيه
+- تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح
 
-## What's new in 0.18.2
+## What's new in 0.18.3
 
-Dark mode design improvements.
+Small design improvements.
 
-- Dark mode design improvements with clearer, easier-to-read text
+- Design improvements, with a clearer navigation bar in light mode
 
 [سجل التغييرات · Changelog](CHANGELOG.md)

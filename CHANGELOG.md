@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.18.3 · 2026-12-22
+
+### بالعربي
+
+تحسينات بسيطة في التصميم.
+
+- تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح
+
+### English
+
+Small design improvements.
+
+- Design improvements, with a clearer navigation bar in light mode
+
 ## 0.18.2 · 2026-12-22
 
 ### بالعربي
