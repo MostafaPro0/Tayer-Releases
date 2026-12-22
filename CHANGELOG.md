@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.18.1 · 2026-12-22
+
+### بالعربي
+
+صفحة «تواصل معانا» بقت باسم BaytBit.
+
+- صفحة «تواصل معانا» بقت بتوصّلك بفريق BaytBit، والإيميل بقى info@baytbit.com
+
+### English
+
+The Contact us page now reaches BaytBit.
+
+- The Contact us page now connects you to the BaytBit team, with the email info@baytbit.com
+
 ## 0.18.0 · 2026-12-22
 
 ### بالعربي

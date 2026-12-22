@@ -1,37 +1,37 @@
 {
-    "version":  "0.18.0",
+    "version":  "0.18.1",
     "published":  "2026-12-22",
     "notes":  {
-                  "ar":  "تقدر دلوقتي تدعي صحابك لطاير من الموبايل.\n• زرار جديد «ادعُ صديق» في الإعدادات تحت المساعدة، بيبعت لينك تحميل طاير لصاحبك على واتساب أو أي تطبيق تختاره",
-                  "en":  "You can now invite your friends to Tayer from your phone.\n• A new Invite a friend button in Settings, under Help, sends the Tayer download link to a friend on WhatsApp or any app you choose"
+                  "ar":  "صفحة «تواصل معانا» بقت باسم BaytBit.\n• صفحة «تواصل معانا» بقت بتوصّلك بفريق BaytBit، والإيميل بقى info@baytbit.com",
+                  "en":  "The Contact us page now reaches BaytBit.\n• The Contact us page now connects you to the BaytBit team, with the email info@baytbit.com"
               },
     "summary":  {
-                    "ar":  "تقدر دلوقتي تدعي صحابك لطاير من الموبايل.",
-                    "en":  "You can now invite your friends to Tayer from your phone."
+                    "ar":  "صفحة «تواصل معانا» بقت باسم BaytBit.",
+                    "en":  "The Contact us page now reaches BaytBit."
                 },
     "changes":  {
                     "ar":  [
-                               "زرار جديد «ادعُ صديق» في الإعدادات تحت المساعدة، بيبعت لينك تحميل طاير لصاحبك على واتساب أو أي تطبيق تختاره"
+                               "صفحة «تواصل معانا» بقت بتوصّلك بفريق BaytBit، والإيميل بقى info@baytbit.com"
                            ],
                     "en":  [
-                               "A new Invite a friend button in Settings, under Help, sends the Tayer download link to a friend on WhatsApp or any app you choose"
+                               "The Contact us page now connects you to the BaytBit team, with the email info@baytbit.com"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.0/Tayer-0.18.0-windows-x64.zip",
-                                       "sha256":  "f586e4ea9af95b3dd257256c6090a43a1fcbd79632e5f071132e88552d1e80be",
-                                       "size":  38945967
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.1/Tayer-0.18.1-windows-x64.zip",
+                                       "sha256":  "927bbe642abf723e126ee944ee75449d555a2f7013c064e277e12acebffc09a2",
+                                       "size":  38949762
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.0/Tayer-0.18.0-windows-setup.exe",
-                                             "sha256":  "3f18d77451ea0f68c0a5922ad3c0a5e2a13a2c7fd1fe0df9042f356769d97d0f",
-                                             "size":  45982057
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.1/Tayer-0.18.1-windows-setup.exe",
+                                             "sha256":  "d1b9cf4c23a9df8502624ee9ebc22c3d97cb71234820d97dafaa3187a37cecfa",
+                                             "size":  45986308
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.0/Tayer-0.18.0-android.apk",
-                                   "sha256":  "c4c0acce1fe8f3a2d2528776106b7eb2b5b642085cc2fed7d3e886db3ad5cf27",
-                                   "size":  89258815
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.1/Tayer-0.18.1-android.apk",
+                                   "sha256":  "7e36058dfb5b0f9632bec2d8f2953e3097f56a03b5a4d67ffda30d6fac211bde",
+                                   "size":  89258923
                                }
                }
 }
