@@ -1,5 +1,19 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.18.0 · 2026-12-22
+
+### بالعربي
+
+تقدر دلوقتي تدعي صحابك لطاير من الموبايل.
+
+- زرار جديد «ادعُ صديق» في الإعدادات تحت المساعدة، بيبعت لينك تحميل طاير لصاحبك على واتساب أو أي تطبيق تختاره
+
+### English
+
+You can now invite your friends to Tayer from your phone.
+
+- A new Invite a friend button in Settings, under Help, sends the Tayer download link to a friend on WhatsApp or any app you choose
+
 ## 0.17.2 · 2026-12-17
 
 ### بالعربي

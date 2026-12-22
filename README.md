@@ -5,23 +5,21 @@
 افتح الصفحة من جهازك وهي هتختارلك النسخة المناسبة تلقائيًا.
 Open the page on your device and it picks the right download for you.
 
-| | 0.17.2 |
+| | 0.18.0 |
 |---|---|
-| Windows 10/11 (64-bit) | [Tayer-0.17.2-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.2/Tayer-0.17.2-windows-setup.exe) |
-| Android 7.0+ | [Tayer-0.17.2-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.17.2/Tayer-0.17.2-android.apk) |
+| Windows 10/11 (64-bit) | [Tayer-0.18.0-windows-setup.exe](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.0/Tayer-0.18.0-windows-setup.exe) |
+| Android 7.0+ | [Tayer-0.18.0-android.apk](https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.0/Tayer-0.18.0-android.apk) |
 
-## الجديد في 0.17.2
+## الجديد في 0.18.0
 
-تحميل التحديث بقى يكمّل حتى لو الشاشة اتقفلت، وانت اللي بتدوس تثبيت.
+تقدر دلوقتي تدعي صحابك لطاير من الموبايل.
 
-- تحميل التحديث بيكمّل في الخلفية حتى لو الشاشة اتقفلت، ولو النت فصل بيكمّل من مكان ما وقف بدل ما يبدأ من الأول
-- بعد ما التحديث يتحمّل بيظهر زرار «ثبّت» وإشعار إنه جاهز، فتثبّته وقت ما تحب من غير ما تحمّله تاني
+- زرار جديد «ادعُ صديق» في الإعدادات تحت المساعدة، بيبعت لينك تحميل طاير لصاحبك على واتساب أو أي تطبيق تختاره
 
-## What's new in 0.17.2
+## What's new in 0.18.0
 
-Update downloads now keep going when the screen locks, and you choose when to install.
+You can now invite your friends to Tayer from your phone.
 
-- Updates keep downloading in the background when the screen locks, and if the connection drops they continue from where they stopped instead of starting over
-- When the download finishes, an Install button and a notification appear, so you can install whenever you like without downloading again
+- A new Invite a friend button in Settings, under Help, sends the Tayer download link to a friend on WhatsApp or any app you choose
 
 [سجل التغييرات · Changelog](CHANGELOG.md)
