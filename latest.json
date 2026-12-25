@@ -1,37 +1,41 @@
 {
-    "version":  "0.18.3",
-    "published":  "2026-12-22",
+    "version":  "0.19.0",
+    "published":  "2026-12-25",
     "notes":  {
-                  "ar":  "تحسينات بسيطة في التصميم.\n• تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح",
-                  "en":  "Small design improvements.\n• Design improvements, with a clearer navigation bar in light mode"
+                  "ar":  "اطلب إضافة أو تعديل من جوه التطبيق وتابع طلبك.\n• نوع جديد في الدعم الفني: طلب تعديل على حاجة موجودة، جنب طلب الإضافة\n• متابعة حالة طلبك خطوة بخطوة من صفحة الطلب\n• لو الطلب ليه تكلفة هتظهرلك الأول، وتقدر توافق عليها أو ترفضها من التطبيق",
+                  "en":  "Ask for a new feature or a change inside the app, and follow your request.\n• A new kind of support ticket: ask to change something that already exists, next to asking for something new\n• Follow your request step by step from its page\n• If a request has a cost you see it first, and can approve or refuse it in the app"
               },
     "summary":  {
-                    "ar":  "تحسينات بسيطة في التصميم.",
-                    "en":  "Small design improvements."
+                    "ar":  "اطلب إضافة أو تعديل من جوه التطبيق وتابع طلبك.",
+                    "en":  "Ask for a new feature or a change inside the app, and follow your request."
                 },
     "changes":  {
                     "ar":  [
-                               "تحسينات في التصميم ووضوح شريط التنقل في الوضع الفاتح"
+                               "نوع جديد في الدعم الفني: طلب تعديل على حاجة موجودة، جنب طلب الإضافة",
+                               "متابعة حالة طلبك خطوة بخطوة من صفحة الطلب",
+                               "لو الطلب ليه تكلفة هتظهرلك الأول، وتقدر توافق عليها أو ترفضها من التطبيق"
                            ],
                     "en":  [
-                               "Design improvements, with a clearer navigation bar in light mode"
+                               "A new kind of support ticket: ask to change something that already exists, next to asking for something new",
+                               "Follow your request step by step from its page",
+                               "If a request has a cost you see it first, and can approve or refuse it in the app"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-windows-x64.zip",
-                                       "sha256":  "a594133e0a21703d198841a4cd16b40e763d67ef89e9fa568f1199afd591afa3",
-                                       "size":  38946033
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.0/Tayer-0.19.0-windows-x64.zip",
+                                       "sha256":  "587e7792e7807942e20e32afbb1203d9b86e7f81bd917a5274c7430aabbca988",
+                                       "size":  38987088
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-windows-setup.exe",
-                                             "sha256":  "c3294793d688dd5c95f9f34deb91185e633322672783c9c07a095c7849810b0d",
-                                             "size":  45981924
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.0/Tayer-0.19.0-windows-setup.exe",
+                                             "sha256":  "394f8ac54a5df67b28f9803ac42399ed770cd5d24c6846c528225452c237862c",
+                                             "size":  46020035
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.18.3/Tayer-0.18.3-android.apk",
-                                   "sha256":  "7be77be88f025510d5f790bb5d4cf88fbc73304c659772d0adae0ec8804e5a01",
-                                   "size":  89259087
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.0/Tayer-0.19.0-android.apk",
+                                   "sha256":  "5f0e399fc5c4954a2bdd191b5680a25bc312f7529635c3612c47b3740e72d558",
+                                   "size":  89489583
                                }
                }
 }

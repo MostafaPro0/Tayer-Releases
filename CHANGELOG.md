@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.19.0 · 2026-12-25
+
+### بالعربي
+
+اطلب إضافة أو تعديل من جوه التطبيق وتابع طلبك.
+
+- نوع جديد في الدعم الفني: طلب تعديل على حاجة موجودة، جنب طلب الإضافة
+- متابعة حالة طلبك خطوة بخطوة من صفحة الطلب
+- لو الطلب ليه تكلفة هتظهرلك الأول، وتقدر توافق عليها أو ترفضها من التطبيق
+
+### English
+
+Ask for a new feature or a change inside the app, and follow your request.
+
+- A new kind of support ticket: ask to change something that already exists, next to asking for something new
+- Follow your request step by step from its page
+- If a request has a cost you see it first, and can approve or refuse it in the app
+
 ## 0.18.3 · 2026-12-22
 
 ### بالعربي
