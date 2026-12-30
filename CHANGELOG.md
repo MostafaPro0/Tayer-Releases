@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.19.1 · 2026-12-30
+
+### بالعربي
+
+طرق التواصل معانا بقت بالإيميل والموقع.
+
+- صفحة «تواصل معانا» بقت بالإيميل وموقع BaytBit بدل الاتصال وواتساب، والدعم الفني من جوه التطبيق زي ما هو
+- تحسينات وإصلاحات بسيطة
+
+### English
+
+Contact us by email or on our website.
+
+- The Contact us page now offers email and the BaytBit website instead of calls and WhatsApp. Support inside the app stays the same
+- Small fixes and improvements
+
 ## 0.19.0 · 2026-12-25
 
 ### بالعربي
