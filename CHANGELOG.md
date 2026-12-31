@@ -1,5 +1,21 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.20.1 · 2026-12-31
+
+### بالعربي
+
+طاير بقى أخف على جهازك.
+
+- صلّحنا مشكلة كانت بتخلي طاير يشغّل معالج الجهاز على الفاضي طول ما هو مفتوح
+- تحسينات وإصلاحات بسيطة
+
+### English
+
+Tayer is lighter on your device.
+
+- Fixed a problem that kept your device's processor busy for no reason while Tayer was open
+- Small fixes and improvements
+
 ## 0.20.0 · 2026-12-31
 
 ### بالعربي

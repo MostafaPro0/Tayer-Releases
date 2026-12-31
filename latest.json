@@ -1,41 +1,39 @@
 {
-    "version":  "0.20.0",
+    "version":  "0.20.1",
     "published":  "2026-12-31",
     "notes":  {
-                  "ar":  "اعرف ملفاتك بتتنقل إزاي، وإزاي تنقلها أسرع.\n• كل نقلة بقى مكتوب عليها من أنهي جهاز لأنهي جهاز وعن طريق إيه: واي فاي أو كابل أو بلوتوث\n• لو النقل ماشي على طريق بطيء، بيظهرلك اقتراح بطريق أسرع\n• صلّحنا السرعة والوقت المتبقي، كانوا ساعات بيظهروا أبطأ بكتير من الحقيقة على الشبكات البطيئة",
-                  "en":  "See how your files travel, and how to send them faster.\n• Every transfer now says which device it goes from and to, and how: Wi-Fi, cable or Bluetooth\n• When a transfer runs over a slow connection, you get a suggestion for a faster one\n• Fixed the speed and time left, which could look much slower than they really were on slow networks"
+                  "ar":  "طاير بقى أخف على جهازك.\n• صلّحنا مشكلة كانت بتخلي طاير يشغّل معالج الجهاز على الفاضي طول ما هو مفتوح\n• تحسينات وإصلاحات بسيطة",
+                  "en":  "Tayer is lighter on your device.\n• Fixed a problem that kept your device\u0027s processor busy for no reason while Tayer was open\n• Small fixes and improvements"
               },
     "summary":  {
-                    "ar":  "اعرف ملفاتك بتتنقل إزاي، وإزاي تنقلها أسرع.",
-                    "en":  "See how your files travel, and how to send them faster."
+                    "ar":  "طاير بقى أخف على جهازك.",
+                    "en":  "Tayer is lighter on your device."
                 },
     "changes":  {
                     "ar":  [
-                               "كل نقلة بقى مكتوب عليها من أنهي جهاز لأنهي جهاز وعن طريق إيه: واي فاي أو كابل أو بلوتوث",
-                               "لو النقل ماشي على طريق بطيء، بيظهرلك اقتراح بطريق أسرع",
-                               "صلّحنا السرعة والوقت المتبقي، كانوا ساعات بيظهروا أبطأ بكتير من الحقيقة على الشبكات البطيئة"
+                               "صلّحنا مشكلة كانت بتخلي طاير يشغّل معالج الجهاز على الفاضي طول ما هو مفتوح",
+                               "تحسينات وإصلاحات بسيطة"
                            ],
                     "en":  [
-                               "Every transfer now says which device it goes from and to, and how: Wi-Fi, cable or Bluetooth",
-                               "When a transfer runs over a slow connection, you get a suggestion for a faster one",
-                               "Fixed the speed and time left, which could look much slower than they really were on slow networks"
+                               "Fixed a problem that kept your device\u0027s processor busy for no reason while Tayer was open",
+                               "Small fixes and improvements"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-windows-x64.zip",
-                                       "sha256":  "f6a59fea6a39d5f8e3f699cfad9d40a31af6a7fef0fdb1a26bb132dc3e22a5f4",
-                                       "size":  39015013
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.1/Tayer-0.20.1-windows-x64.zip",
+                                       "sha256":  "b24bfe549a1ef232c6b901bda63ad452e17973558ccd00af8ef6cf9f438af08b",
+                                       "size":  39016008
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-windows-setup.exe",
-                                             "sha256":  "46b483e48d99eceb07669d0d81cdc2d89eed6291a25c97cd081562fdceeedb30",
-                                             "size":  46046067
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.1/Tayer-0.20.1-windows-setup.exe",
+                                             "sha256":  "cbacad1586f133cca14436370dd9dd52f4ee47396860d6da8277d94824f2280b",
+                                             "size":  46050033
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-android.apk",
-                                   "sha256":  "b60960b29180c4d674330b7b47077e571eca3e8ed83c082b135f59adc0076b78",
-                                   "size":  89649959
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.1/Tayer-0.20.1-android.apk",
+                                   "sha256":  "8015652655bd342da7d6c9972240b0a28b38fd4d9e698932e735be77f0e49b0b",
+                                   "size":  89650471
                                }
                }
 }
