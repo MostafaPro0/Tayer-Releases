@@ -1,5 +1,23 @@
 # Tayer · سجل التغييرات · Changelog
 
+## 0.20.0 · 2026-12-31
+
+### بالعربي
+
+اعرف ملفاتك بتتنقل إزاي، وإزاي تنقلها أسرع.
+
+- كل نقلة بقى مكتوب عليها من أنهي جهاز لأنهي جهاز وعن طريق إيه: واي فاي أو كابل أو بلوتوث
+- لو النقل ماشي على طريق بطيء، بيظهرلك اقتراح بطريق أسرع
+- صلّحنا السرعة والوقت المتبقي، كانوا ساعات بيظهروا أبطأ بكتير من الحقيقة على الشبكات البطيئة
+
+### English
+
+See how your files travel, and how to send them faster.
+
+- Every transfer now says which device it goes from and to, and how: Wi-Fi, cable or Bluetooth
+- When a transfer runs over a slow connection, you get a suggestion for a faster one
+- Fixed the speed and time left, which could look much slower than they really were on slow networks
+
 ## 0.19.1 · 2026-12-30
 
 ### بالعربي

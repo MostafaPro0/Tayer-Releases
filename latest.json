@@ -1,39 +1,41 @@
 {
-    "version":  "0.19.1",
-    "published":  "2026-12-30",
+    "version":  "0.20.0",
+    "published":  "2026-12-31",
     "notes":  {
-                  "ar":  "طرق التواصل معانا بقت بالإيميل والموقع.\n• صفحة «تواصل معانا» بقت بالإيميل وموقع BaytBit بدل الاتصال وواتساب، والدعم الفني من جوه التطبيق زي ما هو\n• تحسينات وإصلاحات بسيطة",
-                  "en":  "Contact us by email or on our website.\n• The Contact us page now offers email and the BaytBit website instead of calls and WhatsApp. Support inside the app stays the same\n• Small fixes and improvements"
+                  "ar":  "اعرف ملفاتك بتتنقل إزاي، وإزاي تنقلها أسرع.\n• كل نقلة بقى مكتوب عليها من أنهي جهاز لأنهي جهاز وعن طريق إيه: واي فاي أو كابل أو بلوتوث\n• لو النقل ماشي على طريق بطيء، بيظهرلك اقتراح بطريق أسرع\n• صلّحنا السرعة والوقت المتبقي، كانوا ساعات بيظهروا أبطأ بكتير من الحقيقة على الشبكات البطيئة",
+                  "en":  "See how your files travel, and how to send them faster.\n• Every transfer now says which device it goes from and to, and how: Wi-Fi, cable or Bluetooth\n• When a transfer runs over a slow connection, you get a suggestion for a faster one\n• Fixed the speed and time left, which could look much slower than they really were on slow networks"
               },
     "summary":  {
-                    "ar":  "طرق التواصل معانا بقت بالإيميل والموقع.",
-                    "en":  "Contact us by email or on our website."
+                    "ar":  "اعرف ملفاتك بتتنقل إزاي، وإزاي تنقلها أسرع.",
+                    "en":  "See how your files travel, and how to send them faster."
                 },
     "changes":  {
                     "ar":  [
-                               "صفحة «تواصل معانا» بقت بالإيميل وموقع BaytBit بدل الاتصال وواتساب، والدعم الفني من جوه التطبيق زي ما هو",
-                               "تحسينات وإصلاحات بسيطة"
+                               "كل نقلة بقى مكتوب عليها من أنهي جهاز لأنهي جهاز وعن طريق إيه: واي فاي أو كابل أو بلوتوث",
+                               "لو النقل ماشي على طريق بطيء، بيظهرلك اقتراح بطريق أسرع",
+                               "صلّحنا السرعة والوقت المتبقي، كانوا ساعات بيظهروا أبطأ بكتير من الحقيقة على الشبكات البطيئة"
                            ],
                     "en":  [
-                               "The Contact us page now offers email and the BaytBit website instead of calls and WhatsApp. Support inside the app stays the same",
-                               "Small fixes and improvements"
+                               "Every transfer now says which device it goes from and to, and how: Wi-Fi, cable or Bluetooth",
+                               "When a transfer runs over a slow connection, you get a suggestion for a faster one",
+                               "Fixed the speed and time left, which could look much slower than they really were on slow networks"
                            ]
                 },
     "assets":  {
                    "windows-x64":  {
-                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.1/Tayer-0.19.1-windows-x64.zip",
-                                       "sha256":  "98fcc755f59d2f0af18d20aeb3de628e3188e7f4db059b18f9212aa52566ea01",
-                                       "size":  38996490
+                                       "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-windows-x64.zip",
+                                       "sha256":  "f6a59fea6a39d5f8e3f699cfad9d40a31af6a7fef0fdb1a26bb132dc3e22a5f4",
+                                       "size":  39015013
                                    },
                    "windows-x64-setup":  {
-                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.1/Tayer-0.19.1-windows-setup.exe",
-                                             "sha256":  "850a0ec09ba14e01efd2546e5c2c23db2da890225303d62cf75be044ce5557f7",
-                                             "size":  46027390
+                                             "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-windows-setup.exe",
+                                             "sha256":  "46b483e48d99eceb07669d0d81cdc2d89eed6291a25c97cd081562fdceeedb30",
+                                             "size":  46046067
                                          },
                    "android":  {
-                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.19.1/Tayer-0.19.1-android.apk",
-                                   "sha256":  "0dcf422f52d78045afeefcd1f2859be26edb8f4257c53eab73b1be406362a50c",
-                                   "size":  89636963
+                                   "url":  "https://github.com/MostafaPro0/Tayer-Releases/releases/download/v0.20.0/Tayer-0.20.0-android.apk",
+                                   "sha256":  "b60960b29180c4d674330b7b47077e571eca3e8ed83c082b135f59adc0076b78",
+                                   "size":  89649959
                                }
                }
 }
